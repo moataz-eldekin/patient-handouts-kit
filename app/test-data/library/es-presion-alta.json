@@ -29,13 +29,18 @@
    "text": "Siéntese tranquilo 5 minutos. Apoye el brazo a la altura del corazón.\nMídala en la mañana antes de sus pastillas y en la noche antes de cenar. Anote los números.\nPara la mayoría, 130 sobre 80 o más es demasiado alto. Pregúntenos cuál es su meta."
   },
   {
+   "heading": "Llámenos de inmediato si",
+   "text": "El primer número pasa de 180 o el segundo pasa de 120, y sigue así después de 5 minutos de descanso.",
+   "help": true
+  },
+  {
    "heading": "Llámenos si",
-   "text": "Sus números suben mucho más de lo normal para usted.\nSe siente mareado o débil.\nPasa de 180 sobre 120, y sigue así después de 5 minutos de descanso.",
+   "text": "Sus números suben mucho más de lo normal para usted.\nSe siente mareado o a punto de desmayarse.",
    "help": true
   },
   {
    "heading": "Llame al 911 si",
-   "text": "Pasa de 180 sobre 120 y tiene dolor de pecho, un dolor de cabeza fuerte y repentino, le cuesta respirar o no ve bien.\nSe le cae un lado de la cara, tiene débil un lado del cuerpo o le cuesta hablar.",
+   "text": "Tiene dolor o presión en el pecho, o le cuesta respirar, sin importar los números.\nEl primer número pasa de 180 o el segundo pasa de 120, y tiene un dolor de cabeza fuerte y repentino, no ve bien, o tiene un dolor fuerte y repentino en el vientre o la espalda.\nSe le cae un lado de la cara, tiene débil o dormido un lado del cuerpo, o le cuesta hablar.",
    "help": true
   }
  ]

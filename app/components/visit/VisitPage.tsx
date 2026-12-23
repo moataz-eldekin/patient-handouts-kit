@@ -17,7 +17,7 @@ import { Badge } from "@/components/ui/Badge";
 import { Button, buttonClass } from "@/components/ui/Button";
 import { ErrorNotice } from "@/components/ui/ErrorNotice";
 import { api, asAppError, postJson, sendJson } from "@/lib/client";
-import { changesBy, leftText, NOT_CHECKED, NOT_CONFIRMED_LABEL, NOTHING_FITS, NOTHING_IN_LIBRARY, packetLabel } from "@/lib/labels";
+import { changesBy, leftText, noCards, NOT_CHECKED, NOT_CONFIRMED_LABEL, NOTHING_IN_LIBRARY, packetLabel } from "@/lib/labels";
 import { useFocusAfter, useLive } from "@/lib/live";
 import type { AppError, Role, Small, VisitView } from "@/lib/types";
 
@@ -145,7 +145,7 @@ export function VisitPage({ initial, role, userId, clinicians, demo }: { initial
                 ))}
               </ul>
             ) : (
-              <p className="rounded-[16px] bg-paper p-5 text-[15px]">{v.running ? "M1 is reading." : v.notChecked ? v.notChecked : NOTHING_FITS}</p>
+              <p className="rounded-[16px] bg-paper p-5 text-[15px]">{v.running ? "M1 is reading." : v.notChecked ? v.notChecked : noCards(v)}</p>
             )}
             {v.found.length && !v.running ? (
               <Box title={`What M1 read as a problem of this patient now (${v.found.length})`}>

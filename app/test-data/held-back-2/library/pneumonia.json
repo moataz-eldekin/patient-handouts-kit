@@ -29,8 +29,13 @@
    "text": "Get a flu shot every year. Ask us about the pneumonia shot.\nWash your hands often."
   },
   {
-   "heading": "Call us or call 911 if",
-   "text": "It gets harder to breathe, or you breathe faster than before.\nYour chest hurts when you take a deep breath.\nYour fever comes back.\nYou cough up dark mucus or blood.\nYou feel sleepy or confused.\nThe tips of your fingers look blue.",
+   "heading": "Call us right away if",
+   "text": "You breathe faster than before.\nYour chest hurts when you take a deep breath.\nYour fever comes back.\nYou cough up dark mucus or blood.\nYou have headaches more often than usual.",
+   "help": true
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "It gets harder to breathe, you cannot get a deep breath, or you must lean forward to breathe.\nYou feel sleepy or confused.\nYour lips or the tips of your fingers look blue.",
    "help": true
   }
  ]

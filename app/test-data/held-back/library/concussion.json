@@ -30,8 +30,13 @@
    "help": true
   },
   {
+   "heading": "Call us right away if",
+   "text": "You have a fever, a stiff neck or double vision.",
+   "help": true
+  },
+  {
    "heading": "Call 911 if",
-   "text": "The headache gets worse and does not go away.\nYou throw up again and again.\nYou have a seizure, or you are very hard to wake up.\nYou are weak or numb, or your speech is not clear.\nYou are confused or act in a strange way.",
+   "text": "The headache gets worse and does not go away.\nYou throw up again and again.\nYou pass out, have a seizure, or are very hard to wake up.\nOne pupil is bigger than the other.\nFluid or blood comes out of your nose or ears.\nYou are weak or numb, lose your balance, or your speech is not clear.\nYou are confused or restless, do not know people or places, or act in a strange way.\nYou took too much acetaminophen, even if you feel fine.",
    "help": true
   }
  ]

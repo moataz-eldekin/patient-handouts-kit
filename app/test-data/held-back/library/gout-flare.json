@@ -18,7 +18,7 @@
   },
   {
    "heading": "During a flare",
-   "text": "Start your medicine as soon as you can.\nIbuprofen or naproxen can help with the pain and the swelling. Take it as the label or your care team says.\nAsk us before you take ibuprofen or naproxen if you have kidney disease or heart failure, or if you have had an ulcer.\nAsk us first also if you take a blood thinner or are pregnant.\nThere are other medicines for a flare, such as colchicine. We tell you which one is right for you.\nIf you already take a pill to lower uric acid, do not stop it by yourself."
+   "text": "Start your medicine as soon as you can.\nIbuprofen or naproxen can help with the pain and the swelling. Take it as the label or your care team says.\nAsk us before you take them if you have heart disease or heart failure, high blood pressure, kidney or liver disease, or asthma.\nAsk us first if you have had a heart attack, a stroke or an ulcer, or if you are allergic to aspirin.\nAsk us first also if you take a blood thinner or are pregnant.\nThere are other medicines for a flare, such as colchicine. We tell you which one is right for you.\nIf you already take a pill to lower uric acid, do not stop it by yourself."
   },
   {
    "heading": "To have fewer flares",
@@ -32,6 +32,11 @@
   {
    "heading": "Get care right away if",
    "text": "You have a fever or chills with a hot joint.\nYou cannot move the arm or leg with the sore joint.",
+   "help": true
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "You have chest pain, trouble breathing, weakness on one side, or your speech is not clear.\nYou throw up blood, or your stool is black like tar.",
    "help": true
   }
  ]

@@ -19,7 +19,7 @@
   },
   {
    "heading": "Qué ayuda",
-   "text": "Siga lo más activo que pueda. Quedarse en cama no ayuda.\nHaga menos los primeros días. Después vuelva a sus tareas poco a poco.\nUse hielo los primeros 2 a 3 días. Después use calor.\nDuerma de lado con una almohada entre las piernas.\nPuede tomar ibuprofeno para el dolor, como dice la etiqueta o como le dijimos.\nPregúntenos antes de tomar ibuprofeno si tiene una enfermedad de los riñones o insuficiencia cardíaca, o si ha tenido una úlcera.\nPregúntenos también si toma un anticoagulante o está embarazada."
+   "text": "Siga lo más activo que pueda. Quedarse en cama no ayuda.\nHaga menos los primeros días. Después vuelva a sus tareas poco a poco.\nUse hielo los primeros 2 a 3 días. Después use calor.\nDuerma de lado con una almohada entre las piernas.\nPuede tomar ibuprofeno para el dolor, como dice la etiqueta o como le dijimos.\nPregúntenos antes de tomar ibuprofeno si tiene una enfermedad del corazón, insuficiencia cardíaca, presión alta, una enfermedad de los riñones o del hígado, o asma.\nPregúntenos antes si ha tenido un ataque al corazón, un derrame cerebral o una úlcera, o si es alérgico a la aspirina.\nPregúntenos también si toma un anticoagulante o está embarazada."
   },
   {
    "heading": "Volver a lo normal",
@@ -27,12 +27,17 @@
   },
   {
    "heading": "Llámenos si",
-   "text": "El dolor dura más de 4 semanas.\nEl dolor baja por la pierna, más abajo de la rodilla.\nEl dolor lo despierta de noche.",
+   "text": "El dolor dura más de 4 semanas.",
    "help": true
   },
   {
    "heading": "Llámenos de inmediato o vaya a emergencias si",
-   "text": "No puede aguantar la orina o el excremento.\nSiente dormidos o débiles los glúteos, el muslo o la pierna.\nTiene fiebre, o baja de peso sin querer.\nEl dolor empezó después de una caída fuerte.",
+   "text": "No puede aguantar la orina o el excremento.\nSiente dormidos o débiles los glúteos, el muslo o la pierna, o le cuesta caminar o mantener el equilibrio.\nEl dolor baja por la pierna, más abajo de la rodilla.\nEl dolor lo despierta de noche, empeora al acostarse o no lo deja ponerse cómodo.\nTiene fiebre, baja de peso sin querer o ha tenido cáncer.\nLe arde al orinar o ve sangre en la orina.\nTiene la espalda roja o hinchada.\nEl dolor empezó después de una caída fuerte o un golpe.",
+   "help": true
+  },
+  {
+   "heading": "Llame al 911 si",
+   "text": "Tiene dolor de pecho, le cuesta respirar o hablar, o tiene débil un lado del cuerpo.\nVomita sangre, o su excremento es negro como el alquitrán.",
    "help": true
   }
  ]

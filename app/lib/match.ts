@@ -74,12 +74,14 @@ export function readFirst(reply: string, v: Note, count: number, finish = "stop"
   if (!r || !Array.isArray(r.handouts)) return none("M1's reply could not be read.");
   if (r.last_line !== `N${v.lines[v.lines.length - 1].n}`) return none("M1 did not read to the last line.");
   const found: NonNullable<FirstReading["found"]> = [];
+  const named = new Set<number>(); // handouts of a problem that is there now, or that may be
   if (!Array.isArray(r.problems)) return none("M1 did not list the problems in this note.");
   for (const row of r.problems as unknown[]) {
     const { what, status, lines, handouts } = (row && typeof row === "object" ? row : {}) as Record<string, unknown>;
     const at = noteLines(lines, v);
     const known = marked(handouts, "H", count);
     if (typeof what !== "string" || !what.trim() || !wordToStatus(status) || !at?.length || !known) return none("M1's list of the problems in this note could not be read.");
+    if (wordToStatus(status) !== "not_now") for (const n of known) named.add(n - 1);
     if (wordToStatus(status) === "now") found.push({ lines: at, at: known.map((n) => n - 1) });
   }
   const answers: FirstReading["answers"] = Array(count).fill(undefined);
@@ -104,8 +106,8 @@ export function readFirst(reply: string, v: Note, count: number, finish = "stop"
     else if (status && lines?.length) answers[n - 1] = { status, lines };
     else problem = lines ? "M1's reply contradicts itself." : "M1 pointed at a line that is not in the note.";
   }
-  // M1 named the handout for a problem that is there now, and then said that the note does not name it. Neither answer counts.
-  for (const k of new Set(found.flatMap((f) => f.at))) {
+  // M1 named the handout for a problem that is there now or unclear, and then said that the note does not name it. Neither answer counts.
+  for (const k of named) {
     if (answers[k] !== "no") continue;
     answers[k] = undefined;
     problem = "M1's reply contradicts itself.";

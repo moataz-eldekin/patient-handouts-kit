@@ -29,6 +29,10 @@ const empty = readFirst(j({ ...good, problems: [], handouts: [["H1", "no", []], 
 check("no problem at all in the note: said, and never shown as nothing found", Boolean(empty.problem), empty);
 const against = readFirst(j({ ...good, handouts: [["H1", "no", []], ["H2", "no", []], ["H3", "not now", ["N3"]]] }), v, 3);
 check("a problem that is there now, and \"no\" for its handout: no answer for that handout, and it says why", against.answers[0] === undefined && against.answers[1] === "no" && Boolean(against.problem), against);
+for (const status of ["unclear", "not now"]) {
+  const r = readFirst(j({ ...good, problems: [ankle, { what: "asthma", status, lines: ["N3"], handouts: ["H3"] }], handouts: [["H1", "now", ["N1"]], ["H2", "no", []], ["H3", "no", []]] }), v, 3);
+  same(`a problem that is "${status}", and "no" for its handout: ${status === "unclear" ? "no answer for that handout" : "the answer stays"}`, [r.answers[2], Boolean(r.problem), r.found!.length], status === "unclear" ? [undefined, true, 1] : ["no", false, 1]);
+}
 none("stopped before the last line", j({ ...good, last_line: "N2" }));
 const some = (name: string, handouts: unknown[], want: unknown[]) => {
   const r = readFirst(j({ ...good, handouts }), v, 3);

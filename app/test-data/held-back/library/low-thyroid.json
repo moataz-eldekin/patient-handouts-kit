@@ -26,7 +26,12 @@
   },
   {
    "heading": "Call us if",
-   "text": "You are pregnant or plan to be.\nYou lose weight fast, sweat a lot, or feel shaky and restless.\nYou do not feel better, or you feel worse.\nYour heart beats fast or hard.",
+   "text": "You are pregnant or plan to be.\nYou do not feel better, or you feel worse.",
+   "help": true
+  },
+  {
+   "heading": "Call us right away if",
+   "text": "Your heart beats fast or hard, or out of rhythm.\nYou lose weight fast, sweat a lot, or feel shaky and restless.\nYou get hives, or your hands, feet or legs swell.",
    "help": true
   },
   {

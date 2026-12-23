@@ -29,13 +29,18 @@
    "text": "Sit still for 5 minutes. Rest your arm at the height of your heart.\nCheck it in the morning before your pills, and in the evening before you eat. Write it down.\nFor most people, 130 over 80 or higher is too high. Ask us for your own goal."
   },
   {
+   "heading": "Call us right away if",
+   "text": "The first number is above 180 or the second is above 120, and still is after 5 minutes of rest.",
+   "help": true
+  },
+  {
    "heading": "Call us if",
-   "text": "Your numbers go well above your normal range.\nYou feel dizzy or faint.\nIt is above 180 over 120, and still is after 5 minutes of rest.",
+   "text": "Your numbers go well above your normal range.\nYou feel dizzy or faint.",
    "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "It is above 180 over 120, and you have chest pain, a sudden bad headache, trouble breathing or trouble seeing.\nYour face droops, one side of your body is weak, or you have trouble speaking.",
+   "text": "You have chest pain or pressure, or trouble breathing, whatever the numbers are.\nThe first number is above 180 or the second is above 120, and you have a sudden bad headache, trouble seeing, or sudden strong belly or back pain.\nYour face droops, you are weak or numb on one side, or you have trouble speaking.",
    "help": true
   }
  ]

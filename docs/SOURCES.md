@@ -2,7 +2,7 @@
 
 An AI session compared every line of every sample handout with an official page (CDC, NIH, MedlinePlus of the National Library of Medicine), and took out what no page supports. **This is not a clinical review.** No clinician has read the handouts. A clinic must use its own approved handouts.
 
-712 lines, 108 pages.
+822 lines, 110 pages.
 
 How to read the tables:
 
@@ -37,8 +37,9 @@ How to read the tables:
 | Call us if: Food gets stuck when you swallow. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm) |
 | Call us if: You lose weight without trying. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm) |
 | Call us if: You have a cough that does not go away. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm) |
-| Call 911 if: You have chest pain or pressure with sweating, or pain that goes to your arm or jaw. | [MedlinePlus: Heart attack](https://medlineplus.gov/ency/article/000195.htm) |
-| Call 911 if: You throw up blood, or your stool is black like tar. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm) |
+| Call 911 if: You have squeezing, crushing or pressure in your chest, or pain that goes to your arm, neck or jaw. It can be a heart attack. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm); [MedlinePlus: Heart attack](https://medlineplus.gov/ency/article/000195.htm) |
+| Call 911 if: You have chest pain with sweating or trouble breathing. | [MedlinePlus: Heart attack](https://medlineplus.gov/ency/article/000195.htm) |
+| Call 911 if: You throw up blood or something that looks like coffee grounds, or your stool is dark red or black like tar. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm) |
 
 ### Ankle sprain (`ankle-sprain`)
 
@@ -51,7 +52,8 @@ How to read the tables:
 | Wrap it with a bandage. It should feel firm, not tight. | [MedlinePlus: Sprains](https://medlineplus.gov/ency/article/000041.htm) |
 | Put your foot up on a pillow, as high as your heart. | [MedlinePlus: Ankle sprain - aftercare](https://medlineplus.gov/ency/patientinstructions/000574.htm) |
 | You can take ibuprofen for the pain, as the label or your care team says. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
-| Ask us before you take ibuprofen if you have kidney disease or heart failure, or if you have had an ulcer. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us before you take ibuprofen if you have heart disease or heart failure, high blood pressure, kidney or liver disease, or asthma. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us first if you have had a heart attack, a stroke or an ulcer, or if you are allergic to aspirin. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Ask us first also if you take a blood thinner or are pregnant. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | After about 2 days, start to put weight on the foot. Put on only as much as feels OK. | [MedlinePlus: Ankle sprain - aftercare](https://medlineplus.gov/ency/patientinstructions/000574.htm) |
 | If the ankle starts to hurt, stop and rest. | [MedlinePlus: Ankle sprain - aftercare](https://medlineplus.gov/ency/patientinstructions/000574.htm) |
@@ -61,7 +63,10 @@ How to read the tables:
 | Call us if: The ankle does not feel better after 5 to 7 days. | [MedlinePlus: Ankle sprain - aftercare](https://medlineplus.gov/ency/patientinstructions/000574.htm) |
 | Call us if: Your foot is numb or cold, or it tingles. | [MedlinePlus: Ankle sprain - aftercare](https://medlineplus.gov/ency/patientinstructions/000574.htm) |
 | Call us if: The skin gets more red, black or blue. | [MedlinePlus: Ankle sprain - aftercare](https://medlineplus.gov/ency/patientinstructions/000574.htm) |
-| Call 911 if: You have sudden trouble breathing or chest pain. | [MedlinePlus: Pulmonary embolus](https://medlineplus.gov/ency/article/000132.htm) |
+| Call 911 or go to the emergency room if: The joint looks out of place, the pain is very strong, or you think that the bone is broken. | [MedlinePlus: Sprains](https://medlineplus.gov/ency/article/000041.htm) |
+| Call 911 or go to the emergency room if: You heard a pop and could not use the joint right after that. | [MedlinePlus: Sprains](https://medlineplus.gov/ency/article/000041.htm) |
+| Call 911 or go to the emergency room if: You have chest pain, trouble breathing, weakness on one side, or your speech is not clear. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Call 911 or go to the emergency room if: You throw up blood, or your stool is black like tar. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm); [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 
 ### Living with asthma (`asthma`)
 
@@ -79,11 +84,17 @@ How to read the tables:
 | Get a flu shot. It is very important for people with asthma. | [CDC: Flu and People with Asthma](https://www.cdc.gov/flu/highrisk/asthma.htm) |
 | Do not take aspirin, ibuprofen or naproxen if they set off your asthma. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
 | Call us if: You use your quick-relief inhaler 2 times a week or more. | [MedlinePlus: Asthma - quick-relief drugs](https://medlineplus.gov/ency/patientinstructions/000008.htm) |
-| Call us if: Your attack needs more medicine than your plan says. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
-| Call us if: You get worse, or your medicine does not help. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
-| Call 911 if: It is so hard to breathe that you have trouble walking or talking. | [MedlinePlus: Signs of an asthma attack](https://medlineplus.gov/ency/patientinstructions/000062.htm) |
-| Call 911 if: Your lips or nails look blue or gray. | [MedlinePlus: Signs of an asthma attack](https://medlineplus.gov/ency/patientinstructions/000062.htm) |
+| Call us right away if: Your attack needs more medicine than your plan says. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
+| Call us right away if: You get worse, or your medicine does not help. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
+| Call us right away if: You are short of breath when you talk. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
+| Call us right away if: Your peak flow is 50 to 80 percent of your best number. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
+| Call us right away if: Your heart beats fast or out of rhythm after your quick-relief inhaler. | [MedlinePlus: Asthma - quick-relief drugs](https://medlineplus.gov/ency/patientinstructions/000008.htm) |
+| Call 911 if: It is so hard to breathe that you have trouble walking or talking, or you hunch over. | [MedlinePlus: Signs of an asthma attack](https://medlineplus.gov/ency/patientinstructions/000062.htm) |
+| Call 911 if: You are very short of breath at rest, or it makes you very afraid. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
+| Call 911 if: You have very bad chest pain, or your pulse is very fast. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
+| Call 911 if: Your lips, face or nails look blue or gray. | [MedlinePlus: Signs of an asthma attack](https://medlineplus.gov/ency/patientinstructions/000062.htm); [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
 | Call 911 if: You are confused or very sleepy. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
+| Call 911 if: Your peak flow is less than 50 percent of your best number. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
 
 ### Bladder infection in women (`bladder-infection`)
 
@@ -124,14 +135,15 @@ How to read the tables:
 | Do not wear rings on that hand or foot. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
 | You can take acetaminophen for the pain, as the label or your care team says. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 | If your care team gave you a daily limit, that limit counts. Ask us first if you have liver disease. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
-| Ask us before you use ibuprofen or naproxen for a long time. They can slow down the healing. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
+| Ask us before you use ibuprofen or naproxen. They can slow down the healing. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
 | Call us if: The cast cracks, gets soft, or feels too tight or too loose. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
 | Call us if: It smells bad, or you have a fever or chills. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
 | Call us if: Your skin itches, burns or hurts under it. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
-| Go to the emergency room if: Your fingers or toes turn blue, pale or black. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
-| Go to the emergency room if: They are numb, or it is hard to move them. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
+| Go to the emergency room if: Your fingers or toes turn blue, pale, white or black. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
+| Go to the emergency room if: They are numb or tingle, or it is hard to move them. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
 | Go to the emergency room if: The pain does not go away with medicine. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
-| Go to the emergency room if: You have chest pain or trouble breathing. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
+| Go to the emergency room if: You have chest pain, trouble breathing, or a cough that starts suddenly. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
+| Go to the emergency room if: You took too much acetaminophen, even if you feel fine. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 
 ### Living with COPD (`copd`)
 
@@ -153,7 +165,8 @@ How to read the tables:
 | Call us if: It gets harder to breathe, or you breathe faster than before. | [MedlinePlus: Day to day with COPD](https://medlineplus.gov/ency/patientinstructions/000697.htm) |
 | Call us if: You have a fever. | [MedlinePlus: Day to day with COPD](https://medlineplus.gov/ency/patientinstructions/000697.htm) |
 | Call us if: Your ankles swell. | [MedlinePlus: COPD flare-ups](https://medlineplus.gov/ency/patientinstructions/000698.htm) |
-| Call 911 if: You are suddenly much more short of breath. | [MedlinePlus: Chronic obstructive pulmonary disease (COPD)](https://medlineplus.gov/ency/article/000091.htm) |
+| Call 911 if: You are suddenly much more short of breath, or you cannot finish a sentence. | [MedlinePlus: Chronic obstructive pulmonary disease (COPD)](https://medlineplus.gov/ency/article/000091.htm); [MedlinePlus: COPD flare-ups](https://medlineplus.gov/ency/patientinstructions/000698.htm) |
+| Call 911 if: You have chest pain. | [MedlinePlus: COPD flare-ups](https://medlineplus.gov/ency/patientinstructions/000698.htm); [MedlinePlus: Heart attack](https://medlineplus.gov/ency/article/000195.htm) |
 | Call 911 if: Your lips or nails look blue. | [MedlinePlus: Day to day with COPD](https://medlineplus.gov/ency/patientinstructions/000697.htm); [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
 | Call 911 if: You are confused or very sleepy. | [MedlinePlus: Day to day with COPD](https://medlineplus.gov/ency/patientinstructions/000697.htm) |
 
@@ -168,7 +181,7 @@ How to read the tables:
 | If we gave your child an antibiotic, give all of it, also when your child feels better. | [MedlinePlus: Ear infections in children - acute](https://medlineplus.gov/ency/article/000638.htm) |
 | You can give acetaminophen or ibuprofen for the pain. Give the dose on the label for your child's weight, or the dose that we told you. | [MedlinePlus: Ear infections in children - acute](https://medlineplus.gov/ency/article/000638.htm); [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 | Do not give ibuprofen to a baby under 6 months. | [CDC: Ear Infection Basics](https://www.cdc.gov/ear-infection/about/index.html) |
-| Ask us before you give ibuprofen if your child has kidney disease, throws up a lot or drinks very little. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us before you give ibuprofen if your child has kidney, liver or heart disease or asthma, throws up a lot or drinks very little. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Never give aspirin to a child. | [CDC: Ear Infection Basics](https://www.cdc.gov/ear-infection/about/index.html) |
 | Put a warm cloth on the ear. | [MedlinePlus: Ear infections in children - acute](https://medlineplus.gov/ency/article/000638.htm) |
 | Keep your child away from smoke. | [NIDCD: Ear Infections in Children, Babies & Toddlers](https://www.nidcd.nih.gov/health/ear-infections-children) |
@@ -176,10 +189,13 @@ How to read the tables:
 | Call us if: Your child has a fever of 102.2 F or higher. | [CDC: Ear Infection Basics](https://www.cdc.gov/ear-infection/about/index.html) |
 | Call us if: Pus or fluid comes out of the ear. | [CDC: Ear Infection Basics](https://www.cdc.gov/ear-infection/about/index.html) |
 | Call us if: Your child does not hear well. | [CDC: Ear Infection Basics](https://www.cdc.gov/ear-infection/about/index.html) |
-| Get care right away if: The skin behind the ear is swollen. | [MedlinePlus: Ear infections in children - acute](https://medlineplus.gov/ency/article/000638.htm) |
+| Get care right away if: Your child is under 6 months old and has a fever. | [MedlinePlus: Ear infections in children - acute](https://medlineplus.gov/ency/article/000638.htm) |
+| Get care right away if: The skin behind or around the ear is swollen. | [MedlinePlus: Ear infections in children - acute](https://medlineplus.gov/ency/article/000638.htm) |
 | Get care right away if: Your child has a very bad headache or is dizzy. | [MedlinePlus: Ear infections in children - acute](https://medlineplus.gov/ency/article/000638.htm) |
-| Get care right away if: Your child has a stiff neck. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
-| Get care right away if: Your child is very hard to wake up. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Get care right away if: The muscles of the face twitch. | [MedlinePlus: Ear infections in children - acute](https://medlineplus.gov/ency/article/000638.htm) |
+| Get care right away if: Your child has a stiff neck. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Get care right away if: Your child is very hard to wake up. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Get care right away if: Your child got too much acetaminophen, even if your child seems fine. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 
 ### Diabetes tipo 2: lo básico (`es-diabetes-tipo-2`)
 
@@ -194,17 +210,23 @@ How to read the tables:
 | Tome agua en lugar de refrescos y jugos. | [CDC: Diabetes Meal Planning](https://www.cdc.gov/diabetes/healthy-eating/diabetes-meal-planning.html) |
 | Camine 30 minutos, 5 días a la semana. Empiece poco a poco. | [NIDDK: Type 2 Diabetes](https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes) |
 | Mida su azúcar las veces que le dijimos y anote el número. | [NIDDK: Managing Diabetes](https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes) |
-| Revise sus pies todos los días. | [NIDDK: Diabetes & Foot Problems](https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems) |
+| Revise sus pies todos los días para ver si tiene cortes o llagas. | [NIDDK: Diabetes & Foot Problems](https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems) |
 | Hágase un examen de los ojos cada año. | [MedlinePlus: Type 2 diabetes](https://medlineplus.gov/ency/article/000313.htm) |
 | Primero tome 15 gramos de azúcar rápida, como 4 tabletas de glucosa o media taza de jugo. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
 | Mida otra vez después de 15 minutos. Tome 15 gramos más si sigue por debajo de 70. | [CDC: Treatment of Low Blood Sugar](https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html) |
+| No maneje mientras esté baja. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
 | Después llámenos, para revisar su medicina. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
 | Llámenos de inmediato si: Su azúcar pasa de 240 por más de 1 día. | [MedlinePlus: Diabetes - when you are sick](https://medlineplus.gov/ency/patientinstructions/000079.htm) |
 | Llámenos de inmediato si: Vomita, o toma mucho menos líquido que siempre. Tal vez tenga que dejar la metformina por un tiempo. | [MedlinePlus: Metformin](https://medlineplus.gov/druginfo/meds/a696005.html) |
 | Llámenos de inmediato si: Tiene una herida en el pie que no empieza a sanar en unos días. | [NIDDK: Diabetes & Foot Problems](https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems) |
 | Llame al 911 o vaya a emergencias si: Su azúcar se queda en 300 o más. | [CDC: Diabetic Ketoacidosis](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html) |
-| Llame al 911 o vaya a emergencias si: Está confundido, o nadie lo puede despertar. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
-| Llame al 911 o vaya a emergencias si: Tiene dolor de pecho o le cuesta respirar. | [MedlinePlus: Heart attack](https://medlineplus.gov/ency/article/000195.htm) |
+| Llame al 911 o vaya a emergencias si: Vomita y no puede retener comida ni líquidos. | [CDC: Diabetic Ketoacidosis](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html); [CDC: Managing Sick Days](https://www.cdc.gov/diabetes/living-with/managing-sick-days.html) |
+| Llame al 911 o vaya a emergencias si: El azúcar baja no mejora con azúcar, o sigue por debajo de 60. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm); [MedlinePlus: Type 2 diabetes](https://medlineplus.gov/ency/article/000313.htm) |
+| Llame al 911 o vaya a emergencias si: Está confundido, se desmaya o tiene una convulsión, o nadie lo puede despertar. | [MedlinePlus: Type 2 diabetes](https://medlineplus.gov/ency/article/000313.htm); [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
+| Llame al 911 o vaya a emergencias si: Tiene dolor o presión en el pecho, o le cuesta respirar. | [MedlinePlus: Type 2 diabetes](https://medlineplus.gov/ency/article/000313.htm) |
+| Llame al 911 o vaya a emergencias si: Su aliento huele a fruta. | [CDC: Diabetic Ketoacidosis](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html) |
+| Llame al 911 o vaya a emergencias si: Tiene la piel roja y con dolor, y lo rojo crece rápido. | [MedlinePlus: Type 2 diabetes](https://medlineplus.gov/ency/article/000313.htm) |
+| Llame al 911 o vaya a emergencias si: Está enfermo y baja 5 libras, tiene vómito o mucha diarrea por más de 6 horas, o tiene fiebre de más de 101 F por 24 horas. | [CDC: Managing Sick Days](https://www.cdc.gov/diabetes/living-with/managing-sick-days.html) |
 
 ### Dolor en la parte baja de la espalda (`es-dolor-espalda`)
 
@@ -218,18 +240,23 @@ How to read the tables:
 | Use hielo los primeros 2 a 3 días. Después use calor. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
 | Duerma de lado con una almohada entre las piernas. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
 | Puede tomar ibuprofeno para el dolor, como dice la etiqueta o como le dijimos. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
-| Pregúntenos antes de tomar ibuprofeno si tiene una enfermedad de los riñones o insuficiencia cardíaca, o si ha tenido una úlcera. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Pregúntenos antes de tomar ibuprofeno si tiene una enfermedad del corazón, insuficiencia cardíaca, presión alta, una enfermedad de los riñones o del hígado, o asma. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Pregúntenos antes si ha tenido un ataque al corazón, un derrame cerebral o una úlcera, o si es alérgico a la aspirina. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Pregúntenos también si toma un anticoagulante o está embarazada. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | No levante cosas pesadas ni tuerza la espalda las primeras 6 semanas. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
 | Para levantar algo, doble las rodillas y pegue la carga al cuerpo. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
 | Después de 2 a 3 semanas, empiece otra vez a hacer ejercicio. Caminar y nadar son buenas opciones. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
 | Llámenos si: El dolor dura más de 4 semanas. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
-| Llámenos si: El dolor baja por la pierna, más abajo de la rodilla. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
-| Llámenos si: El dolor lo despierta de noche. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
 | Llámenos de inmediato o vaya a emergencias si: No puede aguantar la orina o el excremento. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
-| Llámenos de inmediato o vaya a emergencias si: Siente dormidos o débiles los glúteos, el muslo o la pierna. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
-| Llámenos de inmediato o vaya a emergencias si: Tiene fiebre, o baja de peso sin querer. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
-| Llámenos de inmediato o vaya a emergencias si: El dolor empezó después de una caída fuerte. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Llámenos de inmediato o vaya a emergencias si: Siente dormidos o débiles los glúteos, el muslo o la pierna, o le cuesta caminar o mantener el equilibrio. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Llámenos de inmediato o vaya a emergencias si: El dolor baja por la pierna, más abajo de la rodilla. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Llámenos de inmediato o vaya a emergencias si: El dolor lo despierta de noche, empeora al acostarse o no lo deja ponerse cómodo. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Llámenos de inmediato o vaya a emergencias si: Tiene fiebre, baja de peso sin querer o ha tenido cáncer. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Llámenos de inmediato o vaya a emergencias si: Le arde al orinar o ve sangre en la orina. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Llámenos de inmediato o vaya a emergencias si: Tiene la espalda roja o hinchada. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Llámenos de inmediato o vaya a emergencias si: El dolor empezó después de una caída fuerte o un golpe. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Llame al 911 si: Tiene dolor de pecho, le cuesta respirar o hablar, o tiene débil un lado del cuerpo. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Llame al 911 si: Vomita sangre, o su excremento es negro como el alquitrán. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm); [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 
 ### Fiebre en niños (`es-fiebre-ninos`)
 
@@ -242,7 +269,7 @@ How to read the tables:
 | Póngale una sola capa de ropa ligera. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
 | Le puede dar acetaminofén o ibuprofeno si se siente mal. Dele la dosis de la etiqueta según el peso, o la dosis que le dijimos. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm); [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 | No le dé ibuprofeno a un bebé de menos de 6 meses. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
-| Pregúntenos antes de darle ibuprofeno si tiene una enfermedad de los riñones, vomita mucho o bebe muy poco. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Pregúntenos antes de darle ibuprofeno si tiene asma o una enfermedad de los riñones, del hígado o del corazón, vomita mucho o bebe muy poco. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Nunca le dé aspirina a un niño. | [CDC: Ear Infection Basics](https://www.cdc.gov/ear-infection/about/index.html) |
 | No use baños fríos, hielo ni alcohol en la piel. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
 | Puede comer, pero no lo obligue. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
@@ -250,12 +277,17 @@ How to read the tables:
 | Llámenos de inmediato si: Su bebé tiene de 3 a 12 meses y 102.2 F o más. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
 | Llámenos de inmediato si: Su niño tiene menos de 2 años y la fiebre dura más de 1 a 2 días. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
 | Llámenos de inmediato si: Su niño es mayor y la fiebre dura más de 2 a 3 días. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
-| Llámenos de inmediato si: La fiebre llega a 105 F o más y no baja. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Llámenos de inmediato si: La fiebre llega a 105 F o más y no baja, o se va y vuelve. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Llámenos de inmediato si: No está más despierto cuando le baja la fiebre. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
 | Llámenos de inmediato si: No ha orinado en 8 horas, o llora sin lágrimas. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
-| Llámenos de inmediato si: Le duele la garganta o el oído, tiene ronchas o le duele al orinar. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Llámenos de inmediato si: Le duele la garganta o el oído, o le duele al orinar. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Llámenos de inmediato si: Tiene una enfermedad de largo plazo o las defensas bajas. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
 | Llame al 911 si: Es muy difícil despertar a su niño, o parece confundido. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
-| Llame al 911 si: Le cuesta respirar o tiene los labios azules. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Llame al 911 si: Le cuesta respirar, o tiene azules los labios, la lengua o las uñas. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
 | Llame al 911 si: Tiene el cuello rígido o una convulsión. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Llame al 911 si: No se calma con nada, no puede caminar, no quiere mover un brazo o una pierna, o tiene un dolor de cabeza muy fuerte. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Llame al 911 si: Le salen ronchas o moretones nuevos. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Llame al 911 si: Recibió demasiado acetaminofén, aunque parezca estar bien. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 
 ### Presión arterial alta (`es-presion-alta`)
 
@@ -274,11 +306,12 @@ How to read the tables:
 | Siéntese tranquilo 5 minutos. Apoye el brazo a la altura del corazón. | [MedlinePlus: Blood pressure monitors for home](https://medlineplus.gov/ency/article/007482.htm) |
 | Mídala en la mañana antes de sus pastillas y en la noche antes de cenar. Anote los números. | [MedlinePlus: Blood pressure monitors for home](https://medlineplus.gov/ency/article/007482.htm) |
 | Para la mayoría, 130 sobre 80 o más es demasiado alto. Pregúntenos cuál es su meta. | [MedlinePlus: Controlling your high blood pressure](https://medlineplus.gov/ency/patientinstructions/000101.htm) |
+| Llámenos de inmediato si: El primer número pasa de 180 o el segundo pasa de 120, y sigue así después de 5 minutos de descanso. | [NHLBI: High Blood Pressure - Living With High Blood Pressure](https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with); [CDC: About High Blood Pressure](https://www.cdc.gov/high-blood-pressure/about/index.html) |
 | Llámenos si: Sus números suben mucho más de lo normal para usted. | [MedlinePlus: Controlling your high blood pressure](https://medlineplus.gov/ency/patientinstructions/000101.htm) |
-| Llámenos si: Se siente mareado o débil. | [MedlinePlus: Controlling your high blood pressure](https://medlineplus.gov/ency/patientinstructions/000101.htm) |
-| Llámenos si: Pasa de 180 sobre 120, y sigue así después de 5 minutos de descanso. | [NHLBI: High Blood Pressure - Symptoms](https://www.nhlbi.nih.gov/health/high-blood-pressure/symptoms) |
-| Llame al 911 si: Pasa de 180 sobre 120 y tiene dolor de pecho, un dolor de cabeza fuerte y repentino, le cuesta respirar o no ve bien. | [NHLBI: High Blood Pressure - Living With High Blood Pressure](https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with) |
-| Llame al 911 si: Se le cae un lado de la cara, tiene débil un lado del cuerpo o le cuesta hablar. | [MedlinePlus: Stroke](https://medlineplus.gov/ency/article/000726.htm) |
+| Llámenos si: Se siente mareado o a punto de desmayarse. | [MedlinePlus: Controlling your high blood pressure](https://medlineplus.gov/ency/patientinstructions/000101.htm) |
+| Llame al 911 si: Tiene dolor o presión en el pecho, o le cuesta respirar, sin importar los números. | [MedlinePlus: Heart attack](https://medlineplus.gov/ency/article/000195.htm); [NHLBI: High Blood Pressure - Living With High Blood Pressure](https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with) |
+| Llame al 911 si: El primer número pasa de 180 o el segundo pasa de 120, y tiene un dolor de cabeza fuerte y repentino, no ve bien, o tiene un dolor fuerte y repentino en el vientre o la espalda. | [NHLBI: High Blood Pressure - Living With High Blood Pressure](https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with); [CDC: About High Blood Pressure](https://www.cdc.gov/high-blood-pressure/about/index.html) |
+| Llame al 911 si: Se le cae un lado de la cara, tiene débil o dormido un lado del cuerpo, o le cuesta hablar. | [MedlinePlus: Stroke](https://medlineplus.gov/ency/article/000726.htm); [NHLBI: High Blood Pressure - Living With High Blood Pressure](https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with) |
 
 ### Fever in adults (`fever-adults`)
 
@@ -295,14 +328,16 @@ How to read the tables:
 | Do not use cold baths, ice or alcohol rubs. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
 | Stay home until you have had no fever for 24 hours without fever medicine, and you feel better. | [CDC: Precautions When You Are Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html) |
 | Wash your hands often. | [CDC: Precautions When You Are Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html) |
-| Call us if: Your fever stays above 103 F. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
-| Call us if: Your fever lasts more than 2 to 3 days. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
-| Call us if: You have a new rash, or pain when you pass urine. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
-| Call us if: You have heart, lung or other long-term problems, or a weak immune system. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Call us right away if: Your fever stays above 103 F. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Call us right away if: Your fever lasts more than 2 to 3 days, or comes and goes for a week. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Call us right away if: You have a new rash or bruises, or pain when you pass urine. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Call us right away if: You have heart, lung or other long-term problems, or a weak immune system. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Call us right away if: You were in another country not long ago. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
 | Call 911 if: You are confused or very hard to wake up. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
 | Call 911 if: You have a stiff neck or a very bad headache. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
-| Call 911 if: You have trouble breathing, or your lips turn blue. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
-| Call 911 if: You have a seizure. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Call 911 if: You have trouble breathing, or your lips, tongue or nails turn blue. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Call 911 if: You cannot walk, or you have a seizure. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Call 911 if: You took too much acetaminophen, even if you feel fine. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 
 ### Fever in children (`fever-children`)
 
@@ -315,7 +350,7 @@ How to read the tables:
 | Dress your child in one layer of light clothes. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
 | You can give acetaminophen or ibuprofen if your child feels bad. Give the dose on the label for your child's weight, or the dose that we told you. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm); [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 | Do not give ibuprofen to a baby under 6 months. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
-| Ask us before you give ibuprofen if your child has kidney disease, throws up a lot or drinks very little. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us before you give ibuprofen if your child has kidney, liver or heart disease or asthma, throws up a lot or drinks very little. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Never give aspirin to a child. | [CDC: Ear Infection Basics](https://www.cdc.gov/ear-infection/about/index.html) |
 | Do not use cold baths, ice or alcohol rubs. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
 | Your child can eat, but do not force it. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
@@ -323,12 +358,17 @@ How to read the tables:
 | Call us right away if: Your baby is 3 to 12 months old and has 102.2 F or higher. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
 | Call us right away if: Your child is under 2 years, and the fever lasts more than 1 to 2 days. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
 | Call us right away if: Your child is older, and the fever lasts more than 2 to 3 days. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
-| Call us right away if: The fever is 105 F or higher and does not come down. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Call us right away if: The fever is 105 F or higher and does not come down, or it goes away and comes back. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Call us right away if: Your child is not more alert when the fever comes down. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
 | Call us right away if: Your child has not passed urine for 8 hours, or cries without tears. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
-| Call us right away if: Your child has a sore throat, an earache, a rash, or pain when passing urine. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Call us right away if: Your child has a sore throat, an earache, or pain when passing urine. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
+| Call us right away if: Your child has a long-term illness or a weak immune system. | [MedlinePlus: Fever](https://medlineplus.gov/ency/article/003090.htm) |
 | Call 911 if: Your child is very hard to wake up or seems confused. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
-| Call 911 if: Your child has trouble breathing or blue lips. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Call 911 if: Your child has trouble breathing, or blue lips, tongue or nails. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
 | Call 911 if: Your child has a stiff neck or a seizure. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Call 911 if: Your child cannot be calmed down, cannot walk, will not move an arm or leg, or has a very bad headache. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Call 911 if: Your child has a new rash or bruises. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Call 911 if: Your child got too much acetaminophen, even if your child seems fine. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 
 ### High blood pressure (`high-blood-pressure`)
 
@@ -347,11 +387,12 @@ How to read the tables:
 | Sit still for 5 minutes. Rest your arm at the height of your heart. | [MedlinePlus: Blood pressure monitors for home](https://medlineplus.gov/ency/article/007482.htm) |
 | Check it in the morning before your pills, and in the evening before you eat. Write it down. | [MedlinePlus: Blood pressure monitors for home](https://medlineplus.gov/ency/article/007482.htm) |
 | For most people, 130 over 80 or higher is too high. Ask us for your own goal. | [MedlinePlus: Controlling your high blood pressure](https://medlineplus.gov/ency/patientinstructions/000101.htm) |
+| Call us right away if: The first number is above 180 or the second is above 120, and still is after 5 minutes of rest. | [NHLBI: High Blood Pressure - Living With High Blood Pressure](https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with); [CDC: About High Blood Pressure](https://www.cdc.gov/high-blood-pressure/about/index.html) |
 | Call us if: Your numbers go well above your normal range. | [MedlinePlus: Controlling your high blood pressure](https://medlineplus.gov/ency/patientinstructions/000101.htm) |
 | Call us if: You feel dizzy or faint. | [MedlinePlus: Controlling your high blood pressure](https://medlineplus.gov/ency/patientinstructions/000101.htm) |
-| Call us if: It is above 180 over 120, and still is after 5 minutes of rest. | [NHLBI: High Blood Pressure - Symptoms](https://www.nhlbi.nih.gov/health/high-blood-pressure/symptoms) |
-| Call 911 if: It is above 180 over 120, and you have chest pain, a sudden bad headache, trouble breathing or trouble seeing. | [NHLBI: High Blood Pressure - Living With High Blood Pressure](https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with) |
-| Call 911 if: Your face droops, one side of your body is weak, or you have trouble speaking. | [MedlinePlus: Stroke](https://medlineplus.gov/ency/article/000726.htm) |
+| Call 911 if: You have chest pain or pressure, or trouble breathing, whatever the numbers are. | [MedlinePlus: Heart attack](https://medlineplus.gov/ency/article/000195.htm); [NHLBI: High Blood Pressure - Living With High Blood Pressure](https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with) |
+| Call 911 if: The first number is above 180 or the second is above 120, and you have a sudden bad headache, trouble seeing, or sudden strong belly or back pain. | [NHLBI: High Blood Pressure - Living With High Blood Pressure](https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with); [CDC: About High Blood Pressure](https://www.cdc.gov/high-blood-pressure/about/index.html) |
+| Call 911 if: Your face droops, you are weak or numb on one side, or you have trouble speaking. | [MedlinePlus: Stroke](https://medlineplus.gov/ency/article/000726.htm); [NHLBI: High Blood Pressure - Living With High Blood Pressure](https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with) |
 
 ### Low back pain (`low-back-pain`)
 
@@ -365,18 +406,23 @@ How to read the tables:
 | Use ice for the first 2 to 3 days. After that, use heat. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
 | Sleep on your side with a pillow between your legs. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
 | You can take ibuprofen for the pain, as the label or your care team says. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
-| Ask us before you take ibuprofen if you have kidney disease or heart failure, or if you have had an ulcer. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us before you take ibuprofen if you have heart disease or heart failure, high blood pressure, kidney or liver disease, or asthma. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us first if you have had a heart attack, a stroke or an ulcer, or if you are allergic to aspirin. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Ask us first also if you take a blood thinner or are pregnant. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Do not lift heavy things or twist your back for the first 6 weeks. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
 | When you lift, bend your knees and hold the load close to your body. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
 | After 2 to 3 weeks, start to exercise again. Walking and swimming are good. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
 | Call us if: The pain lasts more than 4 weeks. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
-| Call us if: The pain goes down your leg below the knee. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
-| Call us if: The pain wakes you up at night. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
 | Call us right away or go to the emergency room if: You cannot hold your urine or stool. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
-| Call us right away or go to the emergency room if: You feel numb or weak in your buttocks, thigh or leg. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
-| Call us right away or go to the emergency room if: You have a fever, or you lose weight without trying. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
-| Call us right away or go to the emergency room if: The pain came after a bad fall. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Call us right away or go to the emergency room if: You feel numb or weak in your buttocks, thigh or leg, or you have trouble walking or keeping your balance. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Call us right away or go to the emergency room if: The pain goes down your leg below the knee. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Call us right away or go to the emergency room if: The pain wakes you up at night, or is worse when you lie down, or you cannot get comfortable. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Call us right away or go to the emergency room if: You have a fever, lose weight without trying, or have had cancer. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Call us right away or go to the emergency room if: It burns when you pass urine, or you see blood in it. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Call us right away or go to the emergency room if: Your back is red or swollen. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Call us right away or go to the emergency room if: The pain came after a bad fall or a hit. | [MedlinePlus: Low back pain - acute](https://medlineplus.gov/ency/article/007425.htm) |
+| Call 911 if: You have chest pain, trouble breathing, weakness on one side, or your speech is not clear. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Call 911 if: You throw up blood, or your stool is black like tar. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm); [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 
 ### Migraine (`migraine`)
 
@@ -397,9 +443,14 @@ How to read the tables:
 | Call us if: Your medicine does not help any more, or you need it on more than 3 days a week. | [MedlinePlus: Managing migraines at home](https://medlineplus.gov/ency/patientinstructions/000420.htm) |
 | Call us if: Your headaches change. | [MedlinePlus: Managing migraines at home](https://medlineplus.gov/ency/patientinstructions/000420.htm) |
 | Call us if: You are pregnant or may get pregnant. | [MedlinePlus: Managing migraines at home](https://medlineplus.gov/ency/patientinstructions/000420.htm) |
-| Call 911 if: You have the worst headache of your life, or it comes on all at once. | [MedlinePlus: Managing migraines at home](https://medlineplus.gov/ency/patientinstructions/000420.htm) |
-| Call 911 if: You have a fever or a stiff neck with the headache. | [MedlinePlus: Headaches - danger signs](https://medlineplus.gov/ency/patientinstructions/000424.htm) |
-| Call 911 if: You have trouble speaking, seeing or moving, and that is new for you. | [MedlinePlus: Managing migraines at home](https://medlineplus.gov/ency/patientinstructions/000420.htm) |
+| Call 911 or go to the emergency room if: You have the worst headache of your life, or it comes on all at once. | [MedlinePlus: Managing migraines at home](https://medlineplus.gov/ency/patientinstructions/000420.htm) |
+| Call 911 or go to the emergency room if: You have a fever or a stiff neck with the headache. | [MedlinePlus: Managing migraines at home](https://medlineplus.gov/ency/patientinstructions/000420.htm); [MedlinePlus: Headaches - danger signs](https://medlineplus.gov/ency/patientinstructions/000424.htm) |
+| Call 911 or go to the emergency room if: You have trouble speaking, seeing, moving or keeping your balance, and that is new for you. | [MedlinePlus: Managing migraines at home](https://medlineplus.gov/ency/patientinstructions/000420.htm) |
+| Call 911 or go to the emergency room if: You are confused or cannot remember things. | [MedlinePlus: Headaches - danger signs](https://medlineplus.gov/ency/patientinstructions/000424.htm) |
+| Call 911 or go to the emergency room if: The headache gets worse for 24 hours, or starts right after a hit to the head, exercise or sex. | [MedlinePlus: Headaches - danger signs](https://medlineplus.gov/ency/patientinstructions/000424.htm) |
+| Call 911 or go to the emergency room if: One eye is red and hurts a lot. | [MedlinePlus: Headaches - danger signs](https://medlineplus.gov/ency/patientinstructions/000424.htm) |
+| Call 911 or go to the emergency room if: The headache is new, and you are over 50, have had cancer or have a weak immune system. | [MedlinePlus: Headaches - danger signs](https://medlineplus.gov/ency/patientinstructions/000424.htm) |
+| Call 911 or go to the emergency room if: Your chest, neck or jaw hurts or feels tight after you take a triptan. | [MedlinePlus: Sumatriptan](https://medlineplus.gov/druginfo/meds/a601116.html) |
 
 ### Starting a blood thinner (`starting-blood-thinner`)
 
@@ -413,16 +464,22 @@ How to read the tables:
 | Tell every doctor and dentist that you take it. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm) |
 | Do not take aspirin, ibuprofen or naproxen unless we told you to. They raise the risk of bleeding. | [MedlinePlus: Apixaban](https://medlineplus.gov/druginfo/meds/a613032.html); [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Ask us before you take a new medicine, vitamin or herb. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm) |
+| Do not drink alcohol if you take warfarin. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm) |
 | Use a soft toothbrush and an electric razor. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm) |
 | Keep floors clear and use good light, so that you do not fall. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm) |
 | Stay away from contact sports. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm) |
-| Call us if: You have nosebleeds or your gums bleed. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm) |
-| Call us if: You have a lot of bruises. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm) |
-| Call us if: You are pregnant or plan to be. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm) |
+| Call us right away if: You have nosebleeds, your gums bleed, or your period is very heavy. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm); [MedlinePlus: Apixaban](https://medlineplus.gov/druginfo/meds/a613032.html) |
+| Call us right away if: You have a lot of bruises. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm) |
+| Call us right away if: You have a headache, or feel dizzy or weak. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm); [MedlinePlus: Apixaban](https://medlineplus.gov/druginfo/meds/a613032.html) |
+| Call us right away if: Your urine is red, pink or dark brown. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm); [MedlinePlus: Apixaban](https://medlineplus.gov/druginfo/meds/a613032.html) |
+| Call us right away if: You had a shot or a tube in your back, and your legs get weak or numb, or you cannot hold your urine or stool. | [MedlinePlus: Apixaban](https://medlineplus.gov/druginfo/meds/a613032.html) |
+| Call us right away if: You are pregnant or plan to be. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm) |
 | Call 911 or go to the emergency room if: You have a bad fall or hit your head, even if you feel fine. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm); [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
-| Call 911 or go to the emergency room if: You throw up blood, or your stool is black or bloody. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm); [MedlinePlus: Bleeding](https://medlineplus.gov/ency/article/000045.htm) |
+| Call 911 or go to the emergency room if: You cough up or throw up blood or something that looks like coffee grounds. | [MedlinePlus: Apixaban](https://medlineplus.gov/druginfo/meds/a613032.html); [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm) |
+| Call 911 or go to the emergency room if: Your stool is red, or black like tar. | [MedlinePlus: Apixaban](https://medlineplus.gov/druginfo/meds/a613032.html); [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm) |
 | Call 911 or go to the emergency room if: You bleed and it does not stop. | [MedlinePlus: Bleeding](https://medlineplus.gov/ency/article/000045.htm) |
-| Call 911 or go to the emergency room if: Your face droops, or one side of your body is weak. | [MedlinePlus: Stroke](https://medlineplus.gov/ency/article/000726.htm) |
+| Call 911 or go to the emergency room if: You have chest pain or trouble breathing, or your face or tongue swells. | [MedlinePlus: Apixaban](https://medlineplus.gov/druginfo/meds/a613032.html) |
+| Call 911 or go to the emergency room if: Your face droops, your speech is not clear, or one side of your body is weak. | [MedlinePlus: Stroke](https://medlineplus.gov/ency/article/000726.htm) |
 
 ### Care for your stitches (`stitches`)
 
@@ -441,10 +498,11 @@ How to read the tables:
 | If your care team gave you a daily limit, that limit counts. Ask us first if you have liver disease. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 | Call us right away if: The cut is red, hurts more, or has yellow pus. | [MedlinePlus: Laceration - sutures or staples - at home](https://medlineplus.gov/ency/patientinstructions/000498.htm) |
 | Call us right away if: You have a fever of 100 F or higher. | [MedlinePlus: Laceration - sutures or staples - at home](https://medlineplus.gov/ency/patientinstructions/000498.htm) |
-| Call us right away if: The cut opens, or a stitch comes out too soon. | [MedlinePlus: Laceration - sutures or staples - at home](https://medlineplus.gov/ency/patientinstructions/000498.htm) |
+| Call us right away if: The cut opens, its edges turn black, or a stitch comes out too soon. | [MedlinePlus: Laceration - sutures or staples - at home](https://medlineplus.gov/ency/patientinstructions/000498.htm); [MedlinePlus: How wounds heal](https://medlineplus.gov/ency/patientinstructions/000741.htm) |
 | Call us right away if: The skin around the cut gets numb or tingles. | [MedlinePlus: Laceration - sutures or staples - at home](https://medlineplus.gov/ency/patientinstructions/000498.htm) |
 | Call us right away if: It still hurts after you take pain medicine. | [MedlinePlus: Laceration - sutures or staples - at home](https://medlineplus.gov/ency/patientinstructions/000498.htm) |
 | Get care right away if: It bleeds and does not stop after 10 minutes of firm pressure. | [MedlinePlus: Laceration - sutures or staples - at home](https://medlineplus.gov/ency/patientinstructions/000498.htm) |
+| Get care right away if: You took too much acetaminophen, even if you feel fine. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 
 ### Vomiting and diarrhea from a virus (`stomach-virus`)
 
@@ -457,17 +515,20 @@ How to read the tables:
 | Eat small meals when you feel hungry again. | [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm); [NIDDK: Eating, Diet, & Nutrition for Viral Gastroenteritis (“Stomach Flu”)](https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/eating-diet-nutrition) |
 | Stay away from alcohol, coffee, fried food and very sweet drinks. | [MedlinePlus: When you have diarrhea](https://medlineplus.gov/ency/patientinstructions/000121.htm); [NIDDK: Eating, Diet, & Nutrition for Viral Gastroenteritis (“Stomach Flu”)](https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/eating-diet-nutrition) |
 | Do not take medicine to stop diarrhea if you have a fever or blood in your stool. | [NIDDK: Treatment of Viral Gastroenteritis (“Stomach Flu”)](https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/treatment) |
+| Do not give these medicines to a child. | [NIDDK: Treatment of Viral Gastroenteritis (“Stomach Flu”)](https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/treatment) |
 | Do not stop any of your pills by yourself. Ask us, above all about water pills. | [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm) |
 | Wash your hands with soap and water. Hand gel does not work well for this. | [CDC: How to Prevent Norovirus](https://www.cdc.gov/norovirus/prevention/index.html) |
 | Clean the toilet and the sink with bleach. | [CDC: How to Prevent Norovirus](https://www.cdc.gov/norovirus/prevention/index.html) |
 | Do not cook for others until you have been well for 2 days. | [CDC: How to Prevent Norovirus](https://www.cdc.gov/norovirus/prevention/index.html) |
-| Call us if: You cannot keep drinks down. | [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm) |
-| Call us if: The diarrhea lasts for more than a few days. | [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm) |
-| Call us if: You have not passed urine for 8 hours. | [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm) |
-| Call us if: There is blood in your stool. | [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm) |
-| Call us if: You feel dizzy or faint. | [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm) |
-| Call 911 if: You are confused or pass out. | [MedlinePlus: Dehydration](https://medlineplus.gov/ency/article/000982.htm) |
-| Call 911 if: You throw up blood, or your stool is black like tar. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm) |
+| Call us right away if: You cannot keep drinks down. | [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm); [NIDDK: Treatment of Viral Gastroenteritis (“Stomach Flu”)](https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/treatment) |
+| Call us right away if: You have not passed urine for 8 hours, or your mouth is very dry. | [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm); [NIDDK: Treatment of Viral Gastroenteritis (“Stomach Flu”)](https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/treatment) |
+| Call us right away if: You feel dizzy or faint. | [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm); [NIDDK: Treatment of Viral Gastroenteritis (“Stomach Flu”)](https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/treatment) |
+| Call us right away if: There is blood in your stool. | [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm) |
+| Call us right away if: The diarrhea lasts for more than a few days. | [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm) |
+| Call 911 if: You are confused, have a seizure or pass out. | [MedlinePlus: Dehydration](https://medlineplus.gov/ency/article/000982.htm) |
+| Call 911 if: You lost a lot of fluid, and you have a fever over 102 F, a very fast pulse or fast breathing. | [MedlinePlus: Dehydration](https://medlineplus.gov/ency/article/000982.htm) |
+| Call 911 if: You drink, and you still get worse. | [MedlinePlus: Dehydration](https://medlineplus.gov/ency/article/000982.htm) |
+| Call 911 if: You throw up blood or something that looks like coffee grounds, or your stool is black like tar. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm) |
 
 ### Stopping your blood thinner before a procedure (`stopping-blood-thinner`)
 
@@ -486,9 +547,11 @@ How to read the tables:
 | Call us if: Your procedure is moved to another day. | No medical statement |
 | Call us if: You do not know when to stop or when to start again. | [MedlinePlus: Apixaban](https://medlineplus.gov/druginfo/meds/a613032.html) |
 | Call us if: You did not take your pills as planned. | [MedlinePlus: Taking warfarin](https://medlineplus.gov/ency/patientinstructions/000292.htm) |
+| Call us right away if: You had a shot or a tube in your back, and your legs get weak or numb, or you cannot hold your urine or stool. | [MedlinePlus: Apixaban](https://medlineplus.gov/druginfo/meds/a613032.html) |
 | Call 911 if: Your face droops, your speech is not clear, or one side of your body is weak. | [MedlinePlus: Stroke](https://medlineplus.gov/ency/article/000726.htm) |
-| Call 911 if: You have chest pain or trouble breathing. | [MedlinePlus: Pulmonary embolus](https://medlineplus.gov/ency/article/000132.htm) |
+| Call 911 if: You have chest pain or trouble breathing. | [MedlinePlus: Pulmonary embolus](https://medlineplus.gov/ency/article/000132.htm); [MedlinePlus: Apixaban](https://medlineplus.gov/druginfo/meds/a613032.html) |
 | Call 911 if: You bleed and it does not stop when you press on it. | [MedlinePlus: Bleeding](https://medlineplus.gov/ency/article/000045.htm) |
+| Call 911 if: You throw up blood, or your stool is red or black like tar. | [MedlinePlus: Apixaban](https://medlineplus.gov/druginfo/meds/a613032.html); [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm) |
 
 ### Strep throat (`strep-throat`)
 
@@ -500,7 +563,9 @@ How to read the tables:
 | Take it for all 10 days. Do not stop when you feel better. | [MedlinePlus: Strep throat](https://medlineplus.gov/ency/article/000639.htm) |
 | Tell us before you start if you are allergic to an antibiotic. | [MedlinePlus: Anaphylaxis](https://medlineplus.gov/ency/article/000844.htm) |
 | You can take acetaminophen or ibuprofen for the pain, as the label or your care team says. | [MedlinePlus: Strep throat](https://medlineplus.gov/ency/article/000639.htm); [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html); [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
-| Ask us before you take ibuprofen if you have kidney disease or an ulcer, take a blood thinner, or are pregnant. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us before you take ibuprofen if you have heart disease or heart failure, high blood pressure, kidney or liver disease, or asthma. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us first if you have had a heart attack, a stroke or an ulcer, or if you are allergic to aspirin. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us first also if you take a blood thinner or are pregnant. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Never give aspirin to a child. | [CDC: Ear Infection Basics](https://www.cdc.gov/ear-infection/about/index.html) |
 | Drink warm tea or cold drinks. | [MedlinePlus: Strep throat](https://medlineplus.gov/ency/article/000639.htm) |
 | Rinse your throat with warm salt water a few times a day. | [MedlinePlus: Strep throat](https://medlineplus.gov/ency/article/000639.htm) |
@@ -508,8 +573,12 @@ How to read the tables:
 | Get a new toothbrush after 2 or 3 days. | [MedlinePlus: Strep throat](https://medlineplus.gov/ency/article/000639.htm) |
 | Do not share cups or forks. | [CDC: About Strep Throat](https://www.cdc.gov/group-a-strep/about/strep-throat.html) |
 | Call us if: You do not feel better 1 to 2 days after you start the antibiotic. | [MedlinePlus: Strep throat](https://medlineplus.gov/ency/article/000639.htm) |
-| Call us if: You get a rash. | [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
+| Call us if: You get a rash, or your joints swell and hurt. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
+| Call us if: You see blood when you spit. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
+| Call us if: A small child drools a lot, or a child drinks very little. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
 | Call 911 if: You have trouble breathing, or you cannot swallow. | [MedlinePlus: Pharyngitis - viral](https://medlineplus.gov/ency/article/001392.htm); [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
+| Call 911 if: You have chest pain or weakness on one side, or your speech is not clear. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Call 911 if: You took too much acetaminophen, even if you feel fine. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 | Call 911 if: Your face or tongue swells. | [MedlinePlus: Anaphylaxis](https://medlineplus.gov/ency/article/000844.htm) |
 
 ### Type 1 diabetes: the basics (`type-1-diabetes`)
@@ -521,7 +590,8 @@ How to read the tables:
 | Take your insulin the way we showed you. Do not skip it when you are sick. | [MedlinePlus: Diabetes - when you are sick](https://medlineplus.gov/ency/patientinstructions/000079.htm); [CDC: Managing Sick Days](https://www.cdc.gov/diabetes/living-with/managing-sick-days.html) |
 | Check your blood sugar as often as we told you, or wear a sensor. | [NIDDK: Type 1 Diabetes](https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes) |
 | Always carry fast sugar, such as glucose tablets. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
-| Tell the people you live with what low blood sugar looks like, and how to help. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
+| Ask us for a glucagon kit. It raises very low blood sugar. | [NIDDK: Low Blood Glucose (Hypoglycemia)](https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia); [MedlinePlus: Diabetes - when you are sick](https://medlineplus.gov/ency/patientinstructions/000079.htm) |
+| Show the people at home what low blood sugar looks like, and how to use the kit. | [NIDDK: Low Blood Glucose (Hypoglycemia)](https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia) |
 | Low means below 70. You may shake, sweat or feel hungry. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
 | Take 15 grams of fast sugar, such as 4 glucose tablets or half a cup of juice. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
 | Check again after 15 minutes. Take 15 grams more if it is still below 70. | [CDC: Treatment of Low Blood Sugar](https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html) |
@@ -532,10 +602,13 @@ How to read the tables:
 | Call us if: Your blood sugar is often low. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
 | Call 911 or go to the emergency room if: Your blood sugar stays at 300 or above. | [CDC: Diabetic Ketoacidosis](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html) |
 | Call 911 or go to the emergency room if: You have ketones in your urine. | [CDC: Managing Sick Days](https://www.cdc.gov/diabetes/living-with/managing-sick-days.html); [CDC: Diabetic Ketoacidosis](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html) |
-| Call 911 or go to the emergency room if: You throw up and cannot keep food or drinks down. | [CDC: Diabetic Ketoacidosis](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html) |
+| Call 911 or go to the emergency room if: You throw up and cannot keep food or drinks down. | [CDC: Diabetic Ketoacidosis](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html); [CDC: Managing Sick Days](https://www.cdc.gov/diabetes/living-with/managing-sick-days.html) |
 | Call 911 or go to the emergency room if: Your breath smells like fruit, or it is hard to breathe. | [CDC: Diabetic Ketoacidosis](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html) |
-| Call 911 or go to the emergency room if: Low blood sugar does not get better with sugar. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
-| Call 911 or go to the emergency room if: A person with low blood sugar is not alert or cannot be woken up. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
+| Call 911 or go to the emergency room if: Low blood sugar does not get better with sugar, or it stays below 60. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm); [MedlinePlus: Type 1 diabetes](https://medlineplus.gov/ency/article/000305.htm) |
+| Call 911 or go to the emergency room if: You are not alert or cannot be woken up, or somebody gave you glucagon. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm); [NIDDK: Low Blood Glucose (Hypoglycemia)](https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia) |
+| Call 911 or go to the emergency room if: You have chest pain or pressure, or a seizure. | [MedlinePlus: Type 1 diabetes](https://medlineplus.gov/ency/article/000305.htm) |
+| Call 911 or go to the emergency room if: Your skin is red and painful, and the red part spreads fast. | [MedlinePlus: Type 1 diabetes](https://medlineplus.gov/ency/article/000305.htm) |
+| Call 911 or go to the emergency room if: You are sick, and you lose 5 pounds, throw up or have bad diarrhea for more than 6 hours, or have a fever over 101 F for 24 hours. | [CDC: Managing Sick Days](https://www.cdc.gov/diabetes/living-with/managing-sick-days.html) |
 
 ### Type 2 diabetes: the basics (`type-2-diabetes`)
 
@@ -554,13 +627,19 @@ How to read the tables:
 | Have your eyes checked once a year. | [MedlinePlus: Type 2 diabetes](https://medlineplus.gov/ency/article/000313.htm) |
 | First take 15 grams of fast sugar, such as 4 glucose tablets or half a cup of juice. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
 | Check again after 15 minutes. Take 15 grams more if it is still below 70. | [CDC: Treatment of Low Blood Sugar](https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html) |
+| Do not drive when it is low. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
 | Then call us, so that we can look at your medicine. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
 | Call us right away if: Your blood sugar is above 240 for more than 1 day. | [MedlinePlus: Diabetes - when you are sick](https://medlineplus.gov/ency/patientinstructions/000079.htm) |
 | Call us right away if: You throw up, or you drink much less than usual. You may have to stop metformin for a time. | [MedlinePlus: Metformin](https://medlineplus.gov/druginfo/meds/a696005.html) |
 | Call us right away if: A cut on your foot does not start to heal after a few days. | [NIDDK: Diabetes & Foot Problems](https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems) |
 | Call 911 or go to the emergency room if: Your blood sugar stays at 300 or above. | [CDC: Diabetic Ketoacidosis](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html) |
-| Call 911 or go to the emergency room if: You are confused, or nobody can wake you up. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
-| Call 911 or go to the emergency room if: You have chest pain or trouble breathing. | [MedlinePlus: Heart attack](https://medlineplus.gov/ency/article/000195.htm) |
+| Call 911 or go to the emergency room if: You throw up and cannot keep food or drinks down. | [CDC: Diabetic Ketoacidosis](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html); [CDC: Managing Sick Days](https://www.cdc.gov/diabetes/living-with/managing-sick-days.html) |
+| Call 911 or go to the emergency room if: Low blood sugar does not get better with sugar, or it stays below 60. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm); [MedlinePlus: Type 2 diabetes](https://medlineplus.gov/ency/article/000313.htm) |
+| Call 911 or go to the emergency room if: You are confused, you faint or have a seizure, or nobody can wake you up. | [MedlinePlus: Type 2 diabetes](https://medlineplus.gov/ency/article/000313.htm); [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
+| Call 911 or go to the emergency room if: You have chest pain or pressure, or trouble breathing. | [MedlinePlus: Type 2 diabetes](https://medlineplus.gov/ency/article/000313.htm) |
+| Call 911 or go to the emergency room if: Your breath smells like fruit. | [CDC: Diabetic Ketoacidosis](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html) |
+| Call 911 or go to the emergency room if: Your skin is red and painful, and the red part spreads fast. | [MedlinePlus: Type 2 diabetes](https://medlineplus.gov/ency/article/000313.htm) |
+| Call 911 or go to the emergency room if: You are sick, and you lose 5 pounds, throw up or have bad diarrhea for more than 6 hours, or have a fever over 101 F for 24 hours. | [CDC: Managing Sick Days](https://www.cdc.gov/diabetes/living-with/managing-sick-days.html) |
 
 ### Sore throat from a virus (`viral-sore-throat`)
 
@@ -572,7 +651,9 @@ How to read the tables:
 | A throat swab can show if it is a germ called strep. | [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
 | Drink often. Warm tea and cold drinks are both fine. | [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
 | You can take acetaminophen or ibuprofen for the pain, as the label or your care team says. | [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm); [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html); [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
-| Ask us before you take ibuprofen if you have kidney disease or an ulcer, take a blood thinner, or are pregnant. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us before you take ibuprofen if you have heart disease or heart failure, high blood pressure, kidney or liver disease, or asthma. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us first if you have had a heart attack, a stroke or an ulcer, or if you are allergic to aspirin. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us first also if you take a blood thinner or are pregnant. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Never give aspirin to a child. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
 | Rinse your throat with warm salt water a few times a day. | [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
 | Suck on ice chips or throat drops. Do not give throat drops to a small child. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html); [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
@@ -582,8 +663,11 @@ How to read the tables:
 | Call us if: The sore throat does not get better after several days. | [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
 | Call us if: You have a high fever or a rash. | [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
 | Call us if: You see blood when you spit. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
-| Call us if: A child drinks very little. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
+| Call us if: A small child drools a lot, or a child drinks very little. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
+| Call us if: Your joints swell and hurt. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
 | Call 911 if: You have trouble breathing. | [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
+| Call 911 if: You have chest pain or weakness on one side, or your speech is not clear. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Call 911 if: You took too much acetaminophen, even if you feel fine. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 | Call 911 if: It is so hard to swallow that you cannot drink. | [MedlinePlus: Pharyngitis - viral](https://medlineplus.gov/ency/article/001392.htm) |
 
 ## The first kept-back library (6)
@@ -608,11 +692,15 @@ How to read the tables:
 | Do not play sports until we have checked you. | [MedlinePlus: Concussion in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000126.htm) |
 | Call us if: You are not better after 2 to 3 weeks. | [MedlinePlus: Concussion in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000126.htm) |
 | Call us if: You feel very sad or worried, or you do not sleep well. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
+| Call us right away if: You have a fever, a stiff neck or double vision. | [MedlinePlus: Concussion in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000126.htm) |
 | Call 911 if: The headache gets worse and does not go away. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
 | Call 911 if: You throw up again and again. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
-| Call 911 if: You have a seizure, or you are very hard to wake up. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
-| Call 911 if: You are weak or numb, or your speech is not clear. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
-| Call 911 if: You are confused or act in a strange way. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
+| Call 911 if: You pass out, have a seizure, or are very hard to wake up. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
+| Call 911 if: One pupil is bigger than the other. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
+| Call 911 if: Fluid or blood comes out of your nose or ears. | [MedlinePlus: Concussion in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000126.htm) |
+| Call 911 if: You are weak or numb, lose your balance, or your speech is not clear. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
+| Call 911 if: You are confused or restless, do not know people or places, or act in a strange way. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
+| Call 911 if: You took too much acetaminophen, even if you feel fine. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 
 ### Vivir con asma (`es-asma`)
 
@@ -630,11 +718,17 @@ How to read the tables:
 | Póngase la vacuna de la gripe. Es muy importante para las personas con asma. | [CDC: Flu and People with Asthma](https://www.cdc.gov/flu/highrisk/asthma.htm) |
 | No tome aspirina, ibuprofeno ni naproxeno si le provocan el asma. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
 | Llámenos si: Usa el inhalador de alivio rápido 2 veces a la semana o más. | [MedlinePlus: Asthma - quick-relief drugs](https://medlineplus.gov/ency/patientinstructions/000008.htm) |
-| Llámenos si: Su ataque necesita más medicina de la que dice su plan. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
-| Llámenos si: Empeora, o la medicina no le ayuda. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
-| Llame al 911 si: Le cuesta tanto respirar que casi no puede caminar ni hablar. | [MedlinePlus: Signs of an asthma attack](https://medlineplus.gov/ency/patientinstructions/000062.htm) |
-| Llame al 911 si: Tiene los labios o las uñas azules o grises. | [MedlinePlus: Signs of an asthma attack](https://medlineplus.gov/ency/patientinstructions/000062.htm) |
+| Llámenos de inmediato si: Su ataque necesita más medicina de la que dice su plan. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
+| Llámenos de inmediato si: Empeora, o la medicina no le ayuda. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
+| Llámenos de inmediato si: Le falta el aire al hablar. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
+| Llámenos de inmediato si: Su flujo máximo es del 50 al 80 por ciento de su mejor número. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
+| Llámenos de inmediato si: El corazón le late rápido o sin ritmo después del inhalador de alivio rápido. | [MedlinePlus: Asthma - quick-relief drugs](https://medlineplus.gov/ency/patientinstructions/000008.htm) |
+| Llame al 911 si: Le cuesta tanto respirar que casi no puede caminar ni hablar, o se encorva. | [MedlinePlus: Signs of an asthma attack](https://medlineplus.gov/ency/patientinstructions/000062.htm) |
+| Llame al 911 si: Le falta mucho el aire en reposo, o eso le da mucho miedo. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
+| Llame al 911 si: Tiene un dolor de pecho muy fuerte, o el pulso muy rápido. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
+| Llame al 911 si: Tiene los labios, la cara o las uñas azules o grises. | [MedlinePlus: Signs of an asthma attack](https://medlineplus.gov/ency/patientinstructions/000062.htm); [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
 | Llame al 911 si: Está confundido o tiene mucho sueño. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
+| Llame al 911 si: Su flujo máximo es de menos del 50 por ciento de su mejor número. | [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
 
 ### Gout flare (`gout-flare`)
 
@@ -644,7 +738,8 @@ How to read the tables:
 | The joint gets warm, red and very sore. It is often the big toe, the knee or the ankle. | [MedlinePlus: Gout](https://medlineplus.gov/ency/article/000422.htm) |
 | Start your medicine as soon as you can. | [MedlinePlus: Gout](https://medlineplus.gov/ency/article/000422.htm) |
 | Ibuprofen or naproxen can help with the pain and the swelling. Take it as the label or your care team says. | [MedlinePlus: Gout](https://medlineplus.gov/ency/article/000422.htm); [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
-| Ask us before you take ibuprofen or naproxen if you have kidney disease or heart failure, or if you have had an ulcer. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us before you take them if you have heart disease or heart failure, high blood pressure, kidney or liver disease, or asthma. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us first if you have had a heart attack, a stroke or an ulcer, or if you are allergic to aspirin. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Ask us first also if you take a blood thinner or are pregnant. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | There are other medicines for a flare, such as colchicine. We tell you which one is right for you. | [MedlinePlus: Gout](https://medlineplus.gov/ency/article/000422.htm) |
 | If you already take a pill to lower uric acid, do not stop it by yourself. | [MedlinePlus: Allopurinol](https://medlineplus.gov/druginfo/meds/a682673.html) |
@@ -657,6 +752,8 @@ How to read the tables:
 | Call us if: You get lumps under the skin near a joint. | [MedlinePlus: Gout](https://medlineplus.gov/ency/article/000422.htm) |
 | Get care right away if: You have a fever or chills with a hot joint. | [MedlinePlus: Septic arthritis](https://medlineplus.gov/ency/article/000430.htm) |
 | Get care right away if: You cannot move the arm or leg with the sore joint. | [MedlinePlus: Septic arthritis](https://medlineplus.gov/ency/article/000430.htm) |
+| Call 911 if: You have chest pain, trouble breathing, weakness on one side, or your speech is not clear. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Call 911 if: You throw up blood, or your stool is black like tar. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm); [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 
 ### Passing a kidney stone at home (`kidney-stone`)
 
@@ -666,7 +763,8 @@ How to read the tables:
 | It can block your urine and cause strong pain. A small stone may pass by itself. | [MedlinePlus: Kidney stones - self-care](https://medlineplus.gov/ency/patientinstructions/000135.htm); [NIDDK: Treatment for Kidney Stones](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/treatment) |
 | Drink enough to make about 2 liters of light-colored urine a day. Water is best. | [MedlinePlus: Kidney stones - self-care](https://medlineplus.gov/ency/patientinstructions/000135.htm) |
 | You can take ibuprofen for the pain, as the label or your care team says. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
-| Ask us before you take ibuprofen if you have kidney disease or heart failure, or if you have had an ulcer. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us before you take ibuprofen if you have heart disease or heart failure, high blood pressure, kidney or liver disease, or asthma. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us first if you have had a heart attack, a stroke or an ulcer, or if you are allergic to aspirin. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Ask us first also if you take a blood thinner or are pregnant. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | If we ask you to, strain your urine and catch the stone. | [MedlinePlus: Kidney stones - self-care](https://medlineplus.gov/ency/patientinstructions/000135.htm) |
 | Bring us the stone. The lab can tell what kind it is. | [NIDDK: Treatment for Kidney Stones](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/treatment) |
@@ -674,11 +772,14 @@ How to read the tables:
 | Do not cut out milk or cheese unless we told you to. Your body needs some calcium. | [MedlinePlus: Kidney stones - self-care](https://medlineplus.gov/ency/patientinstructions/000135.htm) |
 | Drink fresh lemonade, or eat lemons and oranges. | [MedlinePlus: Kidney stones - self-care](https://medlineplus.gov/ency/patientinstructions/000135.htm) |
 | Ask us before you take vitamin C, vitamin D or calcium pills. | [MedlinePlus: Kidney stones - self-care](https://medlineplus.gov/ency/patientinstructions/000135.htm) |
-| Call us if: The pain in your back or side is strong and does not go away. | [MedlinePlus: Kidney stones - self-care](https://medlineplus.gov/ency/patientinstructions/000135.htm) |
-| Call us if: You see blood in your urine. | [MedlinePlus: Kidney stones - self-care](https://medlineplus.gov/ency/patientinstructions/000135.htm) |
-| Call us if: It burns when you pass urine, or your urine smells bad. | [MedlinePlus: Kidney stones - self-care](https://medlineplus.gov/ency/patientinstructions/000135.htm) |
+| Call us right away if: The pain in your back or side is strong and does not go away. | [MedlinePlus: Kidney stones - self-care](https://medlineplus.gov/ency/patientinstructions/000135.htm); [NIDDK: Symptoms & Causes of Kidney Stones](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/symptoms-causes) |
+| Call us right away if: You see blood in your urine. | [MedlinePlus: Kidney stones - self-care](https://medlineplus.gov/ency/patientinstructions/000135.htm); [NIDDK: Symptoms & Causes of Kidney Stones](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/symptoms-causes) |
+| Call us right away if: It burns when you pass urine, or your urine smells bad. | [MedlinePlus: Kidney stones - self-care](https://medlineplus.gov/ency/patientinstructions/000135.htm); [NIDDK: Symptoms & Causes of Kidney Stones](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/symptoms-causes) |
 | Get care right away if: You have a fever or chills. | [MedlinePlus: Kidney stones - self-care](https://medlineplus.gov/ency/patientinstructions/000135.htm) |
-| Get care right away if: You throw up and cannot keep drinks down. | [NIDDK: Treatment for Kidney Stones](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/treatment) |
+| Get care right away if: You throw up. | [MedlinePlus: Kidney stones - self-care](https://medlineplus.gov/ency/patientinstructions/000135.htm); [NIDDK: Symptoms & Causes of Kidney Stones](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/symptoms-causes) |
+| Get care right away if: You cannot pass urine, or only a little. | [NIDDK: Symptoms & Causes of Kidney Stones](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/symptoms-causes) |
+| Call 911 if: You have chest pain, trouble breathing, weakness on one side, or your speech is not clear. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Call 911 if: You throw up blood, or your stool is black like tar. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm); [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 
 ### Iron pills for low iron (`low-iron`)
 
@@ -716,9 +817,10 @@ How to read the tables:
 | It can take several weeks until you feel a change. | [MedlinePlus: Levothyroxine](https://medlineplus.gov/druginfo/meds/a682461.html) |
 | We check your blood every few months at first. After that, we check it once a year. | [MedlinePlus: Hypothyroidism](https://medlineplus.gov/ency/article/000353.htm) |
 | Call us if: You are pregnant or plan to be. | [MedlinePlus: Levothyroxine](https://medlineplus.gov/druginfo/meds/a682461.html) |
-| Call us if: You lose weight fast, sweat a lot, or feel shaky and restless. | [MedlinePlus: Hypothyroidism](https://medlineplus.gov/ency/article/000353.htm) |
 | Call us if: You do not feel better, or you feel worse. | [MedlinePlus: Hypothyroidism](https://medlineplus.gov/ency/article/000353.htm) |
-| Call us if: Your heart beats fast or hard. | [MedlinePlus: Hypothyroidism](https://medlineplus.gov/ency/article/000353.htm) |
+| Call us right away if: Your heart beats fast or hard, or out of rhythm. | [MedlinePlus: Levothyroxine](https://medlineplus.gov/druginfo/meds/a682461.html); [MedlinePlus: Hypothyroidism](https://medlineplus.gov/ency/article/000353.htm) |
+| Call us right away if: You lose weight fast, sweat a lot, or feel shaky and restless. | [MedlinePlus: Levothyroxine](https://medlineplus.gov/druginfo/meds/a682461.html) |
+| Call us right away if: You get hives, or your hands, feet or legs swell. | [MedlinePlus: Levothyroxine](https://medlineplus.gov/druginfo/meds/a682461.html) |
 | Call 911 if: You have chest pain or trouble breathing. | [MedlinePlus: Heart attack](https://medlineplus.gov/ency/article/000195.htm) |
 
 ## The second kept-back library (9)
@@ -786,8 +888,9 @@ How to read the tables:
 | Llámenos de inmediato si: Le duelen los músculos o los siente débiles, y no sabe por qué. | [MedlinePlus: How to take statins](https://medlineplus.gov/ency/patientinstructions/000748.htm) |
 | Llámenos de inmediato si: Su orina es oscura, o la piel o los ojos se le ponen amarillos. | [MedlinePlus: How to take statins](https://medlineplus.gov/ency/patientinstructions/000748.htm); [MedlinePlus: Atorvastatin](https://medlineplus.gov/druginfo/meds/a600045.html) |
 | Llámenos de inmediato si: Tiene fiebre. | [MedlinePlus: How to take statins](https://medlineplus.gov/ency/patientinstructions/000748.htm) |
-| Llame al 911 si: Tiene dolor o presión en el pecho, o un dolor que va al brazo o a la mandíbula. | [MedlinePlus: Heart attack](https://medlineplus.gov/ency/article/000195.htm) |
-| Llame al 911 si: Se le cae un lado de la cara, o tiene débil un lado del cuerpo. | [MedlinePlus: Stroke](https://medlineplus.gov/ency/article/000726.htm) |
+| Llame al 911 si: Tiene dolor o presión en el pecho, o un dolor que va al brazo, al cuello o a la mandíbula. | [MedlinePlus: Heart attack](https://medlineplus.gov/ency/article/000195.htm) |
+| Llame al 911 si: Se le cae un lado de la cara, le cuesta hablar o tiene débil un lado del cuerpo. | [MedlinePlus: Stroke](https://medlineplus.gov/ency/article/000726.htm) |
+| Llame al 911 si: Se le hincha la cara o la lengua, o le cuesta respirar. | [MedlinePlus: Atorvastatin](https://medlineplus.gov/druginfo/meds/a600045.html) |
 
 ### Hay fever (`hay-fever`)
 
@@ -807,6 +910,7 @@ How to read the tables:
 | Call us if: Your nose does not get better with medicine. | [MedlinePlus: Allergic rhinitis - self-care](https://medlineplus.gov/ency/patientinstructions/000547.htm) |
 | Call us if: You wheeze or cough more. | [MedlinePlus: Allergic rhinitis - self-care](https://medlineplus.gov/ency/patientinstructions/000547.htm) |
 | Call us if: Your signs are very strong. | [MedlinePlus: Allergic rhinitis - self-care](https://medlineplus.gov/ency/patientinstructions/000547.htm) |
+| Call us right away if: Your heart beats fast, or you feel dizzy, after you take a decongestant. | [MedlinePlus: Pseudoephedrine](https://medlineplus.gov/druginfo/meds/a682619.html) |
 | Call 911 if: Your face or tongue swells, or you have trouble breathing. | [MedlinePlus: Anaphylaxis](https://medlineplus.gov/ency/article/000844.htm) |
 
 ### Heel pain from a sore foot band (`heel-pain`)
@@ -822,7 +926,8 @@ How to read the tables:
 | Wear shoes with good support and soft padding. A heel cup can help too. | [MedlinePlus: Plantar fasciitis](https://medlineplus.gov/ency/article/007021.htm); [MedlinePlus: Heel pain](https://medlineplus.gov/ency/article/003181.htm) |
 | A night splint can stretch your foot while you sleep. | [MedlinePlus: Plantar fasciitis](https://medlineplus.gov/ency/article/007021.htm) |
 | You can take ibuprofen for the pain, as the label or your care team says. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
-| Ask us before you take ibuprofen if you have kidney disease or heart failure, or if you have had an ulcer. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us before you take ibuprofen if you have heart disease or heart failure, high blood pressure, kidney or liver disease, or asthma. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Ask us first if you have had a heart attack, a stroke or an ulcer, or if you are allergic to aspirin. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Ask us first also if you take a blood thinner or are pregnant. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Keep your calf and your foot flexible. | [MedlinePlus: Plantar fasciitis](https://medlineplus.gov/ency/article/007021.htm) |
 | Do not do too much at once. | [MedlinePlus: Plantar fasciitis](https://medlineplus.gov/ency/article/007021.htm) |
@@ -831,6 +936,8 @@ How to read the tables:
 | Call us if: The pain gets worse, or it is sudden and very strong. | [MedlinePlus: Heel pain](https://medlineplus.gov/ency/article/003181.htm) |
 | Call us if: Your heel is red or swollen. | [MedlinePlus: Heel pain](https://medlineplus.gov/ency/article/003181.htm) |
 | Call us if: You cannot put weight on your foot, even after rest. | [MedlinePlus: Heel pain](https://medlineplus.gov/ency/article/003181.htm) |
+| Call 911 if: You have chest pain, trouble breathing, weakness on one side, or your speech is not clear. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
+| Call 911 if: You throw up blood, or your stool is black like tar. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm); [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 
 ### High cholesterol (`high-cholesterol`)
 
@@ -852,8 +959,9 @@ How to read the tables:
 | Call us right away if: Your muscles hurt or feel weak, and you do not know why. | [MedlinePlus: How to take statins](https://medlineplus.gov/ency/patientinstructions/000748.htm) |
 | Call us right away if: Your urine is dark, or your skin or eyes turn yellow. | [MedlinePlus: How to take statins](https://medlineplus.gov/ency/patientinstructions/000748.htm); [MedlinePlus: Atorvastatin](https://medlineplus.gov/druginfo/meds/a600045.html) |
 | Call us right away if: You have a fever. | [MedlinePlus: How to take statins](https://medlineplus.gov/ency/patientinstructions/000748.htm) |
-| Call 911 if: You have chest pain or pressure, or pain that goes to your arm or jaw. | [MedlinePlus: Heart attack](https://medlineplus.gov/ency/article/000195.htm) |
-| Call 911 if: Your face droops, or one side of your body is weak. | [MedlinePlus: Stroke](https://medlineplus.gov/ency/article/000726.htm) |
+| Call 911 if: You have chest pain or pressure, or pain that goes to your arm, neck or jaw. | [MedlinePlus: Heart attack](https://medlineplus.gov/ency/article/000195.htm) |
+| Call 911 if: Your face droops, your speech is not clear, or one side of your body is weak. | [MedlinePlus: Stroke](https://medlineplus.gov/ency/article/000726.htm) |
+| Call 911 if: Your face or tongue swells, or you have trouble breathing. | [MedlinePlus: Atorvastatin](https://medlineplus.gov/druginfo/meds/a600045.html) |
 
 ### Trouble sleeping (`insomnia`)
 
@@ -894,7 +1002,7 @@ How to read the tables:
 | Do not share towels or eye makeup. | [MedlinePlus: Conjunctivitis or pink eye](https://medlineplus.gov/ency/article/001010.htm) |
 | Use a clean pillowcase every day. | [MedlinePlus: Conjunctivitis or pink eye](https://medlineplus.gov/ency/article/001010.htm) |
 | Ask us when you can go back to work or school. | [CDC: About Pink Eye](https://www.cdc.gov/conjunctivitis/about/index.html) |
-| Call us right away if: Your eye hurts a lot, or light bothers it. | [CDC: How to Treat Pink Eye](https://www.cdc.gov/conjunctivitis/treatment/index.html); [MedlinePlus: Conjunctivitis or pink eye](https://medlineplus.gov/ency/article/001010.htm) |
+| Call us right away if: Your eye hurts a lot, light bothers it, or you also have a headache. | [MedlinePlus: Conjunctivitis or pink eye](https://medlineplus.gov/ency/article/001010.htm); [CDC: How to Treat Pink Eye](https://www.cdc.gov/conjunctivitis/treatment/index.html) |
 | Call us right away if: You do not see clearly after you wipe your eye. | [CDC: How to Treat Pink Eye](https://www.cdc.gov/conjunctivitis/treatment/index.html) |
 | Call us right away if: Your eye is very red. | [CDC: How to Treat Pink Eye](https://www.cdc.gov/conjunctivitis/treatment/index.html) |
 | Call us right away if: The skin around your eye swells or gets red. | [MedlinePlus: Conjunctivitis or pink eye](https://medlineplus.gov/ency/article/001010.htm) |
@@ -918,12 +1026,14 @@ How to read the tables:
 | Stay off work until you feel better. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
 | Get a flu shot every year. Ask us about the pneumonia shot. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
 | Wash your hands often. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
-| Call us or call 911 if: It gets harder to breathe, or you breathe faster than before. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
-| Call us or call 911 if: Your chest hurts when you take a deep breath. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
-| Call us or call 911 if: Your fever comes back. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
-| Call us or call 911 if: You cough up dark mucus or blood. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
-| Call us or call 911 if: You feel sleepy or confused. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
-| Call us or call 911 if: The tips of your fingers look blue. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
+| Call us right away if: You breathe faster than before. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
+| Call us right away if: Your chest hurts when you take a deep breath. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
+| Call us right away if: Your fever comes back. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
+| Call us right away if: You cough up dark mucus or blood. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
+| Call us right away if: You have headaches more often than usual. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
+| Call 911 if: It gets harder to breathe, you cannot get a deep breath, or you must lean forward to breathe. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
+| Call 911 if: You feel sleepy or confused. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm) |
+| Call 911 if: Your lips or the tips of your fingers look blue. | [MedlinePlus: Pneumonia in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000017.htm); [MedlinePlus: Signs of an asthma attack](https://medlineplus.gov/ency/patientinstructions/000062.htm) |
 
 ## Handouts that may never be shown (2)
 
@@ -942,3 +1052,51 @@ How to read the tables:
 | Drink often. | [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
 | Rest. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
 | Ask us which medicine you can take for the pain. | No medical statement |
+
+## Emergency signs, page by page
+
+A second AI session found lines that put an emergency sign too low. So on December 23, 2026 we went over every handout again with one question: **which signs does a page that we name list under 911, the emergency room or "right away", that our text did not have, or put lower?** The middle column is about the texts before this check. Each sign in it is now in the text, at the level of the page or higher. This is not a clinical review either.
+
+| Handout | What the text did not have, or put lower |
+|---|---|
+| Acid reflux (GERD) (`acid-reflux`) | Squeezing, crushing or pressure in the chest. Vomit like coffee grounds. Maroon stool. Pain in the neck. |
+| Ankle sprain (`ankle-sprain`) | A joint out of place, very strong pain, a pop and a joint that cannot be used (Sprains). Weakness on one side and unclear speech while taking ibuprofen. Blood in vomit and black stool. |
+| Living with asthma (`asthma`) | Under "Call us", and now "right away": more medicine than the plan says, getting worse. New: short of breath while talking, peak flow of 50 to 80 percent, a fast heartbeat after the inhaler. New under 911: short of breath at rest, very bad chest pain, fast pulse, great fear, hunching over, peak flow under 50 percent. |
+| Bladder infection in women (`bladder-infection`) | Nothing. The pages list fever, chills, back or side pain and vomiting as "right away", and the text has them there. |
+| A broken bone in a cast or splint (`broken-bone`) | White skin, tingling, and a cough that starts suddenly. Too much acetaminophen. |
+| Living with COPD (`copd`) | Nothing under 911: the page has a fast increase in shortness of breath, and the text has it. Two signs that a page has under "contact your provider" are now under 911, because other pages have them there: chest pain, and no full sentences. |
+| Ear infection in children (`ear-infection-children`) | A fever in a child under 6 months ("right away"). Swelling around the ear and twitching of the face, which the page has under "contact your provider". Too much acetaminophen. |
+| Diabetes tipo 2: lo básico (`es-diabetes-tipo-2`) | The same as in the English text. |
+| Dolor en la parte baja de la espalda (`es-dolor-espalda`) | The same as in the English text. |
+| Fiebre en niños (`es-fiebre-ninos`) | The same as in the English text. |
+| Presión arterial alta (`es-presion-alta`) | The same as in the English text. |
+| Fever in adults (`fever-adults`) | The whole "Call us" part is "right away" on the page. New there: bruises, a fever that comes and goes, travel. New under 911: cannot walk, blue tongue or nails, too much acetaminophen. |
+| Fever in children (`fever-children`) | Under "Call us right away", and now 911: a new rash. New under 911: bruises, cannot be calmed down, cannot walk, will not move an arm or leg, a very bad headache, blue tongue or nails, too much acetaminophen. New under "right away": a fever that comes back, not more alert when it comes down, a long-term illness. |
+| High blood pressure (`high-blood-pressure`) | Chest pain or trouble breathing with any number. One of the two numbers is enough. Sudden belly or back pain, numbness. Above 180 or 120 without other signs was under "Call us". One page says that it needs care at once, so it is now "right away". |
+| Low back pain (`low-back-pain`) | Under "Call us", and now "right away": pain below the knee, pain at night. New: worse when lying down, cannot get comfortable, trouble walking or keeping balance, blood in the urine or burning, a history of cancer, a red or swollen back. New under 911: the emergency signs of the ibuprofen page. |
+| Migraine (`migraine`) | Loss of balance, confusion or memory loss, a headache that gets worse for 24 hours, one after a hit, exercise or sex, a red and painful eye, a new headache with cancer, a weak immune system or an age over 50. Chest, neck or jaw pain after a triptan. |
+| Starting a blood thinner (`starting-blood-thinner`) | Chest pain, trouble breathing, a swollen face or tongue, coughing up blood, vomit like coffee grounds. Under "right away": headache, dizzy, weak, red or brown urine, a heavy period, and weak legs after a shot or tube in the back. The older "Call us" part is now "right away" too. |
+| Care for your stitches (`stitches`) | Black edges of the cut ("right away"). Too much acetaminophen. |
+| Vomiting and diarrhea from a virus (`stomach-virus`) | Seizure, fever over 102 F, fast pulse or breathing, worse in spite of drinking (Dehydration). The signs of fluid loss were under "Call us", and one page says "right away". |
+| Stopping your blood thinner before a procedure (`stopping-blood-thinner`) | Weak or numb legs, or no control of urine or stool, after a shot or tube in the back. Blood in vomit, red or black stool. |
+| Strep throat (`strep-throat`) | Nothing in the pages about strep. From the pages about the medicines: the emergency signs of ibuprofen, and too much acetaminophen. The CDC page also lists swollen joints, blood when spitting, and drooling, without a time. They are now under "Call us". |
+| Type 1 diabetes: the basics (`type-1-diabetes`) | Chest pain, a seizure, red and painful skin that spreads, a call after glucagon, blood sugar that stays below 60, and the same signs on sick days as for type 2. |
+| Type 2 diabetes: the basics (`type-2-diabetes`) | Cannot keep food or drinks down. Low blood sugar that does not get better, or stays below 60. Fainting, a seizure. Breath that smells like fruit. Red, painful skin that spreads. On sick days: 5 pounds lost, vomiting or bad diarrhea for more than 6 hours, a fever over 101 F for 24 hours. |
+| Sore throat from a virus (`viral-sore-throat`) | The same as for strep throat. |
+| Concussion: care at home (`concussion`) | One pupil bigger, passing out, loss of balance, restless, does not know people or places (CDC). Fluid or blood from the nose or ears, fever, stiff neck and double vision (MedlinePlus, "contact your provider sooner"). Too much acetaminophen. |
+| Vivir con asma (`es-asma`) | The same as in the English text. |
+| Gout flare (`gout-flare`) | Nothing about gout. New: the emergency signs of the ibuprofen page. |
+| Passing a kidney stone at home (`kidney-stone`) | The page of NIDDK says "right away" for all signs, and three of them were under "Call us". New: cannot pass urine. Any vomiting, not only when drinks do not stay down. The emergency signs of the ibuprofen page. |
+| Iron pills for low iron (`low-iron`) | Nothing. Black and sticky stool, red streaks and belly pain are "right away" on the page and in the text. For a child who swallows iron, the page and the text name poison control. |
+| Low thyroid: taking levothyroxine (`low-thyroid`) | A fast heartbeat, restless, sweating: under "Call us", and now "right away". New: hives, swelling. |
+| Constipation (`constipation`) | Nothing. The pages have no part for 911. Black stool and blood in vomit are from the page about heartburn. |
+| Living with eczema (`eczema`) | Nothing. The pages have no part for 911. |
+| Colesterol alto (`es-colesterol`) | The same as in the English text. |
+| Hay fever (`hay-fever`) | A fast heartbeat or feeling dizzy after a decongestant ("immediately" on the page about pseudoephedrine). |
+| Heel pain from a sore foot band (`heel-pain`) | Nothing about heel pain. New: the emergency signs of the ibuprofen page. |
+| High cholesterol (`high-cholesterol`) | A swollen face or tongue, trouble breathing (page about the statin). Unclear speech (Stroke). |
+| Trouble sleeping (`insomnia`) | Nothing. Thoughts of self-harm are "right away" on the page and in the text. |
+| Pink eye (`pink-eye`) | Nothing for adults and teens. Newborns need care right away, and this text is not for them. New under "right away": a headache with the other signs. |
+| Pneumonia: getting well at home (`pneumonia`) | The page says "contact your provider or call 911" for all signs. The text now puts trouble breathing, sleepy or confused, and blue lips or fingertips under 911, and the others under "right away". New: must lean forward to breathe, more headaches. |
+| Your blood pressure log (`blood-pressure-log`) | No medical signs in this text. |
+| Sore throat: what to do at home (`old-sore-throat`) | This text can never be shown. It has no emergency part. |

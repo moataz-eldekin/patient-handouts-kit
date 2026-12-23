@@ -17,7 +17,8 @@ const sources = fs.readFileSync("../docs/SOURCES.md", "utf8");
 same("24 handouts, 4 in Spanish; 6 and 9 more in the two kept-back libraries; 2 that may never be shown", [shipped.length, shipped.filter((h) => h.content.language === "es").length, extra.length, second.length, blocked.length], [24, 4, 6, 9, 2]);
 for (const { id, content: c } of [...shipped, ...extra, ...second]) {
   const words = c.sections.map((s) => s.text).join(" ").split(/\s+/).length;
-  check(`${id}: about 150 to 300 words`, words >= 145 && words <= 300, words);
+  // Most have fewer than 300. The ones with many emergency signs have up to 350: a sign is not left out to keep a text short.
+  check(`${id}: about 150 to 350 words`, words >= 145 && words <= 350, words);
   check(`${id}: marked as a sample, with its source`, c.sample && c.source === "Written by an AI session for this kit");
   check(`${id}: says when to call the clinic`, c.sections.some((s) => s.help && /^(Call us|Llámenos)/.test(s.heading)));
   for (const s of c.sections) check(`${id}: "${s.heading}" is marked as a part that says when to call, or is none`, Boolean(s.help) === /^(Call|Llam|Llám|Get care|Get help|Busque|Go to|Vaya)/.test(s.heading), s);

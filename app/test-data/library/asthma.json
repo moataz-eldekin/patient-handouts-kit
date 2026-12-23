@@ -26,12 +26,17 @@
   },
   {
    "heading": "Call us if",
-   "text": "You use your quick-relief inhaler 2 times a week or more.\nYour attack needs more medicine than your plan says.\nYou get worse, or your medicine does not help.",
+   "text": "You use your quick-relief inhaler 2 times a week or more.",
+   "help": true
+  },
+  {
+   "heading": "Call us right away if",
+   "text": "Your attack needs more medicine than your plan says.\nYou get worse, or your medicine does not help.\nYou are short of breath when you talk.\nYour peak flow is 50 to 80 percent of your best number.\nYour heart beats fast or out of rhythm after your quick-relief inhaler.",
    "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "It is so hard to breathe that you have trouble walking or talking.\nYour lips or nails look blue or gray.\nYou are confused or very sleepy.",
+   "text": "It is so hard to breathe that you have trouble walking or talking, or you hunch over.\nYou are very short of breath at rest, or it makes you very afraid.\nYou have very bad chest pain, or your pulse is very fast.\nYour lips, face or nails look blue or gray.\nYou are confused or very sleepy.\nYour peak flow is less than 50 percent of your best number.",
    "help": true
   }
  ]

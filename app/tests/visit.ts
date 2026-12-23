@@ -1,7 +1,7 @@
 /** The state of a visit: cards, decisions, and when a packet is ready. Run: npx tsx tests/visit.ts */
 import { addByHand, askAgain, backToDraft, beginCompare, beginRun, decide, makeReady, mayDelete, setNote, setPatient, setTeam, takeReading, withoutStoppedRun } from "../lib/pipeline";
 import { approve, editHandout, handoutInput, withdraw } from "../lib/library";
-import { OLD_LABEL, packetLabel, READY_LABEL } from "../lib/labels";
+import { NO_HANDOUT_NAMED, noCards, NOTHING_FITS, OLD_LABEL, OTHER_PATIENT, packetLabel, READY_LABEL } from "../lib/labels";
 import type { Conflict, Handout, Library, Status, Visit } from "../lib/types";
 import { buildView, changedSince, isReady, kindOf, sawOf, seal, stateOf } from "../lib/view";
 import { content, dana, haddad, handout, item, library, makeVisit, match, nair, version } from "./fixtures";
@@ -31,6 +31,15 @@ check("another age or language: listed with the reason, and no card", s.excluded
 same("nothing is chosen in advance", [s.cards.some((c) => c.choice), s.toDecide, s.state, s.given], [false, 2, "draft", 0]);
 check("a conflict shows the lines word for word", s.cards[0].conflicts[0].note[0].text === "No ibuprofen, she takes apixaban." && s.cards[0].conflicts[0].handout.text === "Take ibuprofen with food.");
 same("what can be added by hand, and why not", s.offers.filter((o) => o.why.length).map((o) => o.id), ["child", "es", "old", "new"]);
+
+// No card is left: the page says what M1 did, and what code took away.
+const says = (over: Partial<Visit>) => { const e = view(makeVisit({ items: [], ...over }), L); return [e.cards.length, e.notChecked, noCards(e)]; };
+same("a handout for another age only", says({ items: [item("child", match("now"))], found: [{ lines: [1], handouts: ["child"] }] }), [0, undefined, OTHER_PATIENT]);
+same("a handout in another language only", says({ items: [item("es", match("unsure"))], found: [] }), [0, undefined, OTHER_PATIENT]);
+same("a problem that is there now, and M1 named no handout for it", says({ items: [], found: [{ lines: [1], handouts: [] }] }), [0, undefined, NO_HANDOUT_NAMED]);
+same("nothing named at all", says({ items: [], found: [] }), [0, undefined, NOTHING_FITS]);
+same("only named as past", says({ items: [item("asthma", match("not_now", "not_now"))], found: [] }), [0, undefined, NOTHING_FITS]);
+same("the words of the page", [OTHER_PATIENT, NO_HANDOUT_NAMED], ["M1 pointed at a handout for this visit, but it is in another language or for another age. See the list below.", "M1 read problems in this note, but named no handout for them. See the list below, and add one by hand if it fits."]);
 
 // Decisions.
 const give = (x: Visit, id: string, over = {}) => decide(x, L, id, { answer: "give", reason: "", confirmed: false, rev: x.items.find((i) => i.handout === id)?.rev, ...over }, nair);

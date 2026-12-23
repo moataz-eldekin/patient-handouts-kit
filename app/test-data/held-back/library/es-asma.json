@@ -26,12 +26,17 @@
   },
   {
    "heading": "Llámenos si",
-   "text": "Usa el inhalador de alivio rápido 2 veces a la semana o más.\nSu ataque necesita más medicina de la que dice su plan.\nEmpeora, o la medicina no le ayuda.",
+   "text": "Usa el inhalador de alivio rápido 2 veces a la semana o más.",
+   "help": true
+  },
+  {
+   "heading": "Llámenos de inmediato si",
+   "text": "Su ataque necesita más medicina de la que dice su plan.\nEmpeora, o la medicina no le ayuda.\nLe falta el aire al hablar.\nSu flujo máximo es del 50 al 80 por ciento de su mejor número.\nEl corazón le late rápido o sin ritmo después del inhalador de alivio rápido.",
    "help": true
   },
   {
    "heading": "Llame al 911 si",
-   "text": "Le cuesta tanto respirar que casi no puede caminar ni hablar.\nTiene los labios o las uñas azules o grises.\nEstá confundido o tiene mucho sueño.",
+   "text": "Le cuesta tanto respirar que casi no puede caminar ni hablar, o se encorva.\nLe falta mucho el aire en reposo, o eso le da mucho miedo.\nTiene un dolor de pecho muy fuerte, o el pulso muy rápido.\nTiene los labios, la cara o las uñas azules o grises.\nEstá confundido o tiene mucho sueño.\nSu flujo máximo es de menos del 50 por ciento de su mejor número.",
    "help": true
   }
  ]

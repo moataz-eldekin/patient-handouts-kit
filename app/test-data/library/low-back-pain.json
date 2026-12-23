@@ -19,7 +19,7 @@
   },
   {
    "heading": "What helps",
-   "text": "Stay as active as you can. Bed rest does not help.\nDo less for the first few days. Then go back to your daily tasks step by step.\nUse ice for the first 2 to 3 days. After that, use heat.\nSleep on your side with a pillow between your legs.\nYou can take ibuprofen for the pain, as the label or your care team says.\nAsk us before you take ibuprofen if you have kidney disease or heart failure, or if you have had an ulcer.\nAsk us first also if you take a blood thinner or are pregnant."
+   "text": "Stay as active as you can. Bed rest does not help.\nDo less for the first few days. Then go back to your daily tasks step by step.\nUse ice for the first 2 to 3 days. After that, use heat.\nSleep on your side with a pillow between your legs.\nYou can take ibuprofen for the pain, as the label or your care team says.\nAsk us before you take ibuprofen if you have heart disease or heart failure, high blood pressure, kidney or liver disease, or asthma.\nAsk us first if you have had a heart attack, a stroke or an ulcer, or if you are allergic to aspirin.\nAsk us first also if you take a blood thinner or are pregnant."
   },
   {
    "heading": "Going back to normal",
@@ -27,12 +27,17 @@
   },
   {
    "heading": "Call us if",
-   "text": "The pain lasts more than 4 weeks.\nThe pain goes down your leg below the knee.\nThe pain wakes you up at night.",
+   "text": "The pain lasts more than 4 weeks.",
    "help": true
   },
   {
    "heading": "Call us right away or go to the emergency room if",
-   "text": "You cannot hold your urine or stool.\nYou feel numb or weak in your buttocks, thigh or leg.\nYou have a fever, or you lose weight without trying.\nThe pain came after a bad fall.",
+   "text": "You cannot hold your urine or stool.\nYou feel numb or weak in your buttocks, thigh or leg, or you have trouble walking or keeping your balance.\nThe pain goes down your leg below the knee.\nThe pain wakes you up at night, or is worse when you lie down, or you cannot get comfortable.\nYou have a fever, lose weight without trying, or have had cancer.\nIt burns when you pass urine, or you see blood in it.\nYour back is red or swollen.\nThe pain came after a bad fall or a hit.",
+   "help": true
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "You have chest pain, trouble breathing, weakness on one side, or your speech is not clear.\nYou throw up blood, or your stool is black like tar.",
    "help": true
   }
  ]
