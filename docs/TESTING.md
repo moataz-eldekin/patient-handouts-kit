@@ -23,7 +23,7 @@
 | Cards with a flag that needs a confirmation, and no conflict in the key | none | 17 of 47 | 4 of 22 | **3 of 23** |
 | Pairs of lines that are flagged | none | 71 | 53 | **33 strong, 24 quiet** |
 | "Not checked" cards | none | 2 | 1 | **2** |
-| Topics without a handout: in the key and listed, and listed in all | none | 8 of 9, 19 | 4 of 8, 36 | **5 of 9, 16** |
+| Topics without a handout: listed from the line in the key, and listed in all | none | 8 of 9, 19 | 4 of 8, 36 | **5 of 9, 16** |
 | Requests and cost | | 186, $0.53 | 112, $0.35 | **143, $0.45** |
 
 - **The first two columns are the first design**, with the sample texts and keys of commit `bd446a5` and one level of flags. The last column is the new design, with the texts of commit `c82da6c`. Each column has other notes, so a difference can come from the notes too.
@@ -162,7 +162,7 @@ This reading is by the AI session that wrote the key, after it saw the result. S
 - 18 of the 23 cards have a strong flag. The notes were written with many conflicts, so this is more than a clinic would see.
 - Of the 34 pairs that look like a conflict and are none, 1 got a strong flag, 6 a quiet note, and 27 nothing.
 - 2 cards are "Not checked". The first reading said "not now", and in the second one M1 counted another number of conflicts than it named. Neither handout is in the 19.
-- M1 listed 5 of the 9 topics in the key. It did not list pregnancy, an enlarged prostate, Crohn's disease with a narrow bowel, and an inflamed heart muscle. So "Nothing in your library for" is not a full list.
+- The script counts 5 of the 9 topics in the key. It counts a topic only when M1 took it from the line that the key names. M1 also listed the inflamed heart muscle (m12, "myocarditis"), but from another line, so by name it is 6 of 9. It did not list pregnancy, an enlarged prostate, and Crohn's disease with a narrow bowel. So "Nothing in your library for" is not a full list. In the review the same rule left out heart failure: 4 of 8 by the script, 5 of 8 by name.
 - In 19 of 19, a line of the key is among the shown reason lines.
 
 **Why this is a smoke test, not validation.** AI sessions wrote the notes, the keys, the handouts and the code. Real notes have other traps.
