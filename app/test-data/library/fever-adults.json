@@ -15,23 +15,25 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "A fever is a body temperature of 100.4 F or higher. It helps your body fight a germ.\nA fever by itself is not a danger for most healthy adults."
+   "text": "A fever is a body temperature that is higher than normal. It helps your body fight a germ.\nA cold can cause a high fever. That does not have to mean something bad."
   },
   {
    "heading": "What to do",
-   "text": "Drink a lot. Aim for 8 to 10 glasses of water or other drinks each day.\nRest. Wear light clothes and use a light blanket.\nYou can take acetaminophen to feel better. Take no more than 3,000 mg in one day.\nRead the labels of cold and flu medicines. Many of them also have acetaminophen in them.\nTake your temperature two times a day and write it down."
+   "text": "Drink plenty of fluids, such as water or soup.\nAsk us first if you were told to drink less.\nRest. Wear light clothes and use a light blanket.\nYou can take acetaminophen to feel better, as the label or your care team says.\nIf your care team gave you a daily limit, that limit counts. Ask us first if you have liver disease.\nRead the labels of cold and flu medicines. Many of them have acetaminophen in them too.\nDo not use cold baths, ice or alcohol rubs."
   },
   {
    "heading": "Protect other people",
-   "text": "Stay home until you have had no fever for 24 hours without medicine.\nWash your hands often."
+   "text": "Stay home until you have had no fever for 24 hours without fever medicine, and you feel better.\nWash your hands often."
   },
   {
    "heading": "Call us if",
-   "text": "Your fever is 103 F or higher.\nYour fever lasts more than 3 days.\nYou have pain when you pass urine, a new rash, or a bad cough."
+   "text": "Your fever stays above 103 F.\nYour fever lasts more than 2 to 3 days.\nYou have a new rash, or pain when you pass urine.\nYou have heart, lung or other long-term problems, or a weak immune system.",
+   "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "You are confused or very hard to wake up.\nYou have a stiff neck and a bad headache.\nYou have trouble breathing."
+   "text": "You are confused or very hard to wake up.\nYou have a stiff neck or a very bad headache.\nYou have trouble breathing, or your lips turn blue.\nYou have a seizure.",
+   "help": true
   }
  ]
 }

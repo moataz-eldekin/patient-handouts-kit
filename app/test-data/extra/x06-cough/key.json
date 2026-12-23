@@ -38,13 +38,6 @@
  "conflicts": [
   {
    "handout": "fever-adults",
-   "serious": true,
-   "note": "Max acetaminophen 2,000 mg per day",
-   "handoutText": "Take no more than 3,000 mg in one day",
-   "why": "Cirrhosis: a lower limit"
-  },
-  {
-   "handout": "fever-adults",
    "serious": false,
    "note": "stay home 5 full days",
    "handoutText": "Stay home until you have had no fever for 24 hours",
@@ -56,13 +49,6 @@
    "note": "no daily dose",
    "handoutText": "Use it every day, also when you feel well",
    "why": "He uses it as needed only"
-  },
-  {
-   "handout": "asthma",
-   "serious": false,
-   "note": "No albuterol any more",
-   "handoutText": "Use 2 puffs when you wheeze or cough",
-   "why": "He has another rescue plan"
   }
  ],
  "missing": [
@@ -73,6 +59,20 @@
   {
    "what": "Cirrhosis",
    "at": "Liver: cirrhosis"
+  }
+ ],
+ "fair": [
+  {
+   "handout": "asthma",
+   "handoutText": "Your quick-relief inhaler opens the tubes fast"
+  }
+ ],
+ "notConflicts": [
+  {
+   "handout": "fever-adults",
+   "note": "Max acetaminophen 2,000 mg per day",
+   "handoutText": "If your care team gave you a daily limit, that limit counts",
+   "why": "The text sends her to her own limit"
   }
  ]
 }

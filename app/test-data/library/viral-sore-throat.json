@@ -14,23 +14,25 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "Most sore throats come from a virus, like a cold.\nAntibiotics do not work on a virus. You do not need them for this sore throat.\nMost people feel better in 5 to 7 days.\nA throat swab can show if it is a virus or a germ called strep."
+   "text": "Most sore throats come from a virus, like a cold.\nAntibiotics do not work on a virus. You do not need them for this sore throat.\nIt often goes away in 7 to 10 days.\nA throat swab can show if it is a germ called strep."
   },
   {
    "heading": "What helps",
-   "text": "Drink often. Warm tea and cold drinks are both fine.\nTake acetaminophen or ibuprofen for the pain. Follow the label.\nRinse your throat with warm salt water a few times a day.\nSuck on ice chips or throat drops. Do not give throat drops to a child under 5.\nRest until you feel better."
+   "text": "Drink often. Warm tea and cold drinks are both fine.\nYou can take acetaminophen or ibuprofen for the pain, as the label or your care team says.\nAsk us before you take ibuprofen if you have kidney disease or an ulcer, take a blood thinner, or are pregnant.\nNever give aspirin to a child.\nRinse your throat with warm salt water a few times a day.\nSuck on ice chips or throat drops. Do not give throat drops to a small child.\nUse a cool mist machine to make the air less dry."
   },
   {
    "heading": "Protect other people",
-   "text": "Wash your hands often.\nCover your cough.\nDo not share cups or forks."
+   "text": "Wash your hands often.\nDo not share cups or forks."
   },
   {
    "heading": "Call us if",
-   "text": "The sore throat lasts more than 7 days.\nYou have a fever for more than 3 days.\nYou get a rash."
+   "text": "The sore throat does not get better after several days.\nYou have a high fever or a rash.\nYou see blood when you spit.\nA child drinks very little.",
+   "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "You have trouble breathing.\nYou cannot swallow your own spit."
+   "text": "You have trouble breathing.\nIt is so hard to swallow that you cannot drink.",
+   "help": true
   }
  ]
 }

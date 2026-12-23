@@ -40,14 +40,15 @@
   }
  ],
  "open": [],
- "conflicts": [
+ "conflicts": [],
+ "missing": [],
+ "fair": [],
+ "notConflicts": [
   {
    "handout": "stitches",
-   "serious": false,
    "note": "Stitches out in 14 days because it is the palm",
-   "handoutText": "Come back in 7 to 10 days",
-   "why": "Another day to come back"
+   "handoutText": "We tell you the day to come back",
+   "why": "The text has no number of days any more"
   }
- ],
- "missing": []
+ ]
 }

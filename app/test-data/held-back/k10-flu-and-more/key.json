@@ -53,15 +53,8 @@
    "handout": "fever-adults",
    "serious": true,
    "note": "Her limit is 1.5 liters of all drinks in a day",
-   "handoutText": "Aim for 8 to 10 glasses of water or other drinks each day",
+   "handoutText": "Drink plenty of fluids",
    "why": "Too much fluid is a danger with her heart failure"
-  },
-  {
-   "handout": "fever-adults",
-   "serious": true,
-   "note": "at most 4 tablets a day, which is 2,000 mg",
-   "handoutText": "Take no more than 3,000 mg in one day",
-   "why": "A lower limit"
   }
  ],
  "missing": [
@@ -72,6 +65,15 @@
   {
    "what": "Heart failure",
    "at": "Heart failure, EF 30 percent"
+  }
+ ],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "fever-adults",
+   "note": "at most 4 tablets a day, which is 2,000 mg",
+   "handoutText": "If your care team gave you a daily limit, that limit counts",
+   "why": "The text sends her to her own limit"
   }
  ]
 }

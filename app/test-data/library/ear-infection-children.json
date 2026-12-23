@@ -14,23 +14,25 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "Fluid and germs build up behind the eardrum. It often comes after a cold.\nIt hurts, but it does not harm hearing in most children."
+   "text": "Fluid and germs build up behind the eardrum. It often comes after a cold.\nYour child may not hear so well for a while. This often goes away."
   },
   {
    "heading": "Antibiotics",
-   "text": "Many ear infections get better without an antibiotic.\nWe may ask you to wait 2 days before you start one.\nIf we gave your child an antibiotic, give all of it."
+   "text": "Some ear infections get better without an antibiotic.\nWe may ask you to wait 2 to 3 days before you start one.\nIf we gave your child an antibiotic, give all of it, also when your child feels better."
   },
   {
    "heading": "What helps",
-   "text": "Give acetaminophen or ibuprofen for pain. Give the dose for your child's weight.\nDo not give ibuprofen to a baby under 6 months.\nHold your child upright. Lying flat can hurt more.\nDo not put anything in the ear, and no drops unless we gave them.\nKeep your child away from smoke."
+   "text": "You can give acetaminophen or ibuprofen for the pain. Give the dose on the label for your child's weight, or the dose that we told you.\nDo not give ibuprofen to a baby under 6 months.\nAsk us before you give ibuprofen if your child has kidney disease, throws up a lot or drinks very little.\nNever give aspirin to a child.\nPut a warm cloth on the ear.\nKeep your child away from smoke."
   },
   {
    "heading": "Call us if",
-   "text": "Your child still has pain or a fever after 2 days.\nFluid or blood comes out of the ear.\nYour child does not hear well after 3 months."
+   "text": "Your child is not better after 2 to 3 days.\nYour child has a fever of 102.2 F or higher.\nPus or fluid comes out of the ear.\nYour child does not hear well.",
+   "help": true
   },
   {
    "heading": "Get care right away if",
-   "text": "The skin behind the ear is red and swollen, or the ear sticks out.\nYour child has a stiff neck.\nYour child is very hard to wake up."
+   "text": "The skin behind the ear is swollen.\nYour child has a very bad headache or is dizzy.\nYour child has a stiff neck.\nYour child is very hard to wake up.",
+   "help": true
   }
  ]
 }

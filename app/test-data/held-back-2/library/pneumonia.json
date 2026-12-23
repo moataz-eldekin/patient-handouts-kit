@@ -8,6 +8,9 @@
  "notFor": [
   "Pneumonia that needs hospital care"
  ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
  "sections": [
   {
    "heading": "What it is",
@@ -19,7 +22,7 @@
   },
   {
    "heading": "What helps",
-   "text": "Drink 6 to 10 cups of water, juice or weak tea a day.\nAsk us first if you were told to drink less.\nTake 2 or 3 deep breaths every hour. This helps to open your lungs.\nGet a lot of rest.\nDo not smoke, and do not drink alcohol.\nDo not take cough or cold medicine unless we told you to. Coughing helps to clear your lungs.\nAsk us if you can take acetaminophen or ibuprofen for the fever or pain.\nStay off work until you feel better."
+   "text": "Drink 6 to 10 cups of water, juice or weak tea a day.\nAsk us first if you were told to drink less.\nTake a few deep breaths, 2 to 3 times every hour. This helps to open your lungs.\nGet a lot of rest.\nDo not smoke, and do not drink alcohol.\nDo not take cough or cold medicine unless we told you to. Coughing helps to clear your lungs.\nAsk us if you can take acetaminophen or ibuprofen for the fever or pain.\nStay off work until you feel better."
   },
   {
    "heading": "To stay well",
@@ -30,8 +33,5 @@
    "text": "It gets harder to breathe, or you breathe faster than before.\nYour chest hurts when you take a deep breath.\nYour fever comes back.\nYou cough up dark mucus or blood.\nYou feel sleepy or confused.\nThe tips of your fingers look blue.",
    "help": true
   }
- ],
- "source": "Written by an AI session for this kit",
- "reviewBy": "2028-12-31",
- "sample": true
+ ]
 }

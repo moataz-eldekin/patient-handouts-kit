@@ -14,23 +14,25 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "You have a broken bone. The cast or splint holds it still so that it can heal.\nMost broken bones heal in 6 to 8 weeks."
+   "text": "You have a broken bone. The cast or splint holds it in place so that it can heal.\nIt can take 8 to 12 weeks to heal."
   },
   {
    "heading": "Care for the cast or splint",
-   "text": "Keep it dry. Cover it with a plastic bag when you wash.\nDo not take it off by yourself.\nDo not push anything inside it to scratch.\nKeep the arm or leg up on a pillow for the first 3 days.\nMove your fingers or toes often.\nIf a leg or foot is broken, do not put weight on it until we tell you."
+   "text": "Keep it dry. Use a cover when you shower.\nDo not take off the cast or break off a part of it.\nDo not put anything inside it, and do not scratch under it.\nRest the arm or leg, and keep it up on pillows, higher than your heart.\nDo not walk on a cast until we tell you that you can.\nDo not drive or play sports until we tell you that you can.\nDo not wear rings on that hand or foot."
   },
   {
    "heading": "Pain",
-   "text": "Take acetaminophen for pain. Follow the label.\nPain should get less each day."
+   "text": "You can take acetaminophen for the pain, as the label or your care team says.\nIf your care team gave you a daily limit, that limit counts. Ask us first if you have liver disease.\nAsk us before you use ibuprofen or naproxen for a long time. They can slow down the healing."
   },
   {
    "heading": "Call us if",
-   "text": "The cast gets wet, cracks or feels loose.\nYou smell something bad from the cast.\nYour skin is sore at the edge."
+   "text": "The cast cracks, gets soft, or feels too tight or too loose.\nIt smells bad, or you have a fever or chills.\nYour skin itches, burns or hurts under it.",
+   "help": true
   },
   {
-   "heading": "Call 911 if",
-   "text": "Your fingers or toes turn blue, white or cold.\nYou cannot move or feel them.\nThe pain gets much worse and medicine does not help."
+   "heading": "Go to the emergency room if",
+   "text": "Your fingers or toes turn blue, pale or black.\nThey are numb, or it is hard to move them.\nThe pain does not go away with medicine.\nYou have chest pain or trouble breathing.",
+   "help": true
   }
  ]
 }

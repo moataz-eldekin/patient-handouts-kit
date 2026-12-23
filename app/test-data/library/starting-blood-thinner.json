@@ -14,23 +14,25 @@
  "sections": [
   {
    "heading": "What it does",
-   "text": "A blood thinner helps to stop blood clots. A clot can cause a stroke or block a vessel in the lungs.\nYou may bleed more easily while you take it."
+   "text": "A blood thinner makes it harder for your blood to form clots. A clot can cause a stroke or block a vessel in your lungs.\nYou may bleed more easily while you take it."
   },
   {
    "heading": "How to take it",
-   "text": "Take it every day at the same time. Do not run out.\nDo not stop it by yourself. Your risk of a clot goes up fast.\nIf you miss a dose, take it as soon as you remember on the same day. Do not take two doses at once.\nTell every doctor and dentist that you take it."
+   "text": "Take it at the same time every day, the way we told you. Do not run out.\nDo not stop it by yourself. Your risk of a clot can go up.\nIf you miss a dose, call us or read the leaflet of your pill. Never take two doses at once.\nTell every doctor and dentist that you take it."
   },
   {
    "heading": "Be careful",
-   "text": "Do not take aspirin, ibuprofen or naproxen. They raise the risk of bleeding.\nAsk us before you take a new medicine, vitamin or herb.\nUse a soft toothbrush and an electric razor.\nWear shoes and keep floors clear, so you do not fall."
+   "text": "Do not take aspirin, ibuprofen or naproxen unless we told you to. They raise the risk of bleeding.\nAsk us before you take a new medicine, vitamin or herb.\nUse a soft toothbrush and an electric razor.\nKeep floors clear and use good light, so that you do not fall.\nStay away from contact sports."
   },
   {
    "heading": "Call us if",
-   "text": "You have a nosebleed that lasts more than 10 minutes.\nYou have many new bruises.\nYour gums bleed often."
+   "text": "You have nosebleeds or your gums bleed.\nYou have a lot of bruises.\nYou are pregnant or plan to be.",
+   "help": true
   },
   {
-   "heading": "Call 911 if",
-   "text": "You hit your head, even if you feel fine.\nYou throw up blood, or your stool is black or bloody.\nYour face droops, or one side of your body is weak."
+   "heading": "Call 911 or go to the emergency room if",
+   "text": "You have a bad fall or hit your head, even if you feel fine.\nYou throw up blood, or your stool is black or bloody.\nYou bleed and it does not stop.\nYour face droops, or one side of your body is weak.",
+   "help": true
   }
  ]
 }

@@ -14,19 +14,21 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "A fever is a temperature of 100.4 F or higher. It helps the body fight a germ.\nHow your child acts tells you more than the number."
+   "text": "A fever is a temperature of 100.4 F or higher, measured in the bottom. It helps the body fight a germ.\nA child who plays, drinks and smiles at you is most often not very sick."
   },
   {
    "heading": "What to do",
-   "text": "Give small drinks often. Breast milk, formula and water are all fine.\nDress your child in light clothes.\nYou can give acetaminophen or ibuprofen if your child feels bad. Give the dose for your child's weight.\nDo not give ibuprofen to a baby under 6 months.\nNever give aspirin to a child.\nDo not use cold baths or alcohol rubs.\nLet your child rest. It is fine if your child eats little for a day or two."
+   "text": "Give small drinks often. A baby should drink breast milk or formula.\nDo not give a baby under 6 months water or juice.\nDress your child in one layer of light clothes.\nYou can give acetaminophen or ibuprofen if your child feels bad. Give the dose on the label for your child's weight, or the dose that we told you.\nDo not give ibuprofen to a baby under 6 months.\nAsk us before you give ibuprofen if your child has kidney disease, throws up a lot or drinks very little.\nNever give aspirin to a child.\nDo not use cold baths, ice or alcohol rubs.\nYour child can eat, but do not force it."
   },
   {
-   "heading": "Call us if",
-   "text": "A baby of 3 to 6 months has any fever.\nThe fever is 104 F or higher.\nThe fever lasts more than 3 days.\nYour child has an earache, a rash, or pain when passing urine.\nYour child has not passed urine for 8 hours."
+   "heading": "Call us right away if",
+   "text": "Your baby is under 3 months and has 100.4 F or higher.\nYour baby is 3 to 12 months old and has 102.2 F or higher.\nYour child is under 2 years, and the fever lasts more than 1 to 2 days.\nYour child is older, and the fever lasts more than 2 to 3 days.\nThe fever is 105 F or higher and does not come down.\nYour child has not passed urine for 8 hours, or cries without tears.\nYour child has a sore throat, an earache, a rash, or pain when passing urine.",
+   "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "Your child is very hard to wake up.\nYour child has trouble breathing or blue lips.\nYour child has a seizure."
+   "text": "Your child is very hard to wake up or seems confused.\nYour child has trouble breathing or blue lips.\nYour child has a stiff neck or a seizure.",
+   "help": true
   }
  ]
 }

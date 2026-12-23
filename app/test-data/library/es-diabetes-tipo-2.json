@@ -15,23 +15,29 @@
  "sections": [
   {
    "heading": "Qué es",
-   "text": "En la diabetes tipo 2, su cuerpo no usa bien la insulina. Entonces el azúcar se queda en la sangre.\nCon el tiempo, el azúcar alto puede dañar los ojos, los riñones, los nervios y el corazón. Un buen cuidado baja ese riesgo."
+   "text": "En la diabetes tipo 2, su cuerpo no usa bien la insulina. Entonces el azúcar se queda en la sangre.\nCon el tiempo, el azúcar alto puede dañar los ojos, los riñones, los nervios y el corazón. Un buen cuidado puede evitarlo o frenarlo."
   },
   {
    "heading": "Su medicina",
-   "text": "La mayoría de las personas empieza con una pastilla que se llama metformina.\nTome la metformina todos los días con comida. Así le cae mejor al estómago.\nTome su medicina también los días que se siente bien."
+   "text": "Muchas personas toman una pastilla que se llama metformina. Tome la metformina con una comida, como le dijimos.\nDíganos antes de tomar metformina si tiene una enfermedad de los riñones.\nTome su medicina también los días que se siente bien o está un poco enfermo."
   },
   {
    "heading": "Qué puede hacer usted",
-   "text": "Llene la mitad de su plato con verduras.\nTome agua en lugar de refrescos y jugos.\nCamine 30 minutos casi todos los días.\nMida su azúcar cada mañana antes de comer y anote el número.\nRevise sus pies todos los días.\nHágase un examen de los ojos cada año."
+   "text": "Llene la mitad de su plato con verduras.\nTome agua en lugar de refrescos y jugos.\nCamine 30 minutos, 5 días a la semana. Empiece poco a poco.\nMida su azúcar las veces que le dijimos y anote el número.\nRevise sus pies todos los días.\nHágase un examen de los ojos cada año."
   },
   {
-   "heading": "Llámenos si",
-   "text": "Su azúcar pasa de 300 dos veces seguidas.\nSu azúcar baja de 70.\nTiene una herida en el pie que no sana."
+   "heading": "Si su azúcar está por debajo de 70",
+   "text": "Primero tome 15 gramos de azúcar rápida, como 4 tabletas de glucosa o media taza de jugo.\nMida otra vez después de 15 minutos. Tome 15 gramos más si sigue por debajo de 70.\nDespués llámenos, para revisar su medicina."
   },
   {
-   "heading": "Llame al 911 si",
-   "text": "Tiene mucho sueño o está confundido.\nTiene dolor de pecho o le cuesta respirar."
+   "heading": "Llámenos de inmediato si",
+   "text": "Su azúcar pasa de 240 por más de 1 día.\nVomita, o toma mucho menos líquido que siempre. Tal vez tenga que dejar la metformina por un tiempo.\nTiene una herida en el pie que no empieza a sanar en unos días.",
+   "help": true
+  },
+  {
+   "heading": "Llame al 911 o vaya a emergencias si",
+   "text": "Su azúcar se queda en 300 o más.\nEstá confundido, o nadie lo puede despertar.\nTiene dolor de pecho o le cuesta respirar.",
+   "help": true
   }
  ]
 }

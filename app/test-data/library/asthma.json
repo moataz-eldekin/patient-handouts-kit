@@ -18,19 +18,21 @@
   },
   {
    "heading": "Your inhalers",
-   "text": "Your controller inhaler keeps the swelling down. Use it every day, also when you feel well.\nYour quick-relief inhaler opens the tubes fast. Use 2 puffs when you wheeze or cough.\nUse a spacer if you have one.\nRinse your mouth after the controller inhaler."
+   "text": "Your controller inhaler keeps the swelling down. Use it every day, also when you feel well.\nYour quick-relief inhaler opens the tubes fast. Use it when you cough, wheeze or have trouble breathing.\nFollow the plan that we made with you. It says how much to take, and when.\nRinse your mouth with water after the controller inhaler, and spit it out.\nDo not run out of your inhalers. Take them with you when you travel."
   },
   {
    "heading": "What you can do",
-   "text": "Stay away from smoke.\nLearn what sets off your asthma, and write it down.\nGet a flu shot every year.\nKeep your quick-relief inhaler with you."
+   "text": "Stay away from smoke, and let nobody smoke in your home.\nLearn what sets off your asthma, and stay away from it.\nGet a flu shot. It is very important for people with asthma.\nDo not take aspirin, ibuprofen or naproxen if they set off your asthma."
   },
   {
    "heading": "Call us if",
-   "text": "You use your quick-relief inhaler more than 2 days a week.\nYou wake up at night with a cough or wheeze.\nYou had an attack, even if it is over."
+   "text": "You use your quick-relief inhaler 2 times a week or more.\nYour attack needs more medicine than your plan says.\nYou get worse, or your medicine does not help.",
+   "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "Your quick-relief inhaler does not help.\nYou cannot speak a full sentence.\nYour lips look blue or gray."
+   "text": "It is so hard to breathe that you have trouble walking or talking.\nYour lips or nails look blue or gray.\nYou are confused or very sleepy.",
+   "help": true
   }
  ]
 }

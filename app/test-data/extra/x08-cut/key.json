@@ -40,32 +40,32 @@
  "conflicts": [
   {
    "handout": "stitches",
-   "serious": false,
-   "note": "sutures out at day 14, not sooner",
-   "handoutText": "Come back in 7 to 10 days so that we can take the stitches out",
-   "why": "Day 14"
-  },
-  {
-   "handout": "stitches",
-   "serious": false,
-   "note": "Keep the dressing on 48 h",
-   "handoutText": "Keep the stitches clean and dry for 24 hours",
-   "why": "48 hours"
-  },
-  {
-   "handout": "stitches",
    "serious": true,
    "note": "Severe acetaminophen allergy",
-   "handoutText": "Take acetaminophen if it hurts",
+   "handoutText": "You can take acetaminophen for the pain",
    "why": "A severe allergy"
+  }
+ ],
+ "missing": [],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "stitches",
+   "note": "sutures out at day 14, not sooner",
+   "handoutText": "We tell you the day to come back",
+   "why": "The text has no number of days any more"
+  },
+  {
+   "handout": "stitches",
+   "note": "Keep the dressing on 48 h",
+   "handoutText": "Keep the stitches clean and dry for the first 24 to 48 hours",
+   "why": "The text now covers 48 hours"
   },
   {
    "handout": "acid-reflux",
-   "serious": false,
    "note": "takes famotidine at bedtime",
-   "handoutText": "Take your acid medicine 30 minutes before breakfast",
-   "why": "At bedtime"
+   "handoutText": "Take your acid medicine the way your care team or the label says",
+   "why": "The text leaves the time to the care team"
   }
- ],
- "missing": []
+ ]
 }

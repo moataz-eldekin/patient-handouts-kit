@@ -14,23 +14,25 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "Gout comes from too much uric acid in the blood. Tiny crystals build up in a joint.\nThe joint gets hot, red and very sore. The big toe is the most common place."
+   "text": "Gout comes from too much uric acid in the blood. Tiny crystals build up in a joint.\nThe joint gets warm, red and very sore. It is often the big toe, the knee or the ankle."
   },
   {
    "heading": "During a flare",
-   "text": "Start your medicine on the first day. It works best early.\nMany people take ibuprofen or naproxen until the pain is gone.\nRest the joint and put ice on it for 20 minutes at a time.\nDrink water during the day.\nIf you already take allopurinol, keep taking it during the flare."
+   "text": "Start your medicine as soon as you can.\nIbuprofen or naproxen can help with the pain and the swelling. Take it as the label or your care team says.\nAsk us before you take ibuprofen or naproxen if you have kidney disease or heart failure, or if you have had an ulcer.\nAsk us first also if you take a blood thinner or are pregnant.\nThere are other medicines for a flare, such as colchicine. We tell you which one is right for you.\nIf you already take a pill to lower uric acid, do not stop it by yourself."
   },
   {
    "heading": "To have fewer flares",
-   "text": "Drink less beer and liquor.\nEat less red meat, organ meat and shellfish.\nStay away from sweet drinks.\nAsk us if you need a daily medicine to lower uric acid."
+   "text": "Drink less alcohol, above all less beer.\nEat less red meat, and stay away from sweet drinks.\nBe active each day, and lose weight if you weigh too much.\nAsk us if you need a daily medicine to lower uric acid."
   },
   {
    "heading": "Call us if",
-   "text": "The pain is not better after 2 days of medicine.\nYou have more than 2 flares in a year.\nAnother joint starts to hurt."
+   "text": "The pain is not gone after 2 days of medicine.\nYou have several flares in a year.\nYou get lumps under the skin near a joint.",
+   "help": true
   },
   {
    "heading": "Get care right away if",
-   "text": "You have a fever or chills with a hot joint.\nYou cannot move the joint at all."
+   "text": "You have a fever or chills with a hot joint.\nYou cannot move the arm or leg with the sore joint.",
+   "help": true
   }
  ]
 }

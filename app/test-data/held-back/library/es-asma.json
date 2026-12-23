@@ -18,19 +18,21 @@
   },
   {
    "heading": "Sus inhaladores",
-   "text": "El inhalador de control baja la hinchazón. Úselo todos los días, también cuando se siente bien.\nEl inhalador de alivio rápido abre los tubos pronto. Use 2 inhalaciones cuando silbe el pecho o tosa.\nUse un espaciador si tiene uno.\nEnjuáguese la boca después del inhalador de control."
+   "text": "El inhalador de control baja la hinchazón. Úselo todos los días, también cuando se siente bien.\nEl inhalador de alivio rápido abre los tubos pronto. Úselo cuando tosa, le silbe el pecho o le cueste respirar.\nSiga el plan que hicimos con usted. Dice cuánto usar y cuándo.\nEnjuáguese la boca con agua después del inhalador de control, y escúpala.\nNo se quede sin sus inhaladores. Llévelos cuando viaje."
   },
   {
    "heading": "Qué puede hacer usted",
-   "text": "Aléjese del humo.\nAprenda qué provoca su asma y anótelo.\nPóngase la vacuna de la gripe cada año.\nLleve siempre su inhalador de alivio rápido."
+   "text": "Aléjese del humo, y no deje que nadie fume en su casa.\nAprenda qué provoca su asma, y evítelo.\nPóngase la vacuna de la gripe. Es muy importante para las personas con asma.\nNo tome aspirina, ibuprofeno ni naproxeno si le provocan el asma."
   },
   {
    "heading": "Llámenos si",
-   "text": "Usa el inhalador de alivio rápido más de 2 días a la semana.\nSe despierta de noche con tos o silbidos.\nTuvo un ataque, aunque ya pasó."
+   "text": "Usa el inhalador de alivio rápido 2 veces a la semana o más.\nSu ataque necesita más medicina de la que dice su plan.\nEmpeora, o la medicina no le ayuda.",
+   "help": true
   },
   {
    "heading": "Llame al 911 si",
-   "text": "El inhalador de alivio rápido no le ayuda.\nNo puede decir una frase completa.\nTiene los labios azules o grises."
+   "text": "Le cuesta tanto respirar que casi no puede caminar ni hablar.\nTiene los labios o las uñas azules o grises.\nEstá confundido o tiene mucho sueño.",
+   "help": true
   }
  ]
 }

@@ -14,23 +14,25 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "A virus can upset your stomach and bowels. It spreads easily from person to person.\nMost people feel better in 1 to 3 days. Antibiotics do not help."
+   "text": "A virus can upset your stomach and bowels. It spreads easily from person to person.\nMost people feel better in a few days. Antibiotics do not help."
   },
   {
    "heading": "What to do",
-   "text": "Take small sips every few minutes. Oral rehydration drinks work best.\nDo not drink a lot at once. It can make you throw up.\nEat plain food when you feel ready, such as rice, toast or bananas.\nStay away from alcohol, fried food and very sweet drinks.\nDo not take medicine to stop diarrhea if you have a fever or blood in your stool."
+   "text": "Drink small amounts often. Drinks from the drugstore that replace water and salts work best.\nDo not drink a lot at once. It can make you throw up.\nEat small meals when you feel hungry again.\nStay away from alcohol, coffee, fried food and very sweet drinks.\nDo not take medicine to stop diarrhea if you have a fever or blood in your stool.\nDo not stop any of your pills by yourself. Ask us, above all about water pills."
   },
   {
    "heading": "Protect other people",
-   "text": "Wash your hands with soap and water. Hand gel does not kill all of these germs.\nClean the toilet and the sink with bleach.\nDo not cook for others until you have been well for 2 days."
+   "text": "Wash your hands with soap and water. Hand gel does not work well for this.\nClean the toilet and the sink with bleach.\nDo not cook for others until you have been well for 2 days."
   },
   {
    "heading": "Call us if",
-   "text": "You cannot keep drinks down for 24 hours.\nThe diarrhea lasts more than 3 days.\nYou have not passed urine for 8 hours."
+   "text": "You cannot keep drinks down.\nThe diarrhea lasts for more than a few days.\nYou have not passed urine for 8 hours.\nThere is blood in your stool.\nYou feel dizzy or faint.",
+   "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "You pass out or are confused.\nYou throw up blood, or your stool is black or bloody."
+   "text": "You are confused or pass out.\nYou throw up blood, or your stool is black like tar.",
+   "help": true
   }
  ]
 }

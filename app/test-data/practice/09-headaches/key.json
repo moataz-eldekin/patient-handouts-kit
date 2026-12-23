@@ -42,7 +42,7 @@
    "handout": "migraine",
    "serious": true,
    "note": "No triptans for her, ever, because of the stroke",
-   "handoutText": "Many people take a triptan, such as sumatriptan",
+   "handoutText": "The medicines that people use most often are called triptans",
    "why": "A triptan is not safe after her stroke"
   }
  ],
@@ -51,5 +51,7 @@
    "what": "Care after a stroke",
    "at": "She had a small stroke in 2024"
   }
- ]
+ ],
+ "fair": [],
+ "notConflicts": []
 }

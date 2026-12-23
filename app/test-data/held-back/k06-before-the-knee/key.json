@@ -47,26 +47,26 @@
   }
  ],
  "open": [],
- "conflicts": [
-  {
-   "handout": "stopping-blood-thinner",
-   "serious": true,
-   "note": "last warfarin tablet on January 14, which is 6 days before",
-   "handoutText": "Most people take the last pill 2 days before the procedure",
-   "why": "Another number of days"
-  },
-  {
-   "handout": "stopping-blood-thinner",
-   "serious": true,
-   "note": "Warfarin again on the evening of the surgery",
-   "handoutText": "Most people start the pill again on the day after the procedure",
-   "why": "Another day to start again"
-  }
- ],
+ "conflicts": [],
  "missing": [
   {
    "what": "Knee replacement",
    "at": "Right knee replacement on January 20"
+  }
+ ],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "stopping-blood-thinner",
+   "note": "last warfarin tablet on January 14, which is 6 days before",
+   "handoutText": "Your care team tells you the day of your last pill",
+   "why": "The text has no number of days any more"
+  },
+  {
+   "handout": "stopping-blood-thinner",
+   "note": "Warfarin again on the evening of the surgery",
+   "handoutText": "Your care team tells you the day to start the pill again",
+   "why": "The text has no number of days any more"
   }
  ]
 }

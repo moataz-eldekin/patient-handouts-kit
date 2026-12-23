@@ -14,23 +14,25 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "A migraine is a strong headache, often on one side. Light and sound can hurt, and you may feel sick to your stomach.\nIt is not a sign of brain damage."
+   "text": "A migraine is a strong headache, often on one side. Light and sound can bother you, and you may feel sick to your stomach.\nIt does not come from a brain tumor."
   },
   {
    "heading": "When a migraine starts",
-   "text": "Take your medicine as soon as the pain starts. It works best early.\nMany people take a triptan, such as sumatriptan.\nLie down in a dark, quiet room.\nPut a cold cloth on your head.\nDrink water."
+   "text": "Take your medicine right away, the way we told you.\nThe medicines that people use most often are called triptans. One of them is sumatriptan.\nAsk us before you take a triptan if you have had heart disease or a stroke, or if you have high blood pressure.\nLie down in a quiet, dark room.\nPut a cool cloth on your head.\nDrink water."
   },
   {
    "heading": "Fewer migraines",
-   "text": "Sleep and eat at the same times each day.\nWrite down each headache and what came before it.\nDo not take headache medicine on more than 2 days a week. Taking it more often can cause more headaches.\nAsk us about medicine that helps to prevent migraines."
+   "text": "Sleep enough, and do not skip meals.\nWrite down each headache and what came before it.\nDo not take pain medicine on more than 3 days a week. It can bring more headaches.\nAsk us about medicine that helps to prevent migraines."
   },
   {
    "heading": "Call us if",
-   "text": "You have a migraine on more than 4 days a month.\nYour medicine does not work.\nYour headaches change."
+   "text": "Your medicine does not help any more, or you need it on more than 3 days a week.\nYour headaches change.\nYou are pregnant or may get pregnant.",
+   "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "You have the worst headache of your life, and it came on fast.\nYou have a headache with a fever and a stiff neck.\nYou are weak on one side, or you cannot speak well."
+   "text": "You have the worst headache of your life, or it comes on all at once.\nYou have a fever or a stiff neck with the headache.\nYou have trouble speaking, seeing or moving, and that is new for you.",
+   "help": true
   }
  ]
 }

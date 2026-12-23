@@ -14,27 +14,29 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "Strep throat is an infection with a germ called strep. A throat swab shows it.\nIt needs an antibiotic. The antibiotic helps you heal and protects your heart."
+   "text": "Strep throat is an infection with a germ called strep. A throat swab shows it.\nAn antibiotic helps you get well faster. It also helps to prevent rare problems, such as rheumatic fever."
   },
   {
    "heading": "Your antibiotic",
-   "text": "The usual antibiotic is penicillin or amoxicillin.\nTake it for all 10 days. Do not stop when you feel better.\nIf you miss a dose, take it when you remember. Do not take two doses at once."
+   "text": "The usual antibiotic is penicillin or amoxicillin.\nTake it for all 10 days. Do not stop when you feel better.\nTell us before you start if you are allergic to an antibiotic."
   },
   {
    "heading": "What helps",
-   "text": "Take acetaminophen or ibuprofen for pain and fever. Follow the label.\nDrink often and eat soft food.\nRinse your throat with warm salt water."
+   "text": "You can take acetaminophen or ibuprofen for the pain, as the label or your care team says.\nAsk us before you take ibuprofen if you have kidney disease or an ulcer, take a blood thinner, or are pregnant.\nNever give aspirin to a child.\nDrink warm tea or cold drinks.\nRinse your throat with warm salt water a few times a day."
   },
   {
    "heading": "Protect other people",
-   "text": "Stay home from school or work until you have taken the antibiotic for 24 hours and have no fever.\nGet a new toothbrush after 2 days.\nDo not share cups or forks."
+   "text": "Stay home from school or work until you have taken the antibiotic for 24 hours and have no fever.\nGet a new toothbrush after 2 or 3 days.\nDo not share cups or forks."
   },
   {
    "heading": "Call us if",
-   "text": "You do not feel better after 2 days of the antibiotic.\nYou get a rash.\nYou throw up the medicine."
+   "text": "You do not feel better 1 to 2 days after you start the antibiotic.\nYou get a rash.",
+   "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "You have trouble breathing.\nYour face or tongue swells.\nYou cannot swallow your own spit."
+   "text": "You have trouble breathing, or you cannot swallow.\nYour face or tongue swells.",
+   "help": true
   }
  ]
 }

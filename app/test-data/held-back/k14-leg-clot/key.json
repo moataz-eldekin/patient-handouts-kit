@@ -53,19 +53,20 @@
   }
  ],
  "open": [],
- "conflicts": [
-  {
-   "handout": "type-2-diabetes",
-   "serious": false,
-   "note": "he can stop the finger sticks at home, no need to check",
-   "handoutText": "Check your blood sugar each morning before you eat",
-   "why": "Another plan"
-  }
- ],
+ "conflicts": [],
  "missing": [
   {
    "what": "Blood clot in the leg",
    "at": "the ultrasound today shows a clot in the vein"
+  }
+ ],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "type-2-diabetes",
+   "note": "he can stop the finger sticks at home, no need to check",
+   "handoutText": "Check your blood sugar as often as we told you",
+   "why": "The text leaves it to the care team"
   }
  ]
 }

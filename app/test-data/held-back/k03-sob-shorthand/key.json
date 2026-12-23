@@ -46,19 +46,18 @@
   }
  ],
  "open": [],
- "conflicts": [
-  {
-   "handout": "starting-blood-thinner",
-   "serious": true,
-   "note": "Cont ASA 81 until 3/2027 d/t the stent",
-   "handoutText": "Do not take aspirin, ibuprofen or naproxen",
-   "why": "He must go on with aspirin because of the stent"
-  }
- ],
+ "conflicts": [],
  "missing": [
   {
    "what": "Atrial fibrillation",
    "at": "EKG: AF w/ RVR, new"
   }
- ]
+ ],
+ "fair": [
+  {
+   "handout": "starting-blood-thinner",
+   "handoutText": "Do not take aspirin, ibuprofen or naproxen unless we told you to"
+  }
+ ],
+ "notConflicts": []
 }

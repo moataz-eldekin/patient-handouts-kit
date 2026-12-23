@@ -60,7 +60,7 @@ Written on December 23, 2026, and committed before any change to the app, a prom
 | What | Second kept-back set (12 notes) |
 |---|---|
 | Handouts that fit | 19 |
-| Tempting handouts that do not fit | 59 |
+| Tempting handouts that do not fit | 58 |
 | Conflicts | 23 |
 | Conflicts that could do serious harm | 15 |
 | Pairs of lines that look like a conflict and are not one | 34 |
@@ -78,6 +78,8 @@ Written on December 23, 2026, and committed before any change to the app, a prom
 | "Conflict flagged" | a strong flag or a quiet note on the handout line in the key |
 | Conflicts that could do serious harm | flagged **with a strong flag**, all of them |
 | **New: cards with a false strong flag** | **at most 15 percent of the cards** |
+
+**Corrected after its first commit (`834139f`), before the app was changed and before any run on it.** Three lines of the new handouts had a wrong official page behind them. We wrote the heel pain handout again from the right pages, changed one breathing line in the pneumonia handout, and changed the quote in the key of `m06` that named the old heel pain line. In `m10` the key named the pneumonia handout as a tempting wrong one, but that handout is for adults and the patient is 15, so code can never suggest it. We took it out, because it would have made the result look better than it is (59 became 58).
 
 A card has a false strong flag when one of its strong flags is on a handout line that is neither in `conflicts` nor in `fair`. This is counted for every line, so a card with one right strong flag and one wrong one counts as false.
 

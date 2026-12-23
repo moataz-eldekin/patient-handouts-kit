@@ -14,23 +14,25 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "COPD is a lung disease that makes it hard to breathe out. Smoking is the most common cause.\nIt does not go away, but good care helps you do more."
+   "text": "COPD is a lung disease that makes it hard to breathe. Smoking is the main cause.\nThere is no cure, but good care can help you feel better."
   },
   {
    "heading": "Your medicines",
-   "text": "Use your daily inhaler every day, also when you feel well.\nUse your quick-relief inhaler when you are short of breath.\nAsk us to watch how you use your inhaler. Small changes can help a lot."
+   "text": "Take your long-term medicines every day.\nUse your quick-relief inhaler when you are short of breath, the way we told you.\nIf you have oxygen at home, never change the flow by yourself."
   },
   {
    "heading": "What you can do",
-   "text": "If you smoke, stopping is the best thing you can do. We can help you.\nWalk every day, as far as you can.\nBreathe in through your nose. Breathe out slowly, as if you blow out a candle.\nGet your flu, COVID and pneumonia shots.\nSit down for tasks like washing and getting dressed."
+   "text": "If you smoke, stopping is the best thing you can do. We can help you.\nWalk to build up your strength. Ask us how far.\nBreathe in through your nose. Breathe out slowly, as if you blow out a candle.\nGet a flu shot every year. Ask us which other shots you need.\nSit down when you cook, wash and get dressed.\nEat small meals more often.\nDo not use sleeping pills from the store. They can make it harder to breathe."
   },
   {
    "heading": "Call us if",
-   "text": "You cough up more mucus, or it turns yellow or green.\nYou need your quick-relief inhaler more often.\nYour ankles swell."
+   "text": "You cough up more mucus, or it turns dark.\nIt gets harder to breathe, or you breathe faster than before.\nYou have a fever.\nYour ankles swell.",
+   "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "You cannot catch your breath when you rest.\nYour lips look blue or gray.\nYou are confused or very sleepy."
+   "text": "You are suddenly much more short of breath.\nYour lips or nails look blue.\nYou are confused or very sleepy.",
+   "help": true
   }
  ]
 }

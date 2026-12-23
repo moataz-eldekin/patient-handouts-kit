@@ -15,23 +15,29 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "In type 1 diabetes, your body makes little or no insulin. Insulin moves sugar from your blood into your cells.\nYou did not cause it. It does not come from eating sugar.\nYou need insulin every day."
+   "text": "In type 1 diabetes, your body makes little or no insulin. Insulin moves sugar from your blood into your cells.\nYou need insulin every day to stay alive."
   },
   {
    "heading": "What to do every day",
-   "text": "Take your insulin the way we showed you.\nDo not skip your long-acting insulin, even on a day when you are sick and eat little.\nCheck your blood sugar before each meal and at bedtime, or wear a sensor.\nAlways carry fast sugar, such as glucose tablets or a small box of juice.\nTell the people you live with what low blood sugar looks like."
+   "text": "Take your insulin the way we showed you. Do not skip it when you are sick.\nCheck your blood sugar as often as we told you, or wear a sensor.\nAlways carry fast sugar, such as glucose tablets.\nTell the people you live with what low blood sugar looks like, and how to help."
   },
   {
    "heading": "If your blood sugar is low",
-   "text": "Low means below 70. You may shake, sweat, feel hungry or feel confused.\nTake 15 grams of fast sugar. That is about half a cup of juice.\nCheck again after 15 minutes. Take more if it is still below 70."
+   "text": "Low means below 70. You may shake, sweat or feel hungry.\nTake 15 grams of fast sugar, such as 4 glucose tablets or half a cup of juice.\nCheck again after 15 minutes. Take 15 grams more if it is still below 70.\nDo not drive when it is low."
+  },
+  {
+   "heading": "When you are sick",
+   "text": "Check your blood sugar every 2 to 4 hours. Check your urine for ketones too.\nDrink a lot of water."
   },
   {
    "heading": "Call us if",
-   "text": "Your blood sugar stays above 300.\nYou find ketones in your urine.\nYou are sick and cannot keep food or drinks down."
+   "text": "Your blood sugar is above 240 for more than 1 day.\nYour blood sugar is often low.",
+   "help": true
   },
   {
-   "heading": "Call 911 if",
-   "text": "A person with low blood sugar passes out or cannot swallow.\nYou breathe fast, feel very sleepy or feel confused."
+   "heading": "Call 911 or go to the emergency room if",
+   "text": "Your blood sugar stays at 300 or above.\nYou have ketones in your urine.\nYou throw up and cannot keep food or drinks down.\nYour breath smells like fruit, or it is hard to breathe.\nLow blood sugar does not get better with sugar.\nA person with low blood sugar is not alert or cannot be woken up.",
+   "help": true
   }
  ]
 }

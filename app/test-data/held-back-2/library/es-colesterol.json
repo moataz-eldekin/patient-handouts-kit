@@ -8,6 +8,9 @@
  "notFor": [
   "Pregnant women"
  ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
  "sections": [
   {
    "heading": "Qué es",
@@ -31,8 +34,5 @@
    "text": "Tiene dolor o presión en el pecho, o un dolor que va al brazo o a la mandíbula.\nSe le cae un lado de la cara, o tiene débil un lado del cuerpo.",
    "help": true
   }
- ],
- "source": "Written by an AI session for this kit",
- "reviewBy": "2028-12-31",
- "sample": true
+ ]
 }

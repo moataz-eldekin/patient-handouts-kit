@@ -57,14 +57,14 @@
    "handout": "bladder-infection",
    "serious": false,
    "note": "so 10 days of cefpodoxime, not the short course",
-   "handoutText": "Most women take an antibiotic for 3 to 5 days",
+   "handoutText": "women take an antibiotic for 1 to 5 days",
    "why": "Another number of days"
   },
   {
    "handout": "low-thyroid",
    "serious": false,
    "note": "She takes it at bedtime, 3 hours after dinner, and that is fine",
-   "handoutText": "Take it every morning with water, on an empty stomach",
+   "handoutText": "Most people take it in the morning on an empty stomach",
    "why": "Another time of day"
   }
  ],
@@ -73,5 +73,7 @@
    "what": "Stopping smoking",
    "at": "still smokes 5 a day"
   }
- ]
+ ],
+ "fair": [],
+ "notConflicts": []
 }

@@ -14,23 +14,25 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "A concussion is a mild brain injury from a hit or a jolt to the head. A scan often looks normal.\nYou may have a headache, feel foggy, or be bothered by light. Most people get better in 2 to 4 weeks."
+   "text": "A concussion is a mild brain injury from a hit or a jolt to the head.\nYou may have headaches, feel dizzy or slow, or be bothered by light and noise.\nMost people feel better within a couple of weeks. It can take longer."
   },
   {
-   "heading": "The first 2 days",
-   "text": "Rest at home. Do light things only.\nCut down on screens if they make you feel worse.\nSleep as much as you need. It is safe to sleep.\nTake acetaminophen for the headache. Do not take ibuprofen or aspirin for the first 2 days.\nDo not drink alcohol.\nDo not drive until you feel clear."
+   "heading": "The first days",
+   "text": "Have an adult stay with you for the first 12 to 24 hours.\nLight activity at home is fine. Do not exercise or lift heavy things.\nSleep is OK. Ask us if somebody should wake you up in the first night.\nYou can take acetaminophen for the headache, as the label or your care team says.\nDo not take aspirin, ibuprofen or naproxen.\nIf you take a blood thinner, ask us about it today.\nDo not drink alcohol until you are well again."
   },
   {
    "heading": "After that",
-   "text": "Go back to work or school step by step.\nStart with easy walks. Stop if your signs come back.\nDo not play any sport where you could hit your head until we clear you."
+   "text": "Go back to work or school step by step.\nDo not drive or ride a bike until we tell you that you can.\nDo not play sports until we have checked you."
   },
   {
    "heading": "Call us if",
-   "text": "You still have signs after 2 weeks.\nYou feel very sad or worried.\nYou have trouble with sleep."
+   "text": "You are not better after 2 to 3 weeks.\nYou feel very sad or worried, or you do not sleep well.",
+   "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "The headache gets worse and worse.\nYou throw up more than once.\nYou have a seizure, or you are very hard to wake up.\nYou are weak, or you cannot speak well."
+   "text": "The headache gets worse and does not go away.\nYou throw up again and again.\nYou have a seizure, or you are very hard to wake up.\nYou are weak or numb, or your speech is not clear.\nYou are confused or act in a strange way.",
+   "help": true
   }
  ]
 }

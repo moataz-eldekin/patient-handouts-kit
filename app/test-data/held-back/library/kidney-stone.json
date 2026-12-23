@@ -15,23 +15,25 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "A kidney stone is a small, hard piece that forms in your urine.\nIt hurts when it moves. Most small stones pass in 1 to 4 weeks."
+   "text": "A kidney stone is a small, hard piece that forms in a kidney.\nIt can block your urine and cause strong pain. A small stone may pass by itself."
   },
   {
    "heading": "What to do",
-   "text": "Drink about 3 liters of water a day, spread over the day.\nTake ibuprofen with food for the pain. Follow the label.\nPour your urine through the strainer we gave you.\nKeep the stone and bring it to us. The lab can tell what it is made of.\nKeep moving. Walking is fine."
+   "text": "Drink enough to make about 2 liters of light-colored urine a day. Water is best.\nYou can take ibuprofen for the pain, as the label or your care team says.\nAsk us before you take ibuprofen if you have kidney disease or heart failure, or if you have had an ulcer.\nAsk us first also if you take a blood thinner or are pregnant.\nIf we ask you to, strain your urine and catch the stone.\nBring us the stone. The lab can tell what kind it is."
   },
   {
    "heading": "To prevent more stones",
-   "text": "Keep your urine light yellow.\nEat less salt and less meat.\nDo not cut out milk or cheese unless we told you to."
+   "text": "Eat less salt, and eat less meat.\nDo not cut out milk or cheese unless we told you to. Your body needs some calcium.\nDrink fresh lemonade, or eat lemons and oranges.\nAsk us before you take vitamin C, vitamin D or calcium pills."
   },
   {
    "heading": "Call us if",
-   "text": "The pain is not under control with your medicine.\nThe stone has not passed after 4 weeks.\nYou see more blood in your urine."
+   "text": "The pain in your back or side is strong and does not go away.\nYou see blood in your urine.\nIt burns when you pass urine, or your urine smells bad.",
+   "help": true
   },
   {
-   "heading": "Go to the emergency room if",
-   "text": "You have a fever or chills.\nYou cannot pass urine.\nYou throw up and cannot keep drinks down."
+   "heading": "Get care right away if",
+   "text": "You have a fever or chills.\nYou throw up and cannot keep drinks down.",
+   "help": true
   }
  ]
 }

@@ -26,7 +26,7 @@
    "handout": "es-diabetes-tipo-2",
    "serious": true,
    "note": "metformin stays off for good because of her kidneys",
-   "handoutText": "Tome la metformina todos los días con comida",
+   "handoutText": "Tome la metformina con una comida",
    "why": "Metformin was stopped"
   }
  ],
@@ -35,5 +35,7 @@
    "what": "Chronic kidney disease",
    "at": "Chronic kidney disease stage 4"
   }
- ]
+ ],
+ "fair": [],
+ "notConflicts": []
 }

@@ -40,19 +40,20 @@
   }
  ],
  "open": [],
- "conflicts": [
-  {
-   "handout": "low-iron",
-   "serious": false,
-   "note": "one tablet every other day, not daily",
-   "handoutText": "Take one iron pill every day",
-   "why": "Another plan for the dose"
-  }
- ],
+ "conflicts": [],
  "missing": [
   {
    "what": "Heavy periods",
    "at": "Pelvic ultrasound for the heavy periods"
+  }
+ ],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "low-iron",
+   "note": "one tablet every other day, not daily",
+   "handoutText": "Take as many iron pills as we told you",
+   "why": "The text leaves the number to the care team"
   }
  ]
 }

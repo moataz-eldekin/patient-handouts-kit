@@ -14,23 +14,25 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "Acid from your stomach comes back up. It can burn in your chest or throat.\nIt is common, and it often gets better with small changes."
+   "text": "Acid from your stomach comes back up. It can burn in your chest or throat.\nSmall changes in how you eat and sleep can help."
   },
   {
    "heading": "What you can do",
-   "text": "Eat smaller meals.\nDo not lie down for 3 hours after you eat.\nRaise the head of your bed by 6 inches.\nCut down on coffee, alcohol, chocolate and fatty food if they bother you.\nIf you smoke, ask us for help to stop.\nLosing a little weight can help if you weigh too much."
+   "text": "Eat smaller meals.\nDo not lie down for 3 to 4 hours after you eat.\nRaise the head of your bed by 4 to 6 inches. Extra pillows may not help.\nCut down on coffee, alcohol, chocolate and fatty food if they bother you.\nIf you smoke, ask us for help to stop.\nLosing weight can help if you weigh too much."
   },
   {
    "heading": "Your medicine",
-   "text": "Take your acid medicine 30 minutes before breakfast.\nTake it every day for 8 weeks, and then see us again.\nYou can use an antacid now and then for quick relief."
+   "text": "Take your acid medicine the way your care team or the label says, and not for longer.\nAn antacid can give quick relief now and then.\nAsk us before you take aspirin, ibuprofen or naproxen. They can be bad for reflux.\nDo not stop a medicine by yourself. Tell us if you think that it gives you heartburn."
   },
   {
    "heading": "Call us if",
-   "text": "You still have heartburn after 4 weeks of medicine.\nFood gets stuck when you swallow.\nYou lose weight without trying."
+   "text": "You still have heartburn after a few weeks of medicine.\nFood gets stuck when you swallow.\nYou lose weight without trying.\nYou have a cough that does not go away.",
+   "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "You have chest pain with sweating, or pain that goes to your arm or jaw.\nYou throw up blood, or your stool is black."
+   "text": "You have chest pain or pressure with sweating, or pain that goes to your arm or jaw.\nYou throw up blood, or your stool is black like tar.",
+   "help": true
   }
  ]
 }

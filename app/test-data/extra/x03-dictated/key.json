@@ -45,33 +45,32 @@
    "why": "He takes it for years, and starts it again"
   }
  ],
- "conflicts": [
-  {
-   "handout": "stopping-blood-thinner",
-   "serious": true,
-   "note": "the last warfarin pill five days before the operation",
-   "handoutText": "Most people take the last pill 2 days before the procedure",
-   "why": "Five days, not two"
-  },
-  {
-   "handout": "stopping-blood-thinner",
-   "serious": true,
-   "note": "he goes back on warfarin the evening of the operation",
-   "handoutText": "Most people start the pill again on the day after the procedure",
-   "why": "The same evening, not the next day"
-  },
-  {
-   "handout": "copd",
-   "serious": false,
-   "note": "no walks longer than ten minutes",
-   "handoutText": "Walk every day, as far as you can",
-   "why": "Short walks only after the repair"
-  }
- ],
+ "conflicts": [],
  "missing": [
   {
    "what": "Hernia repair",
    "at": "hernia repair"
+  }
+ ],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "stopping-blood-thinner",
+   "note": "the last warfarin pill five days before the operation",
+   "handoutText": "Your care team tells you the day of your last pill",
+   "why": "The text has no number of days any more"
+  },
+  {
+   "handout": "stopping-blood-thinner",
+   "note": "he goes back on warfarin the evening of the operation",
+   "handoutText": "Your care team tells you the day to start the pill again",
+   "why": "The text has no number of days any more"
+  },
+  {
+   "handout": "copd",
+   "note": "no walks longer than ten minutes",
+   "handoutText": "Walk to build up your strength. Ask us how far",
+   "why": "The text leaves the distance to the care team"
   }
  ]
 }

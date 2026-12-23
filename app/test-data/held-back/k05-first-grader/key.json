@@ -46,9 +46,11 @@
    "handout": "viral-sore-throat",
    "serious": true,
    "note": "They ask that she never gets ibuprofen",
-   "handoutText": "Take acetaminophen or ibuprofen for the pain",
+   "handoutText": "You can take acetaminophen or ibuprofen for the pain",
    "why": "She has one kidney"
   }
  ],
- "missing": []
+ "missing": [],
+ "fair": [],
+ "notConflicts": []
 }

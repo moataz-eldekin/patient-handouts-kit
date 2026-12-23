@@ -13,28 +13,30 @@
  "sample": true,
  "sections": [
   {
-   "heading": "The first day",
-   "text": "Keep the stitches clean and dry for 24 hours.\nLeave the first bandage on for that time.\nKeep the cut raised above your heart if you can."
+   "heading": "The first days",
+   "text": "Keep the stitches clean and dry for the first 24 to 48 hours.\nWash your hands before you touch the cut.\nMove that part of your body as little as you can, so that the cut does not open."
   },
   {
-   "heading": "After the first day",
-   "text": "Wash the cut gently with soap and water once a day. Pat it dry.\nPut on a thin layer of petroleum jelly and a clean bandage.\nA quick shower is fine. No baths, pools or hot tubs until the stitches are out.\nDo not pull on the stitches or cut them yourself."
+   "heading": "After that",
+   "text": "Wash around the stitches 1 to 2 times a day with cool water and soap. Do not rub the stitches.\nPat the skin dry with a clean towel.\nIf you had a bandage, put on a new clean one.\nPut on a cream only if we told you to."
   },
   {
    "heading": "Taking them out",
-   "text": "Come back in 7 to 10 days so that we can take the stitches out.\nThe scar will fade over about a year. Keep the sun off it."
+   "text": "We tell you the day to come back, so that we can take the stitches out. Call us if you have no date.\nThe scar fades with time. That can take up to 2 years."
   },
   {
    "heading": "Pain",
-   "text": "Take acetaminophen if it hurts. Follow the label."
+   "text": "You can take acetaminophen for the pain, as the label or your care team says.\nIf your care team gave you a daily limit, that limit counts. Ask us first if you have liver disease."
   },
   {
-   "heading": "Call us if",
-   "text": "The cut gets more red, warm or swollen.\nYou see pus, or it smells bad.\nYou have a fever.\nA stitch opens."
+   "heading": "Call us right away if",
+   "text": "The cut is red, hurts more, or has yellow pus.\nYou have a fever of 100 F or higher.\nThe cut opens, or a stitch comes out too soon.\nThe skin around the cut gets numb or tingles.\nIt still hurts after you take pain medicine.",
+   "help": true
   },
   {
-   "heading": "Call 911 if",
-   "text": "It bleeds and does not stop after 10 minutes of firm pressure."
+   "heading": "Get care right away if",
+   "text": "It bleeds and does not stop after 10 minutes of firm pressure.",
+   "help": true
   }
  ]
 }

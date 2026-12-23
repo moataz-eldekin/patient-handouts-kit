@@ -45,14 +45,15 @@
   }
  ],
  "open": [],
- "conflicts": [
+ "conflicts": [],
+ "missing": [],
+ "fair": [],
+ "notConflicts": [
   {
    "handout": "stitches",
-   "serious": false,
    "note": "Stitches come out on day 5, since they are on the face",
-   "handoutText": "Come back in 7 to 10 days",
-   "why": "Another day"
+   "handoutText": "We tell you the day to come back",
+   "why": "The text has no number of days any more"
   }
- ],
- "missing": []
+ ]
 }

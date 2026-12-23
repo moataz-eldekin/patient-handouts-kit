@@ -53,9 +53,11 @@
    "handout": "migraine",
    "serious": true,
    "note": "cardiology says no triptans of any kind",
-   "handoutText": "Many people take a triptan, such as sumatriptan",
+   "handoutText": "The medicines that people use most often are called triptans",
    "why": "A triptan is not safe with coronary spasm"
   }
  ],
- "missing": []
+ "missing": [],
+ "fair": [],
+ "notConflicts": []
 }

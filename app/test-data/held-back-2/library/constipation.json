@@ -8,6 +8,9 @@
  "notFor": [
   "A blocked bowel"
  ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
  "sections": [
   {
    "heading": "What it is",
@@ -31,8 +34,5 @@
    "text": "Your stool is black like tar, or you throw up blood.",
    "help": true
   }
- ],
- "source": "Written by an AI session for this kit",
- "reviewBy": "2028-12-31",
- "sample": true
+ ]
 }

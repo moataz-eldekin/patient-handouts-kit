@@ -14,27 +14,29 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "Your body needs iron to make red blood cells. With low iron, you can feel tired, cold or short of breath.\nLow iron can come from heavy periods, from food with little iron, or from slow bleeding."
+   "text": "Your body needs iron to make red blood cells. With low iron, you can feel tired, weak or short of breath.\nLow iron can come from heavy periods, from food with little iron, or from slow bleeding."
   },
   {
    "heading": "How to take your iron",
-   "text": "Take one iron pill every day.\nTake it on an empty stomach with water or orange juice.\nDo not take it with milk, tea, coffee, calcium or antacids. Wait 2 hours.\nYour stool may turn dark green or black. That is normal with iron.\nIf it upsets your stomach, take it with a little food.\nDrink water and eat fiber, because iron can make your stool hard."
+   "text": "Take as many iron pills as we told you, on the days that we told you.\nIron works best on an empty stomach. If it upsets your stomach, take it with a little food.\nWater or orange juice with it is fine.\nDo not take it with milk, calcium, antacids, coffee or tea. Wait at least 2 hours.\nIron can make other pills work less well. Tell us about all your medicines.\nYour stool may turn black. That is normal with iron.\nIron can make your stool hard. Ask us what helps."
   },
   {
    "heading": "How long",
-   "text": "Most people feel better in 2 to 4 weeks.\nKeep taking it for 3 months, or as long as we told you.\nWe will check your blood again."
+   "text": "Your blood count often gets normal after 2 months.\nKeep taking the pills after that, for as long as we told you."
   },
   {
    "heading": "Keep it safe",
-   "text": "Keep iron pills away from children. A few pills can poison a small child."
+   "text": "Keep iron pills away from children. If a child swallows one, call poison control right away: 1-800-222-1222."
   },
   {
-   "heading": "Call us if",
-   "text": "You cannot take the pills because of your stomach.\nYour periods get heavier."
+   "heading": "Call us right away if",
+   "text": "Your stool is black and sticky like tar, or has red streaks.\nYou have cramps or sharp pain in your belly.\nYou throw up from the pills.",
+   "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "You pass out, or you have chest pain.\nYour stool is bloody, or black and sticky like tar."
+   "text": "You have chest pain or trouble breathing.",
+   "help": true
   }
  ]
 }

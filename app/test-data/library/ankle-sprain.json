@@ -14,23 +14,25 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "A sprain is a stretched or torn band around the joint. The bone is not broken.\nMost sprains heal in 2 to 6 weeks."
+   "text": "A sprain is a stretched or torn band around the joint. The bone is not broken.\nPain and swelling often get better within 2 days. A bad sprain can take weeks."
   },
   {
    "heading": "The first days",
-   "text": "Rest the ankle for a day or two.\nPut ice on it for 20 minutes, 4 times a day. Keep a cloth between the ice and your skin.\nWrap it with a stretch bandage. It should feel snug, not tight.\nPut your foot up on a pillow when you sit or lie down.\nTake ibuprofen with food for pain and swelling. Follow the label."
+   "text": "Rest the ankle.\nPut ice on it for 20 minutes, 3 to 4 times a day. Keep a cloth between the ice and your skin.\nWrap it with a bandage. It should feel firm, not tight.\nPut your foot up on a pillow, as high as your heart.\nYou can take ibuprofen for the pain, as the label or your care team says.\nAsk us before you take ibuprofen if you have kidney disease or heart failure, or if you have had an ulcer.\nAsk us first also if you take a blood thinner or are pregnant."
   },
   {
    "heading": "Getting back on your feet",
-   "text": "Start to put weight on it as soon as you can stand the pain.\nDraw the alphabet in the air with your foot, 3 times a day.\nGo back to sports when you can hop on that foot without pain."
+   "text": "After about 2 days, start to put weight on the foot. Put on only as much as feels OK.\nIf the ankle starts to hurt, stop and rest.\nDo the exercises that we give you. They help to prevent the next sprain.\nTalk to us before you go back to sports."
   },
   {
    "heading": "Call us if",
-   "text": "You cannot take 4 steps after 3 days.\nThe swelling gets worse.\nYour toes feel numb."
+   "text": "You cannot walk, or it hurts a lot to walk.\nThe ankle does not feel better after 5 to 7 days.\nYour foot is numb or cold, or it tingles.\nThe skin gets more red, black or blue.",
+   "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "Your foot turns blue, white or cold.\nYou have sudden trouble breathing or chest pain."
+   "text": "You have sudden trouble breathing or chest pain.",
+   "help": true
   }
  ]
 }

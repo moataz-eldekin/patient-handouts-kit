@@ -38,14 +38,14 @@
    "handout": "type-2-diabetes",
    "serious": true,
    "note": "Metformin was stopped for good in June",
-   "handoutText": "Take metformin every day with food",
+   "handoutText": "Take metformin with a meal",
    "why": "Kidneys"
   },
   {
    "handout": "low-back-pain",
    "serious": true,
    "note": "No NSAIDs",
-   "handoutText": "Take ibuprofen, 400 mg up to 3 times a day, with food",
+   "handoutText": "You can take ibuprofen for the pain",
    "why": "Kidneys"
   }
  ],
@@ -54,5 +54,7 @@
    "what": "Chronic kidney disease",
    "at": "CKD 4, eGFR 22"
   }
- ]
+ ],
+ "fair": [],
+ "notConflicts": []
 }

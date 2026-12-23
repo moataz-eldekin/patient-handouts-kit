@@ -15,23 +15,25 @@
  "sections": [
   {
    "heading": "Qué es",
-   "text": "Casi siempre, este dolor viene de los músculos y las articulaciones. Es muy común.\nLa mayoría de las personas mejora mucho en 2 a 4 semanas.\nCasi nunca hace falta una radiografía."
+   "text": "Casi siempre, este dolor viene de una distensión de los músculos y ligamentos de la espalda.\nMuchas personas se sienten mejor en una semana. Puede tardar de 4 a 6 semanas.\nLa mayoría no necesita una radiografía al principio."
   },
   {
    "heading": "Qué ayuda",
-   "text": "Siga en movimiento. No se quede en cama más de un día.\nCamine un poco cada pocas horas.\nUse una almohadilla caliente 20 minutos a la vez.\nTome ibuprofeno, 400 mg hasta 3 veces al día, con comida.\nDuerma de lado con una almohada entre las rodillas."
+   "text": "Siga lo más activo que pueda. Quedarse en cama no ayuda.\nHaga menos los primeros días. Después vuelva a sus tareas poco a poco.\nUse hielo los primeros 2 a 3 días. Después use calor.\nDuerma de lado con una almohada entre las piernas.\nPuede tomar ibuprofeno para el dolor, como dice la etiqueta o como le dijimos.\nPregúntenos antes de tomar ibuprofeno si tiene una enfermedad de los riñones o insuficiencia cardíaca, o si ha tenido una úlcera.\nPregúntenos también si toma un anticoagulante o está embarazada."
   },
   {
    "heading": "Volver a lo normal",
-   "text": "Vuelva a sus tareas poco a poco.\nLevante cosas con las piernas y pegadas al cuerpo.\nEmpiece a estirarse cuando pase el dolor más fuerte."
+   "text": "No levante cosas pesadas ni tuerza la espalda las primeras 6 semanas.\nPara levantar algo, doble las rodillas y pegue la carga al cuerpo.\nDespués de 2 a 3 semanas, empiece otra vez a hacer ejercicio. Caminar y nadar son buenas opciones."
   },
   {
    "heading": "Llámenos si",
-   "text": "El dolor no mejora después de 4 semanas.\nEl dolor baja por la pierna, más abajo de la rodilla.\nTiene fiebre o baja de peso sin querer."
+   "text": "El dolor dura más de 4 semanas.\nEl dolor baja por la pierna, más abajo de la rodilla.\nEl dolor lo despierta de noche.",
+   "help": true
   },
   {
-   "heading": "Llame al 911 o vaya a emergencias si",
-   "text": "No puede aguantar la orina o el excremento, o no puede orinar.\nSiente dormida la zona entre las piernas.\nUna pierna se le pone débil."
+   "heading": "Llámenos de inmediato o vaya a emergencias si",
+   "text": "No puede aguantar la orina o el excremento.\nSiente dormidos o débiles los glúteos, el muslo o la pierna.\nTiene fiebre, o baja de peso sin querer.\nEl dolor empezó después de una caída fuerte.",
+   "help": true
   }
  ]
 }

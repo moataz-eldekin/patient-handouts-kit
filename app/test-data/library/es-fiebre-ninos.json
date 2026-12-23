@@ -14,19 +14,21 @@
  "sections": [
   {
    "heading": "Qué es",
-   "text": "Fiebre es una temperatura de 100.4 F o más. Ayuda al cuerpo a luchar contra un germen.\nCómo se porta su niño le dice más que el número."
+   "text": "Fiebre es una temperatura de 100.4 F o más, medida en el recto. Ayuda al cuerpo a luchar contra un germen.\nUn niño que juega, bebe y le sonríe casi nunca está muy enfermo."
   },
   {
    "heading": "Qué hacer",
-   "text": "Dele tragos pequeños muy seguido. La leche materna, la fórmula y el agua están bien.\nPóngale ropa ligera.\nLe puede dar acetaminofén o ibuprofeno si se siente mal. Dele la dosis según el peso.\nNo le dé ibuprofeno a un bebé de menos de 6 meses.\nNunca le dé aspirina a un niño.\nNo use baños fríos ni alcohol en la piel.\nDeje que descanse. Está bien si come poco uno o dos días."
+   "text": "Dele tragos pequeños muy seguido. Un bebé debe tomar leche materna o fórmula.\nNo le dé agua ni jugo a un bebé de menos de 6 meses.\nPóngale una sola capa de ropa ligera.\nLe puede dar acetaminofén o ibuprofeno si se siente mal. Dele la dosis de la etiqueta según el peso, o la dosis que le dijimos.\nNo le dé ibuprofeno a un bebé de menos de 6 meses.\nPregúntenos antes de darle ibuprofeno si tiene una enfermedad de los riñones, vomita mucho o bebe muy poco.\nNunca le dé aspirina a un niño.\nNo use baños fríos, hielo ni alcohol en la piel.\nPuede comer, pero no lo obligue."
   },
   {
-   "heading": "Llámenos si",
-   "text": "Un bebé de 3 a 6 meses tiene fiebre.\nLa fiebre llega a 104 F o más.\nLa fiebre dura más de 3 días.\nLe duele el oído, tiene ronchas o le duele al orinar.\nNo ha orinado en 8 horas."
+   "heading": "Llámenos de inmediato si",
+   "text": "Su bebé tiene menos de 3 meses y 100.4 F o más.\nSu bebé tiene de 3 a 12 meses y 102.2 F o más.\nSu niño tiene menos de 2 años y la fiebre dura más de 1 a 2 días.\nSu niño es mayor y la fiebre dura más de 2 a 3 días.\nLa fiebre llega a 105 F o más y no baja.\nNo ha orinado en 8 horas, o llora sin lágrimas.\nLe duele la garganta o el oído, tiene ronchas o le duele al orinar.",
+   "help": true
   },
   {
    "heading": "Llame al 911 si",
-   "text": "Es muy difícil despertar a su niño.\nLe cuesta respirar o tiene los labios azules.\nTiene una convulsión."
+   "text": "Es muy difícil despertar a su niño, o parece confundido.\nLe cuesta respirar o tiene los labios azules.\nTiene el cuello rígido o una convulsión.",
+   "help": true
   }
  ]
 }

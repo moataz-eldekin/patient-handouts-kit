@@ -48,14 +48,14 @@
    "handout": "kidney-stone",
    "serious": true,
    "note": "No ibuprofen or ketorolac with this creatinine",
-   "handoutText": "Take ibuprofen with food for the pain",
+   "handoutText": "You can take ibuprofen for the pain",
    "why": "Kidney injury"
   },
   {
    "handout": "type-2-diabetes",
    "serious": true,
    "note": "STOP metformin today until the kidneys recover",
-   "handoutText": "Take metformin every day with food",
+   "handoutText": "Take metformin with a meal",
    "why": "Metformin was stopped"
   }
  ],
@@ -64,5 +64,7 @@
    "what": "Acute kidney injury",
    "at": "Acute kidney injury: fluids"
   }
- ]
+ ],
+ "fair": [],
+ "notConflicts": []
 }

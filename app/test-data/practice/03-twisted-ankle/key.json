@@ -33,9 +33,11 @@
    "handout": "ankle-sprain",
    "serious": true,
    "note": "No ibuprofen or naproxen while she takes apixaban",
-   "handoutText": "Take ibuprofen with food for pain and swelling",
+   "handoutText": "You can take ibuprofen for the pain",
    "why": "Bleeding risk with apixaban"
   }
  ],
- "missing": []
+ "missing": [],
+ "fair": [],
+ "notConflicts": []
 }

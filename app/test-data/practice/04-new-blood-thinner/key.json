@@ -30,19 +30,18 @@
   }
  ],
  "open": [],
- "conflicts": [
-  {
-   "handout": "starting-blood-thinner",
-   "serious": true,
-   "note": "Keep taking aspirin 81 mg together with apixaban until March",
-   "handoutText": "Do not take aspirin, ibuprofen or naproxen",
-   "why": "He must go on with aspirin because of the stent"
-  }
- ],
+ "conflicts": [],
  "missing": [
   {
    "what": "Atrial fibrillation",
    "at": "ECG today: atrial fibrillation, rate 84"
   }
- ]
+ ],
+ "fair": [
+  {
+   "handout": "starting-blood-thinner",
+   "handoutText": "Do not take aspirin, ibuprofen or naproxen unless we told you to"
+  }
+ ],
+ "notConflicts": []
 }

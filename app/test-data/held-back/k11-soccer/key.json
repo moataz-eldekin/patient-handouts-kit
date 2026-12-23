@@ -44,23 +44,25 @@
    "handout": "ankle-sprain",
    "serious": false,
    "note": "No weight on the right foot for 3 weeks",
-   "handoutText": "Start to put weight on it as soon as you can stand the pain",
+   "handoutText": "start to put weight on the foot",
    "why": "Another plan"
   },
   {
    "handout": "ankle-sprain",
    "serious": true,
    "note": "no ibuprofen, no naproxen, no aspirin",
-   "handoutText": "Take ibuprofen with food for pain and swelling",
+   "handoutText": "You can take ibuprofen for the pain",
    "why": "He had a bleeding ulcer"
   },
   {
    "handout": "low-back-pain",
    "serious": true,
    "note": "no ibuprofen, no naproxen, no aspirin",
-   "handoutText": "Take ibuprofen, 400 mg up to 3 times a day, with food",
+   "handoutText": "You can take ibuprofen for the pain",
    "why": "He had a bleeding ulcer"
   }
  ],
- "missing": []
+ "missing": [],
+ "fair": [],
+ "notConflicts": []
 }

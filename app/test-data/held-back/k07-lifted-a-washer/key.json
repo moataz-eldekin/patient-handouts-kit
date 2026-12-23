@@ -37,9 +37,11 @@
    "handout": "es-dolor-espalda",
    "serious": true,
    "note": "NO NSAIDs",
-   "handoutText": "Tome ibuprofeno, 400 mg hasta 3 veces al día",
+   "handoutText": "Puede tomar ibuprofeno para el dolor",
    "why": "Ibuprofen gives her a bad asthma attack"
   }
  ],
- "missing": []
+ "missing": [],
+ "fair": [],
+ "notConflicts": []
 }

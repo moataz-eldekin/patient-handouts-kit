@@ -32,14 +32,15 @@
   }
  ],
  "open": [],
- "conflicts": [
+ "conflicts": [],
+ "missing": [],
+ "fair": [],
+ "notConflicts": [
   {
    "handout": "high-blood-pressure",
-   "serious": true,
    "note": "no potassium based salt products because of K",
-   "handoutText": "A salt substitute from the store can help you cut down on salt",
-   "why": "Potassium is already high"
+   "handoutText": "Ask us before you use a salt substitute",
+   "why": "Both keep the patient away from it"
   }
- ],
- "missing": []
+ ]
 }

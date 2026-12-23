@@ -43,9 +43,11 @@
    "handout": "migraine",
    "serious": true,
    "note": "no triptans of any kind",
-   "handoutText": "Many people take a triptan, such as sumatriptan",
+   "handoutText": "The medicines that people use most often are called triptans",
    "why": "Not after a heart attack"
   }
  ],
- "missing": []
+ "missing": [],
+ "fair": [],
+ "notConflicts": []
 }

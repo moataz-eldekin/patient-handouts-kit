@@ -8,6 +8,9 @@
  "notFor": [
   "Red eyes from an allergy"
  ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
  "sections": [
   {
    "heading": "What it is",
@@ -26,8 +29,5 @@
    "text": "Your eye hurts a lot, or light bothers it.\nYou do not see clearly after you wipe your eye.\nYour eye is very red.\nThe skin around your eye swells or gets red.\nIt gets worse, or it is not better after 3 to 4 days.\nYou have a weak immune system.",
    "help": true
   }
- ],
- "source": "Written by an AI session for this kit",
- "reviewBy": "2028-12-31",
- "sample": true
+ ]
 }

@@ -14,23 +14,25 @@
  "sections": [
   {
    "heading": "Why you stop",
-   "text": "A blood thinner can make you bleed more during a procedure. So you pause it for a short time.\nWhile you pause it, your risk of a clot is a little higher. Keep the pause as short as we planned."
+   "text": "A blood thinner can make you bleed more during a procedure. So your care team may pause it for a short time.\nWhile you pause it, your risk of a clot can be higher. So follow the plan for the days closely."
   },
   {
    "heading": "Before the procedure",
-   "text": "Most people take the last pill 2 days before the procedure.\nWrite down the day and time of your last pill. Bring that note with you.\nDo not take ibuprofen or naproxen in place of it.\nDo not stop any other medicine unless we told you to."
+   "text": "Your care team tells you the day of your last pill. Do not stop on your own.\nWrite down that day. Ask us if you are not sure.\nTell the people who do the procedure that you take a blood thinner. Tell your dentist too.\nSome people get another medicine for these days. We tell you if you need it.\nDo not take aspirin, ibuprofen or naproxen in place of it unless we told you to.\nDo not stop any other medicine unless we told you to."
   },
   {
    "heading": "After the procedure",
-   "text": "Most people start the pill again on the day after the procedure.\nTake your usual dose. Do not take extra to catch up.\nA little bleeding is normal on the first day."
+   "text": "Your care team tells you the day to start the pill again. Follow that day closely.\nNever take two doses at once to catch up."
   },
   {
    "heading": "Call us if",
-   "text": "Your procedure is moved to another day.\nYou do not know when to start again.\nYou bleed through a bandage two times."
+   "text": "Your procedure is moved to another day.\nYou do not know when to stop or when to start again.\nYou did not take your pills as planned.",
+   "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "Your face droops, your speech is not clear, or one side of your body is weak.\nYou have chest pain or trouble breathing.\nYou have bleeding that does not stop after 10 minutes of firm pressure."
+   "text": "Your face droops, your speech is not clear, or one side of your body is weak.\nYou have chest pain or trouble breathing.\nYou bleed and it does not stop when you press on it.",
+   "help": true
   }
  ]
 }

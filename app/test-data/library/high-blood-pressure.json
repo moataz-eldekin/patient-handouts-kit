@@ -14,27 +14,29 @@
  "sections": [
   {
    "heading": "What it is",
-   "text": "Blood pressure is the push of blood on the walls of your blood vessels.\nHigh blood pressure has no signs in most people. Over time, it can hurt your heart, brain and kidneys."
+   "text": "Blood pressure is the push of blood on the walls of your blood vessels.\nMost people do not feel it. Over time, it can hurt your heart, brain and kidneys."
   },
   {
    "heading": "Your medicine",
-   "text": "Take your blood pressure pills every day, also when you feel well.\nDo not stop a pill by yourself. Tell us about side effects, and we will find another one."
+   "text": "Take your blood pressure pills the way we told you, also when you feel well.\nTell us about side effects. We may find another pill for you."
   },
   {
    "heading": "What you can do",
-   "text": "Eat less salt. Read the labels of soups, bread and frozen meals.\nA salt substitute from the store can help you cut down on salt.\nWalk for 30 minutes on most days.\nLimit alcohol.\nIf you smoke, ask us for help to stop."
+   "text": "Eat less salt.\nAsk us before you use a salt substitute. Many have potassium, and too much of it can harm you.\nBe active on most days, for example with a brisk walk.\nDrink little alcohol or none.\nIf you smoke, ask us for help to stop.\nAsk us before you take ibuprofen. It is not for everybody with high blood pressure."
   },
   {
    "heading": "Check it at home",
-   "text": "Sit still for 5 minutes. Put your arm on a table.\nCheck it in the morning and in the evening, and write it down.\nFor most people, the goal is below 130 over 80."
+   "text": "Sit still for 5 minutes. Rest your arm at the height of your heart.\nCheck it in the morning before your pills, and in the evening before you eat. Write it down.\nFor most people, 130 over 80 or higher is too high. Ask us for your own goal."
   },
   {
    "heading": "Call us if",
-   "text": "Your blood pressure is above 160 over 100 two days in a row.\nYou feel dizzy when you stand up."
+   "text": "Your numbers go well above your normal range.\nYou feel dizzy or faint.\nIt is above 180 over 120, and still is after 5 minutes of rest.",
+   "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "It is above 180 over 120 and you have chest pain, a bad headache or trouble seeing.\nYour face droops, or one side of your body is weak."
+   "text": "It is above 180 over 120, and you have chest pain, a sudden bad headache, trouble breathing or trouble seeing.\nYour face droops, one side of your body is weak, or you have trouble speaking.",
+   "help": true
   }
  ]
 }

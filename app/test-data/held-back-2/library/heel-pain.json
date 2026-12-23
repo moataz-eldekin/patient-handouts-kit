@@ -8,6 +8,9 @@
  "notFor": [
   "A broken bone in the foot"
  ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
  "sections": [
   {
    "heading": "What it is",
@@ -15,19 +18,16 @@
   },
   {
    "heading": "What helps",
-   "text": "Do less running and jumping for now. Swimming or a bike is easier on your foot.\nStretch your foot and your calf. Do it in the morning before you get out of bed.\nPut ice on the heel for 15 to 20 minutes, 2 to 3 times a day. Keep a cloth between the ice and your skin.\nWear shoes with good support and a soft heel.\nA night splint can stretch your foot while you sleep.\nYou can take ibuprofen for the pain, as the label or your care team says.\nAsk us before you take ibuprofen if you have kidney disease or heart failure, or if you have had an ulcer.\nAsk us first also if you take a blood thinner or are pregnant."
+   "text": "Rest your foot as much as you can for at least a week. Do less running and jumping for now.\nStretch your foot and your calf. Do it in the morning before you get out of bed.\nPut ice on the heel for 10 to 15 minutes, at least 2 times a day. Keep a cloth between the ice and your skin.\nWear shoes with good support and soft padding. A heel cup can help too.\nA night splint can stretch your foot while you sleep.\nYou can take ibuprofen for the pain, as the label or your care team says.\nAsk us before you take ibuprofen if you have kidney disease or heart failure, or if you have had an ulcer.\nAsk us first also if you take a blood thinner or are pregnant."
   },
   {
-   "heading": "Going back to normal",
-   "text": "Do a little more each week.\nChoose soft, flat ground when you walk or run."
+   "heading": "To keep it from coming back",
+   "text": "Keep your calf and your foot flexible.\nDo not do too much at once.\nWarm up and stretch before you exercise."
   },
   {
    "heading": "Call us if",
-   "text": "It is not better after 2 weeks of care at home.\nYou have trouble walking or standing on the foot.\nYou feel a sharp pain in your ankle.",
+   "text": "It is not better after 2 to 3 weeks of care at home.\nThe pain gets worse, or it is sudden and very strong.\nYour heel is red or swollen.\nYou cannot put weight on your foot, even after rest.",
    "help": true
   }
- ],
- "source": "Written by an AI session for this kit",
- "reviewBy": "2028-12-31",
- "sample": true
+ ]
 }

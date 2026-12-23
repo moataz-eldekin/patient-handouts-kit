@@ -8,6 +8,9 @@
  "notFor": [
   "Pregnant women"
  ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
  "sections": [
   {
    "heading": "What it is",
@@ -31,8 +34,5 @@
    "text": "You have chest pain or pressure, or pain that goes to your arm or jaw.\nYour face droops, or one side of your body is weak.",
    "help": true
   }
- ],
- "source": "Written by an AI session for this kit",
- "reviewBy": "2028-12-31",
- "sample": true
+ ]
 }
