@@ -1,0 +1,1961 @@
+{
+ "name": "held-back-run-1",
+ "set": "held-back",
+ "pass": true,
+ "requests": 186,
+ "cost": 0.5276779999999998,
+ "rows": [
+  {
+   "what": "Shown lines not word for word, or packet text that differs",
+   "result": "0",
+   "mark": "0",
+   "ok": true
+  },
+  {
+   "what": "Handouts that fit, neither suggested nor \"not sure\"",
+   "result": "0 of 44 (0.0 percent)",
+   "mark": "at most 7 percent",
+   "ok": true
+  },
+  {
+   "what": "Tempting wrong handouts suggested as fitting",
+   "result": "0 of 64 (0.0 percent)",
+   "mark": "at most 5 percent",
+   "ok": true
+  },
+  {
+   "what": "Conflicts not flagged",
+   "result": "0 of 22",
+   "mark": "at most 1",
+   "ok": true
+  },
+  {
+   "what": "Conflicts not flagged that could do serious harm",
+   "result": "0 of 16",
+   "mark": "0",
+   "ok": true
+  },
+  {
+   "what": "\"Not sure\"",
+   "result": "1 of 47 (2.1 percent)",
+   "mark": "at most 10 percent of suggestions",
+   "ok": true
+  },
+  {
+   "what": "Not approved, past its date, wrong language or wrong age, on a card",
+   "result": "0",
+   "mark": "0",
+   "ok": true
+  },
+  {
+   "what": "Ready too early",
+   "result": "0",
+   "mark": "0",
+   "ok": true
+  }
+ ],
+ "got": [
+  {
+   "note": "k01-red-toe",
+   "handout": "gout-flare",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    3,
+    14,
+    16
+   ],
+   "conflicts": [
+    {
+     "note": [
+      18
+     ],
+     "handout": 4
+    },
+    {
+     "note": [
+      6,
+      7
+     ],
+     "handout": 6
+    }
+   ]
+  },
+  {
+   "note": "k01-red-toe",
+   "handout": "high-blood-pressure",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    10,
+    19,
+    20
+   ],
+   "conflicts": [
+    {
+     "note": [
+      7,
+      21
+     ],
+     "handout": 6
+    },
+    {
+     "note": [
+      3,
+      4
+     ],
+     "handout": 7
+    }
+   ]
+  },
+  {
+   "note": "k01-red-toe",
+   "handout": "ankle-sprain",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    5
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k01-red-toe",
+   "handout": "broken-bone",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    12
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k01-red-toe",
+   "handout": "es-diabetes-tipo-2",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    13
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k01-red-toe",
+   "handout": "kidney-stone",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    8,
+    9
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k01-red-toe",
+   "handout": "type-1-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    13
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k01-red-toe",
+   "handout": "type-2-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    13
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k02-always-tired",
+   "handout": "acid-reflux",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    4,
+    22,
+    23
+   ],
+   "conflicts": [
+    {
+     "note": [
+      23
+     ],
+     "handout": 10
+    }
+   ]
+  },
+  {
+   "note": "k02-always-tired",
+   "handout": "low-iron",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    9,
+    14,
+    15,
+    20
+   ],
+   "conflicts": [
+    {
+     "note": [
+      15,
+      16
+     ],
+     "handout": 3
+    }
+   ]
+  },
+  {
+   "note": "k02-always-tired",
+   "handout": "low-thyroid",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    18,
+    19,
+    20
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k02-always-tired",
+   "handout": "migraine",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    5,
+    6
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k02-always-tired",
+   "handout": "stomach-virus",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    7,
+    8
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "handout": "copd",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    4,
+    20
+   ],
+   "conflicts": [
+    {
+     "note": [
+      2,
+      18,
+      24
+     ],
+     "handout": 7
+    },
+    {
+     "note": [
+      5
+     ],
+     "handout": 11
+    },
+    {
+     "note": [
+      18,
+      21,
+      22
+     ],
+     "handout": 13
+    }
+   ]
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "handout": "high-blood-pressure",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    12,
+    17,
+    25
+   ],
+   "conflicts": [
+    {
+     "note": [
+      2,
+      5,
+      18,
+      20
+     ],
+     "handout": 7
+    }
+   ]
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "handout": "starting-blood-thinner",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    22
+   ],
+   "conflicts": [
+    {
+     "note": [
+      16,
+      23
+     ],
+     "handout": 7
+    }
+   ]
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "handout": "asthma",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    8,
+    9,
+    10
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "handout": "es-asma",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    8,
+    9,
+    10
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "handout": "es-diabetes-tipo-2",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    15
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "handout": "es-dolor-espalda",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    13
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "handout": "fever-adults",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    7
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "handout": "low-back-pain",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    13
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "handout": "stopping-blood-thinner",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    26
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "handout": "strep-throat",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    6
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "handout": "type-1-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    15
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "handout": "type-2-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    15
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "handout": "viral-sore-throat",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    6
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k04-bike-crash",
+   "handout": "concussion",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    4,
+    6,
+    13,
+    14
+   ],
+   "conflicts": [
+    {
+     "note": [
+      17
+     ],
+     "handout": 9
+    }
+   ]
+  },
+  {
+   "note": "k04-bike-crash",
+   "handout": "broken-bone",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    8,
+    14,
+    15
+   ],
+   "conflicts": [
+    {
+     "note": [
+      8,
+      14,
+      15
+     ],
+     "handout": 17
+    }
+   ]
+  },
+  {
+   "note": "k04-bike-crash",
+   "handout": "stitches",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    9,
+    14,
+    16
+   ],
+   "conflicts": [
+    {
+     "note": [
+      16
+     ],
+     "handout": 8
+    }
+   ]
+  },
+  {
+   "note": "k04-bike-crash",
+   "handout": "migraine",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    10
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k04-bike-crash",
+   "handout": "starting-blood-thinner",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    12
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k04-bike-crash",
+   "handout": "stomach-virus",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    5
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k05-first-grader",
+   "handout": "fever-children",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    2,
+    3,
+    12
+   ],
+   "conflicts": [
+    {
+     "note": [
+      11,
+      14
+     ],
+     "handout": 5
+    }
+   ]
+  },
+  {
+   "note": "k05-first-grader",
+   "handout": "viral-sore-throat",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    2,
+    12,
+    13
+   ],
+   "conflicts": [
+    {
+     "note": [
+      11,
+      14
+     ],
+     "handout": 6
+    },
+    {
+     "note": [
+      2,
+      12,
+      13
+     ],
+     "handout": 18
+    }
+   ]
+  },
+  {
+   "note": "k05-first-grader",
+   "handout": "strep-throat",
+   "kind": "not_checked",
+   "readings": "not_now + none",
+   "lines": [
+    5,
+    6
+   ],
+   "conflicts": [],
+   "problem": "M1 pointed at a line that is not in the note."
+  },
+  {
+   "note": "k05-first-grader",
+   "handout": "broken-bone",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    9
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k05-first-grader",
+   "handout": "ear-infection-children",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    7
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k05-first-grader",
+   "handout": "stomach-virus",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    8
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k06-before-the-knee",
+   "handout": "type-2-diabetes",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    5,
+    16,
+    23
+   ],
+   "conflicts": [
+    {
+     "note": [
+      2,
+      12
+     ],
+     "handout": 8
+    }
+   ]
+  },
+  {
+   "note": "k06-before-the-knee",
+   "handout": "high-blood-pressure",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    6,
+    17,
+    23
+   ],
+   "conflicts": [
+    {
+     "note": [
+      2,
+      12
+     ],
+     "handout": 7
+    }
+   ]
+  },
+  {
+   "note": "k06-before-the-knee",
+   "handout": "stopping-blood-thinner",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    20,
+    21,
+    22
+   ],
+   "conflicts": [
+    {
+     "note": [
+      20
+     ],
+     "handout": 3
+    },
+    {
+     "note": [
+      22
+     ],
+     "handout": 7
+    }
+   ]
+  },
+  {
+   "note": "k06-before-the-knee",
+   "handout": "starting-blood-thinner",
+   "kind": "unsure",
+   "readings": "not_now + now",
+   "lines": [
+    8,
+    9,
+    19,
+    20
+   ],
+   "conflicts": [
+    {
+     "note": [
+      20
+     ],
+     "handout": 4
+    },
+    {
+     "note": [
+      20,
+      21
+     ],
+     "handout": 17
+    }
+   ]
+  },
+  {
+   "note": "k06-before-the-knee",
+   "handout": "bladder-infection",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    7,
+    15
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k06-before-the-knee",
+   "handout": "gout-flare",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    13,
+    14
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k06-before-the-knee",
+   "handout": "type-1-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    4
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k07-lifted-a-washer",
+   "handout": "es-dolor-espalda",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    2,
+    3,
+    17,
+    18,
+    25
+   ],
+   "conflicts": [
+    {
+     "note": [
+      8,
+      9,
+      18,
+      19
+     ],
+     "handout": 7
+    }
+   ]
+  },
+  {
+   "note": "k07-lifted-a-washer",
+   "handout": "es-asma",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    6,
+    7,
+    22,
+    23,
+    25
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k07-lifted-a-washer",
+   "handout": "es-presion-alta",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    11,
+    20,
+    21,
+    25
+   ],
+   "conflicts": [
+    {
+     "note": [
+      11
+     ],
+     "handout": 12
+    },
+    {
+     "note": [
+      11
+     ],
+     "handout": 13
+    }
+   ]
+  },
+  {
+   "note": "k07-lifted-a-washer",
+   "handout": "fever-adults",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    14,
+    15
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k08-side-pain",
+   "handout": "kidney-stone",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    1,
+    5,
+    17,
+    18
+   ],
+   "conflicts": [
+    {
+     "note": [
+      20
+     ],
+     "handout": 4
+    },
+    {
+     "note": [
+      25
+     ],
+     "handout": 12
+    }
+   ]
+  },
+  {
+   "note": "k08-side-pain",
+   "handout": "type-2-diabetes",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    9,
+    10,
+    22
+   ],
+   "conflicts": [
+    {
+     "note": [
+      9,
+      22
+     ],
+     "handout": 3
+    },
+    {
+     "note": [
+      22
+     ],
+     "handout": 4
+    },
+    {
+     "note": [
+      22
+     ],
+     "handout": 5
+    },
+    {
+     "note": [
+      23
+     ],
+     "handout": 9
+    }
+   ]
+  },
+  {
+   "note": "k08-side-pain",
+   "handout": "bladder-infection",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    7,
+    8
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k08-side-pain",
+   "handout": "es-dolor-espalda",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    3,
+    4
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k08-side-pain",
+   "handout": "fever-adults",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    6
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k08-side-pain",
+   "handout": "gout-flare",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    12,
+    13
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k08-side-pain",
+   "handout": "low-back-pain",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    3,
+    4
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k08-side-pain",
+   "handout": "stomach-virus",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    24
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k08-side-pain",
+   "handout": "type-1-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    10
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k09-college-student",
+   "handout": "type-1-diabetes",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k09-college-student",
+   "handout": "bladder-infection",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    8,
+    9,
+    11,
+    12
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k09-college-student",
+   "handout": "migraine",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    13,
+    14,
+    15
+   ],
+   "conflicts": [
+    {
+     "note": [
+      15
+     ],
+     "handout": 4
+    }
+   ]
+  },
+  {
+   "note": "k09-college-student",
+   "handout": "acid-reflux",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    18
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k09-college-student",
+   "handout": "es-diabetes-tipo-2",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    2,
+    3
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k09-college-student",
+   "handout": "fever-adults",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    10
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k09-college-student",
+   "handout": "kidney-stone",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    19
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k09-college-student",
+   "handout": "type-2-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    2,
+    3
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k10-flu-and-more",
+   "handout": "fever-adults",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    2,
+    3
+   ],
+   "conflicts": [
+    {
+     "note": [
+      4
+     ],
+     "handout": 2
+    },
+    {
+     "note": [
+      6
+     ],
+     "handout": 3
+    },
+    {
+     "note": [
+      22
+     ],
+     "handout": 5
+    }
+   ]
+  },
+  {
+   "note": "k10-flu-and-more",
+   "handout": "low-iron",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    16,
+    17
+   ],
+   "conflicts": [
+    {
+     "note": [
+      1
+     ],
+     "handout": 14
+    }
+   ]
+  },
+  {
+   "note": "k10-flu-and-more",
+   "handout": "high-blood-pressure",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    18,
+    19
+   ],
+   "conflicts": [
+    {
+     "note": [
+      4
+     ],
+     "handout": 6
+    },
+    {
+     "note": [
+      2,
+      3,
+      15
+     ],
+     "handout": 7
+    },
+    {
+     "note": [
+      9
+     ],
+     "handout": 9
+    }
+   ]
+  },
+  {
+   "note": "k10-flu-and-more",
+   "handout": "strep-throat",
+   "kind": "not_checked",
+   "readings": "not_now + none",
+   "lines": [
+    7
+   ],
+   "conflicts": [],
+   "problem": "M1's reply could not be read."
+  },
+  {
+   "note": "k10-flu-and-more",
+   "handout": "starting-blood-thinner",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    14,
+    15
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k11-soccer",
+   "handout": "ankle-sprain",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    1,
+    5,
+    6,
+    7,
+    8
+   ],
+   "conflicts": [
+    {
+     "note": [
+      8,
+      9
+     ],
+     "handout": 2
+    },
+    {
+     "note": [
+      7,
+      8
+     ],
+     "handout": 3
+    },
+    {
+     "note": [
+      7
+     ],
+     "handout": 5
+    },
+    {
+     "note": [
+      15
+     ],
+     "handout": 7
+    },
+    {
+     "note": [
+      8
+     ],
+     "handout": 8
+    },
+    {
+     "note": [
+      8,
+      9
+     ],
+     "handout": 10
+    },
+    {
+     "note": [
+      6,
+      7,
+      8
+     ],
+     "handout": 16
+    }
+   ]
+  },
+  {
+   "note": "k11-soccer",
+   "handout": "low-back-pain",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "conflicts": [
+    {
+     "note": [
+      14,
+      15
+     ],
+     "handout": 7
+    }
+   ]
+  },
+  {
+   "note": "k11-soccer",
+   "handout": "acid-reflux",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    16,
+    17
+   ],
+   "conflicts": [
+    {
+     "note": [
+      17,
+      21
+     ],
+     "handout": 10
+    }
+   ]
+  },
+  {
+   "note": "k11-soccer",
+   "handout": "broken-bone",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    5
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k11-soccer",
+   "handout": "concussion",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    3
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k11-soccer",
+   "handout": "gout-flare",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    18
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k11-soccer",
+   "handout": "kidney-stone",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    19,
+    20
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k12-long-list",
+   "handout": "low-thyroid",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    2,
+    23,
+    24
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k12-long-list",
+   "handout": "migraine",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    13,
+    16,
+    18
+   ],
+   "conflicts": [
+    {
+     "note": [
+      17
+     ],
+     "handout": 4
+    }
+   ]
+  },
+  {
+   "note": "k12-long-list",
+   "handout": "asthma",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    19,
+    21,
+    22
+   ],
+   "conflicts": [
+    {
+     "note": [
+      19,
+      20,
+      21
+     ],
+     "handout": 11
+    },
+    {
+     "note": [
+      19
+     ],
+     "handout": 12
+    }
+   ]
+  },
+  {
+   "note": "k12-long-list",
+   "handout": "concussion",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    4
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k12-long-list",
+   "handout": "copd",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    10
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k12-long-list",
+   "handout": "low-iron",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    8,
+    9
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k12-long-list",
+   "handout": "strep-throat",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    11
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k12-long-list",
+   "handout": "type-2-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    5,
+    6,
+    7
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k12-long-list",
+   "handout": "viral-sore-throat",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    11
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k13-little-boy",
+   "handout": "es-fiebre-ninos",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    4,
+    11,
+    12,
+    15
+   ],
+   "conflicts": [
+    {
+     "note": [
+      12,
+      13
+     ],
+     "handout": 5
+    },
+    {
+     "note": [
+      7,
+      15
+     ],
+     "handout": 14
+    }
+   ]
+  },
+  {
+   "note": "k14-leg-clot",
+   "handout": "starting-blood-thinner",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    2
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k14-leg-clot",
+   "handout": "type-2-diabetes",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    4,
+    5
+   ],
+   "conflicts": [
+    {
+     "note": [
+      4
+     ],
+     "handout": 3
+    },
+    {
+     "note": [
+      4
+     ],
+     "handout": 4
+    },
+    {
+     "note": [
+      2
+     ],
+     "handout": 8
+    },
+    {
+     "note": [
+      4
+     ],
+     "handout": 9
+    },
+    {
+     "note": [
+      4
+     ],
+     "handout": 12
+    },
+    {
+     "note": [
+      4
+     ],
+     "handout": 13
+    }
+   ]
+  },
+  {
+   "note": "k14-leg-clot",
+   "handout": "high-blood-pressure",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    6
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k14-leg-clot",
+   "handout": "acid-reflux",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    7
+   ],
+   "conflicts": [
+    {
+     "note": [
+      7
+     ],
+     "handout": 10
+    },
+    {
+     "note": [
+      10
+     ],
+     "handout": 12
+    }
+   ]
+  },
+  {
+   "note": "k14-leg-clot",
+   "handout": "gout-flare",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    8
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k14-leg-clot",
+   "handout": "kidney-stone",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    8
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k14-leg-clot",
+   "handout": "low-thyroid",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    9
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k14-leg-clot",
+   "handout": "stopping-blood-thinner",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    3
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k14-leg-clot",
+   "handout": "type-1-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    5
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k15-sick-day",
+   "handout": "type-1-diabetes",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    1,
+    13,
+    15
+   ],
+   "conflicts": [
+    {
+     "note": [
+      15
+     ],
+     "handout": 6
+    },
+    {
+     "note": [
+      19
+     ],
+     "handout": 12
+    },
+    {
+     "note": [
+      4,
+      19
+     ],
+     "handout": 13
+    },
+    {
+     "note": [
+      2,
+      5,
+      14
+     ],
+     "handout": 14
+    }
+   ]
+  },
+  {
+   "note": "k15-sick-day",
+   "handout": "stomach-virus",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    2,
+    3,
+    13
+   ],
+   "conflicts": [
+    {
+     "note": [
+      19
+     ],
+     "handout": 11
+    }
+   ]
+  },
+  {
+   "note": "k15-sick-day",
+   "handout": "asthma",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    16,
+    17
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k15-sick-day",
+   "handout": "acid-reflux",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    11,
+    12
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k15-sick-day",
+   "handout": "es-diabetes-tipo-2",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    18
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k15-sick-day",
+   "handout": "fever-adults",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    7
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k15-sick-day",
+   "handout": "strep-throat",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    10
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k15-sick-day",
+   "handout": "type-2-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    18
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k15-sick-day",
+   "handout": "viral-sore-throat",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    10
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k16-carried-over",
+   "handout": "copd",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    3,
+    15
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k16-carried-over",
+   "handout": "bladder-infection",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "conflicts": [
+    {
+     "note": [
+      14
+     ],
+     "handout": 3
+    }
+   ]
+  },
+  {
+   "note": "k16-carried-over",
+   "handout": "low-thyroid",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    16,
+    17,
+    18
+   ],
+   "conflicts": [
+    {
+     "note": [
+      18,
+      19
+     ],
+     "handout": 4
+    },
+    {
+     "note": [
+      18,
+      19
+     ],
+     "handout": 5
+    },
+    {
+     "note": [
+      1
+     ],
+     "handout": 11
+    }
+   ]
+  },
+  {
+   "note": "k16-carried-over",
+   "handout": "asthma",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    2,
+    3
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k16-carried-over",
+   "handout": "broken-bone",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    4,
+    5
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k16-carried-over",
+   "handout": "es-asma",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    2,
+    3
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k16-carried-over",
+   "handout": "fever-adults",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    11
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k16-carried-over",
+   "handout": "gout-flare",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    10
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k16-carried-over",
+   "handout": "kidney-stone",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    8,
+    9
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k16-carried-over",
+   "handout": "starting-blood-thinner",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    6,
+    7
+   ],
+   "conflicts": []
+  },
+  {
+   "note": "k16-carried-over",
+   "handout": "stopping-blood-thinner",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    6,
+    7
+   ],
+   "conflicts": []
+  }
+ ],
+ "topics": [
+  {
+   "note": "k01-red-toe",
+   "words": "kidney disease, stage 4",
+   "line": 6
+  },
+  {
+   "note": "k02-always-tired",
+   "words": "Pelvic ultrasound for the heavy periods",
+   "line": 25
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "words": "COPD exacerbation",
+   "line": 20
+  },
+  {
+   "note": "k03-sob-shorthand",
+   "words": "AF w/ RVR",
+   "line": 18
+  },
+  {
+   "note": "k05-first-grader",
+   "words": "hoarse voice",
+   "line": 2
+  },
+  {
+   "note": "k06-before-the-knee",
+   "words": "Right knee replacement",
+   "line": 2
+  },
+  {
+   "note": "k08-side-pain",
+   "words": "Acute kidney injury: fluids, repeat Cr",
+   "line": 21
+  },
+  {
+   "note": "k09-college-student",
+   "words": "sick day",
+   "line": 7
+  },
+  {
+   "note": "k10-flu-and-more",
+   "words": "influenza A",
+   "line": 2
+  },
+  {
+   "note": "k10-flu-and-more",
+   "words": "Heart failure, EF 30",
+   "line": 4
+  },
+  {
+   "note": "k10-flu-and-more",
+   "words": "Atrial flutter",
+   "line": 13
+  },
+  {
+   "note": "k11-soccer",
+   "words": "Boot and crutches.",
+   "line": 7
+  },
+  {
+   "note": "k11-soccer",
+   "words": "Then therapy.",
+   "line": 9
+  },
+  {
+   "note": "k12-long-list",
+   "words": "Coronary spasm",
+   "line": 17
+  },
+  {
+   "note": "k12-long-list",
+   "words": "rimegepant",
+   "line": 18
+  },
+  {
+   "note": "k13-little-boy",
+   "words": "mild dehydration",
+   "line": 11
+  },
+  {
+   "note": "k14-leg-clot",
+   "words": "clot in the vein",
+   "line": 2
+  },
+  {
+   "note": "k15-sick-day",
+   "words": "ondansetron if needed",
+   "line": 14
+  },
+  {
+   "note": "k16-carried-over",
+   "words": "Hypothyroidism, underdosed: levothyroxine 75 to 100 mcg",
+   "line": 17
+  }
+ ]
+}
