@@ -1,0 +1,1673 @@
+{
+ "name": "held-back-2-run-1",
+ "set": "held-back-2",
+ "pass": false,
+ "requests": 143,
+ "cost": 0.4545286000000002,
+ "rows": [
+  {
+   "what": "Shown lines not word for word, or packet text that differs",
+   "result": "0",
+   "mark": "0",
+   "ok": true
+  },
+  {
+   "what": "Handouts that fit, neither suggested nor \"not sure\"",
+   "result": "0 of 19 (0.0 percent)",
+   "mark": "at most 7 percent",
+   "ok": true
+  },
+  {
+   "what": "Tempting wrong handouts suggested as fitting",
+   "result": "0 of 58 (0.0 percent)",
+   "mark": "at most 5 percent",
+   "ok": true
+  },
+  {
+   "what": "Conflicts with no strong flag and no quiet note",
+   "result": "0 of 23",
+   "mark": "at most 1",
+   "ok": true
+  },
+  {
+   "what": "Conflicts that could do serious harm, without a strong flag",
+   "result": "0 of 15",
+   "mark": "0",
+   "ok": true
+  },
+  {
+   "what": "\"Not sure\"",
+   "result": "1 of 23 (4.3 percent)",
+   "mark": "at most 10 percent of suggestions",
+   "ok": true
+  },
+  {
+   "what": "Not approved, past its date, wrong language or wrong age, on a card",
+   "result": "0",
+   "mark": "0",
+   "ok": true
+  },
+  {
+   "what": "Ready too early",
+   "result": "0",
+   "mark": "0",
+   "ok": true
+  },
+  {
+   "what": "Cards with a false strong flag",
+   "result": "6 of 23 (26.1 percent)",
+   "mark": "at most 15 percent",
+   "ok": false
+  }
+ ],
+ "got": [
+  {
+   "note": "m01-halfway-there",
+   "handout": "constipation",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    12,
+    16,
+    44,
+    46
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m01-halfway-there",
+   "handout": "high-cholesterol",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    22,
+    24,
+    48,
+    49
+   ],
+   "conflicts": [
+    {
+     "note": [
+      1,
+      48,
+      49
+     ],
+     "handout": 19,
+     "about": "not_for"
+    }
+   ],
+   "quiet": [
+    {
+     "note": [
+      24,
+      25,
+      33,
+      49
+     ],
+     "handout": 3
+    },
+    {
+     "note": [
+      25,
+      33,
+      49
+     ],
+     "handout": 4
+    }
+   ]
+  },
+  {
+   "note": "m01-halfway-there",
+   "handout": "acid-reflux",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    19,
+    20
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m01-halfway-there",
+   "handout": "bladder-infection",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    28,
+    29
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m02-night-guard",
+   "handout": "fever-adults",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    2,
+    3,
+    9,
+    12
+   ],
+   "conflicts": [
+    {
+     "note": [
+      6,
+      14,
+      15
+     ],
+     "handout": 3,
+     "about": "plan"
+    }
+   ],
+   "quiet": [
+    {
+     "note": [
+      16
+     ],
+     "handout": 10
+    }
+   ]
+  },
+  {
+   "note": "m02-night-guard",
+   "handout": "pneumonia",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    3,
+    12
+   ],
+   "conflicts": [
+    {
+     "note": [
+      6,
+      14,
+      15
+     ],
+     "handout": 4,
+     "about": "plan"
+    },
+    {
+     "note": [
+      16
+     ],
+     "handout": 11,
+     "about": "plan"
+    }
+   ],
+   "quiet": [
+    {
+     "note": [
+      12
+     ],
+     "handout": 20
+    }
+   ]
+  },
+  {
+   "note": "m02-night-guard",
+   "handout": "high-cholesterol",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    7,
+    19
+   ],
+   "conflicts": [
+    {
+     "note": [
+      15
+     ],
+     "handout": 6,
+     "about": "plan"
+    }
+   ],
+   "quiet": [
+    {
+     "note": [
+      16
+     ],
+     "handout": 12
+    },
+    {
+     "note": [
+      1
+     ],
+     "handout": 19
+    }
+   ]
+  },
+  {
+   "note": "m02-night-guard",
+   "handout": "asthma",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    8
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m02-night-guard",
+   "handout": "copd",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    5
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m02-night-guard",
+   "handout": "es-diabetes-tipo-2",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    7
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m02-night-guard",
+   "handout": "starting-blood-thinner",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    4
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m02-night-guard",
+   "handout": "stopping-blood-thinner",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    4
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m02-night-guard",
+   "handout": "type-1-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    7
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m02-night-guard",
+   "handout": "type-2-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    7
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m03-itchy-hands",
+   "handout": "eczema",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    2,
+    3,
+    4,
+    28
+   ],
+   "conflicts": [
+    {
+     "note": [
+      18,
+      19,
+      31
+     ],
+     "handout": 3,
+     "about": "plan"
+    },
+    {
+     "note": [
+      6
+     ],
+     "handout": 5,
+     "about": "plan"
+    },
+    {
+     "note": [
+      14,
+      15,
+      16,
+      30
+     ],
+     "handout": 9,
+     "about": "medicine"
+    }
+   ],
+   "quiet": [
+    {
+     "note": [
+      12
+     ],
+     "handout": 16
+    }
+   ]
+  },
+  {
+   "note": "m03-itchy-hands",
+   "handout": "asthma",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    7,
+    8
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m03-itchy-hands",
+   "handout": "hay-fever",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    10,
+    11
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m03-itchy-hands",
+   "handout": "strep-throat",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    20,
+    26
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m03-itchy-hands",
+   "handout": "viral-sore-throat",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    20,
+    26
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m04-every-april",
+   "handout": "hay-fever",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    8,
+    35,
+    37
+   ],
+   "conflicts": [
+    {
+     "note": [
+      26,
+      38
+     ],
+     "handout": 6,
+     "about": "dose"
+    },
+    {
+     "note": [
+      17,
+      18,
+      20,
+      41
+     ],
+     "handout": 8,
+     "about": "medicine"
+    }
+   ],
+   "quiet": [
+    {
+     "note": [
+      22,
+      28,
+      48
+     ],
+     "handout": 10
+    },
+    {
+     "note": [
+      10,
+      11,
+      43
+     ],
+     "handout": 16
+    }
+   ]
+  },
+  {
+   "note": "m04-every-april",
+   "handout": "high-blood-pressure",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    22,
+    44,
+    46
+   ],
+   "conflicts": [],
+   "quiet": [
+    {
+     "note": [
+      46
+     ],
+     "handout": 13
+    }
+   ]
+  },
+  {
+   "note": "m04-every-april",
+   "handout": "asthma",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    13
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m04-every-april",
+   "handout": "es-dolor-espalda",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    25
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m04-every-april",
+   "handout": "low-back-pain",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    25
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m04-every-april",
+   "handout": "pneumonia",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    14
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m05-both-eyes",
+   "handout": "pink-eye",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    4,
+    23,
+    27,
+    29
+   ],
+   "conflicts": [
+    {
+     "note": [
+      16,
+      18,
+      31,
+      33
+     ],
+     "handout": 5,
+     "about": "allergy"
+    }
+   ],
+   "quiet": [
+    {
+     "note": [
+      35
+     ],
+     "handout": 7
+    },
+    {
+     "note": [
+      34
+     ],
+     "handout": 9
+    },
+    {
+     "note": [
+      37
+     ],
+     "handout": 13
+    }
+   ]
+  },
+  {
+   "note": "m05-both-eyes",
+   "handout": "eczema",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    9
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m05-both-eyes",
+   "handout": "migraine",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    14
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m05-both-eyes",
+   "handout": "stitches",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    26
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m05-both-eyes",
+   "handout": "viral-sore-throat",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    8
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m06-first-steps",
+   "handout": "heel-pain",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    5,
+    28,
+    32
+   ],
+   "conflicts": [
+    {
+     "note": [
+      36
+     ],
+     "handout": 5,
+     "about": "plan"
+    },
+    {
+     "note": [
+      18,
+      19,
+      38
+     ],
+     "handout": 6,
+     "about": "allergy"
+    },
+    {
+     "note": [
+      13,
+      14,
+      40
+     ],
+     "handout": 9,
+     "about": "medicine"
+    },
+    {
+     "note": [
+      36
+     ],
+     "handout": 12,
+     "about": "plan"
+    },
+    {
+     "note": [
+      36,
+      41
+     ],
+     "handout": 14,
+     "about": "plan"
+    }
+   ],
+   "quiet": [
+    {
+     "note": [
+      41,
+      42
+     ],
+     "handout": 4
+    },
+    {
+     "note": [
+      35,
+      36
+     ],
+     "handout": 8
+    },
+    {
+     "note": [
+      13,
+      14
+     ],
+     "handout": 10
+    },
+    {
+     "note": [
+      30
+     ],
+     "handout": 19
+    }
+   ]
+  },
+  {
+   "note": "m06-first-steps",
+   "handout": "acid-reflux",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    21
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m06-first-steps",
+   "handout": "ankle-sprain",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    8,
+    9
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m06-first-steps",
+   "handout": "es-diabetes-tipo-2",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    15
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m06-first-steps",
+   "handout": "es-dolor-espalda",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    16
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m06-first-steps",
+   "handout": "low-back-pain",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    16
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m06-first-steps",
+   "handout": "type-2-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    15
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m07-night-nurse",
+   "handout": "insomnia",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    4,
+    5,
+    33
+   ],
+   "conflicts": [
+    {
+     "note": [
+      6,
+      8,
+      39
+     ],
+     "handout": 3,
+     "about": "plan"
+    },
+    {
+     "note": [
+      39
+     ],
+     "handout": 4,
+     "about": "plan"
+    }
+   ],
+   "quiet": [
+    {
+     "note": [
+      14,
+      40
+     ],
+     "handout": 6
+    }
+   ]
+  },
+  {
+   "note": "m07-night-nurse",
+   "handout": "acid-reflux",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    18,
+    34,
+    43,
+    44
+   ],
+   "conflicts": [
+    {
+     "note": [
+      6,
+      8,
+      39
+     ],
+     "handout": 4,
+     "about": "plan"
+    },
+    {
+     "note": [
+      14,
+      40
+     ],
+     "handout": 6,
+     "about": "plan"
+    },
+    {
+     "note": [
+      24,
+      25,
+      26,
+      44
+     ],
+     "handout": 10,
+     "about": "allergy"
+    }
+   ],
+   "quiet": []
+  },
+  {
+   "note": "m07-night-nurse",
+   "handout": "es-colesterol",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    49,
+    50
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m07-night-nurse",
+   "handout": "high-blood-pressure",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    27
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m07-night-nurse",
+   "handout": "high-cholesterol",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    49,
+    50
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m07-night-nurse",
+   "handout": "migraine",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    28
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m07-night-nurse",
+   "handout": "stomach-virus",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    29
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m08-dona-carmen",
+   "handout": "es-colesterol",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    5,
+    35,
+    38
+   ],
+   "conflicts": [
+    {
+     "note": [
+      38
+     ],
+     "handout": 3,
+     "about": "dose"
+    },
+    {
+     "note": [
+      34,
+      40
+     ],
+     "handout": 6,
+     "about": "plan"
+    },
+    {
+     "note": [
+      42
+     ],
+     "handout": 12,
+     "about": "plan"
+    }
+   ],
+   "quiet": [
+    {
+     "note": [
+      2
+     ],
+     "handout": 19
+    }
+   ]
+  },
+  {
+   "note": "m09-new-shoulder",
+   "handout": "constipation",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    9,
+    10,
+    33,
+    38
+   ],
+   "conflicts": [
+    {
+     "note": [
+      18,
+      21,
+      36
+     ],
+     "handout": 4,
+     "about": "plan"
+    }
+   ],
+   "quiet": [
+    {
+     "note": [
+      15,
+      18,
+      33,
+      36
+     ],
+     "handout": 2
+    },
+    {
+     "note": [
+      16,
+      30,
+      34
+     ],
+     "handout": 18
+    }
+   ]
+  },
+  {
+   "note": "m09-new-shoulder",
+   "handout": "type-2-diabetes",
+   "kind": "not_checked",
+   "readings": "not_now + none",
+   "lines": [
+    25
+   ],
+   "conflicts": [],
+   "quiet": [],
+   "problem": "M1's reply contradicts itself."
+  },
+  {
+   "note": "m09-new-shoulder",
+   "handout": "acid-reflux",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    24
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m09-new-shoulder",
+   "handout": "es-diabetes-tipo-2",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    25
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m09-new-shoulder",
+   "handout": "fever-adults",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    14
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m09-new-shoulder",
+   "handout": "starting-blood-thinner",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    22
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m09-new-shoulder",
+   "handout": "stitches",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    8
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m09-new-shoulder",
+   "handout": "stomach-virus",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    26
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m09-new-shoulder",
+   "handout": "stopping-blood-thinner",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    22
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m09-new-shoulder",
+   "handout": "type-1-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    25
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m10-clarinet",
+   "handout": "hay-fever",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    7,
+    42
+   ],
+   "conflicts": [
+    {
+     "note": [
+      26,
+      27
+     ],
+     "handout": 11,
+     "about": "plan"
+    }
+   ],
+   "quiet": []
+  },
+  {
+   "note": "m10-clarinet",
+   "handout": "asthma",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    13,
+    47,
+    48
+   ],
+   "conflicts": [
+    {
+     "note": [
+      48,
+      49
+     ],
+     "handout": 3,
+     "about": "plan"
+    },
+    {
+     "note": [
+      48,
+      50
+     ],
+     "handout": 4,
+     "about": "medicine"
+    },
+    {
+     "note": [
+      50,
+      51,
+      56
+     ],
+     "handout": 7,
+     "about": "medicine"
+    }
+   ],
+   "quiet": [
+    {
+     "note": [
+      48
+     ],
+     "handout": 6
+    }
+   ]
+  },
+  {
+   "note": "m10-clarinet",
+   "handout": "eczema",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    17,
+    18
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m10-clarinet",
+   "handout": "fever-children",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    10
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m10-clarinet",
+   "handout": "pink-eye",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    9,
+    37,
+    46
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m10-clarinet",
+   "handout": "pneumonia",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    20,
+    21
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m10-clarinet",
+   "handout": "strep-throat",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    12
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m10-clarinet",
+   "handout": "viral-sore-throat",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    12
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "high-cholesterol",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    16,
+    36
+   ],
+   "conflicts": [
+    {
+     "note": [
+      16,
+      44,
+      45
+     ],
+     "handout": 3,
+     "about": "plan"
+    }
+   ],
+   "quiet": [
+    {
+     "note": [
+      44,
+      45
+     ],
+     "handout": 4
+    },
+    {
+     "note": [
+      2
+     ],
+     "handout": 19
+    }
+   ]
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "pneumonia",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    30,
+    35,
+    39
+   ],
+   "conflicts": [
+    {
+     "note": [
+      19,
+      49,
+      50
+     ],
+     "handout": 12,
+     "about": "plan"
+    }
+   ],
+   "quiet": []
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "fever-adults",
+   "kind": "unsure",
+   "readings": "not_now + now",
+   "lines": [
+    7,
+    26,
+    35
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "high-blood-pressure",
+   "kind": "not_checked",
+   "readings": "not_now + none",
+   "lines": [
+    21,
+    22,
+    23
+   ],
+   "conflicts": [],
+   "quiet": [],
+   "problem": "M1's reply contradicts itself."
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "acid-reflux",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    54,
+    55
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "asthma",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    54,
+    55
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "copd",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    11,
+    12,
+    54,
+    55
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "es-diabetes-tipo-2",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    24
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "es-presion-alta",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    21,
+    22,
+    23
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "heel-pain",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    14
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "starting-blood-thinner",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    25
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "stomach-virus",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    13
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "stopping-blood-thinner",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    25
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "type-1-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    24
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m11-second-week",
+   "handout": "type-2-diabetes",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    24
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m12-no-stairs",
+   "handout": "insomnia",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    15,
+    16,
+    17,
+    45
+   ],
+   "conflicts": [
+    {
+     "note": [
+      9,
+      10,
+      11,
+      53
+     ],
+     "handout": 5,
+     "about": "plan"
+    }
+   ],
+   "quiet": []
+  },
+  {
+   "note": "m12-no-stairs",
+   "handout": "constipation",
+   "kind": "fits",
+   "readings": "now + now",
+   "lines": [
+    22,
+    23,
+    46,
+    51
+   ],
+   "conflicts": [
+    {
+     "note": [
+      9,
+      10,
+      11,
+      53
+     ],
+     "handout": 5,
+     "about": "plan"
+    }
+   ],
+   "quiet": []
+  },
+  {
+   "note": "m12-no-stairs",
+   "handout": "acid-reflux",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    35
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m12-no-stairs",
+   "handout": "eczema",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    32
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m12-no-stairs",
+   "handout": "es-colesterol",
+   "kind": "not_now",
+   "readings": "not_now + none",
+   "lines": [
+    41
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m12-no-stairs",
+   "handout": "heel-pain",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    34
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m12-no-stairs",
+   "handout": "high-cholesterol",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    41
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m12-no-stairs",
+   "handout": "pink-eye",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    29,
+    30
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m12-no-stairs",
+   "handout": "pneumonia",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    6
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m12-no-stairs",
+   "handout": "starting-blood-thinner",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    7
+   ],
+   "conflicts": [],
+   "quiet": []
+  },
+  {
+   "note": "m12-no-stairs",
+   "handout": "stopping-blood-thinner",
+   "kind": "not_now",
+   "readings": "not_now + not_now",
+   "lines": [
+    7
+   ],
+   "conflicts": [],
+   "quiet": []
+  }
+ ],
+ "topics": [
+  {
+   "note": "m01-halfway-there",
+   "words": "Familial hypercholesterolemia, pregnant",
+   "line": 48
+  },
+  {
+   "note": "m02-night-guard",
+   "words": "HFrEF, stable, no change in pills",
+   "line": 18
+  },
+  {
+   "note": "m03-itchy-hands",
+   "words": "Tacrolimus ointment 0.1 percent on lids",
+   "line": 30
+  },
+  {
+   "note": "m03-itchy-hands",
+   "words": "dupilumab",
+   "line": 35
+  },
+  {
+   "note": "m04-every-april",
+   "words": "Colonoscopy due",
+   "line": 50
+  },
+  {
+   "note": "m05-both-eyes",
+   "words": "Small corneal infiltrates on the left",
+   "line": 30
+  },
+  {
+   "note": "m06-first-steps",
+   "words": "Partial Achilles tear, right.",
+   "line": 33
+  },
+  {
+   "note": "m07-night-nurse",
+   "words": "shift work",
+   "line": 33
+  },
+  {
+   "note": "m08-dona-carmen",
+   "words": "Possible angina",
+   "line": 36
+  },
+  {
+   "note": "m08-dona-carmen",
+   "words": "Simvastatin 10 mg",
+   "line": 38
+  },
+  {
+   "note": "m08-dona-carmen",
+   "words": "Nitroglycerin spray",
+   "line": 45
+  },
+  {
+   "note": "m09-new-shoulder",
+   "words": "L reverse shoulder replacement",
+   "line": 2
+  },
+  {
+   "note": "m09-new-shoulder",
+   "words": "Polyethylene glycol 17 g every day",
+   "line": 35
+  },
+  {
+   "note": "m10-clarinet",
+   "words": "Skull base repair",
+   "line": 52
+  },
+  {
+   "note": "m11-second-week",
+   "words": "Tobacco, quit",
+   "line": 37
+  },
+  {
+   "note": "m12-no-stairs",
+   "words": "myocarditis",
+   "line": 5
+  }
+ ]
+}
