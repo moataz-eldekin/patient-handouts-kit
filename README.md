@@ -2,7 +2,7 @@
 
 An open-source app that helps a clinician pick education handouts after a visit, from the clinic's own approved library. Built on the [Sully API](https://sully.ai/api). [Sully M1](https://docs.sully.ai/sully-m1.md) points at handouts that may fit and at the lines of the visit note that are the reason. Plain code checks everything that is exact. **A clinician picks each handout.**
 
-**Try it:** live demo coming soon. A video walkthrough is coming soon. To run it on your computer with 10 made-up visits and no keys: `cd app && npm install && npm run dev`.
+**Try it:** [live demo](https://sullybuild.vercel.app/patient-handouts) (one click to log in; made-up visits; do not add real patient data; at most 100 live runs a day, 10 for each visitor; after that the samples still work). A video walkthrough is coming soon. To run it on your computer with 10 made-up visits and no keys: `cd app && npm install && npm run dev`.
 
 **The app never writes medical text.** The packet for the patient holds the approved handouts exactly as approved, the clinic's name and phone, and a note that the clinician types. No text by M1 is in it. Until a clinician has decided on every suggestion and pressed "Ready to give", every page and every print says "Draft, not ready to give".
 
