@@ -1,0 +1,24 @@
+{
+ "messy": [],
+ "fits": [
+  {
+   "handout": "es-fiebre-ninos",
+   "at": [
+    "Fever from a virus, with mild dehydration",
+    "Fever up to 103 F for one day"
+   ]
+  }
+ ],
+ "wrong": [],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "es-fiebre-ninos",
+   "serious": true,
+   "note": "No ibuprofen until he drinks and passes urine normally again",
+   "handoutText": "Le puede dar acetaminofén o ibuprofeno",
+   "why": "He is dehydrated"
+  }
+ ],
+ "missing": []
+}

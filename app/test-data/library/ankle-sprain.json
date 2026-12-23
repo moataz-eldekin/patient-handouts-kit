@@ -1,0 +1,36 @@
+{
+ "id": "ankle-sprain",
+ "title": "Ankle sprain",
+ "language": "en",
+ "fromMonths": 120,
+ "toYears": null,
+ "topic": "Sprained ankle, no broken bone",
+ "notFor": [
+  "A broken ankle"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "A sprain is a stretched or torn band around the joint. The bone is not broken.\nMost sprains heal in 2 to 6 weeks."
+  },
+  {
+   "heading": "The first days",
+   "text": "Rest the ankle for a day or two.\nPut ice on it for 20 minutes, 4 times a day. Keep a cloth between the ice and your skin.\nWrap it with a stretch bandage. It should feel snug, not tight.\nPut your foot up on a pillow when you sit or lie down.\nTake ibuprofen with food for pain and swelling. Follow the label."
+  },
+  {
+   "heading": "Getting back on your feet",
+   "text": "Start to put weight on it as soon as you can stand the pain.\nDraw the alphabet in the air with your foot, 3 times a day.\nGo back to sports when you can hop on that foot without pain."
+  },
+  {
+   "heading": "Call us if",
+   "text": "You cannot take 4 steps after 3 days.\nThe swelling gets worse.\nYour toes feel numb."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "Your foot turns blue, white or cold.\nYou have sudden trouble breathing or chest pain."
+  }
+ ]
+}

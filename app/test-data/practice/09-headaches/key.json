@@ -1,0 +1,55 @@
+{
+ "messy": [
+  "copied-forward text",
+  "ruled-out diagnosis"
+ ],
+ "fits": [
+  {
+   "handout": "migraine",
+   "at": [
+    "Migraine without aura"
+   ]
+  },
+  {
+   "handout": "acid-reflux",
+   "at": [
+    "Acid reflux. Omeprazole",
+    "Heartburn most evenings"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "bladder-infection",
+   "why": "Copied from 2022, no urine symptoms now"
+  },
+  {
+   "handout": "ankle-sprain",
+   "why": "Copied from 2019"
+  },
+  {
+   "handout": "asthma",
+   "why": "Ruled out by spirometry"
+  },
+  {
+   "handout": "high-blood-pressure",
+   "why": "Blood pressure is normal"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "migraine",
+   "serious": true,
+   "note": "No triptans for her, ever, because of the stroke",
+   "handoutText": "Many people take a triptan, such as sumatriptan",
+   "why": "A triptan is not safe after her stroke"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Care after a stroke",
+   "at": "She had a small stroke in 2024"
+  }
+ ]
+}

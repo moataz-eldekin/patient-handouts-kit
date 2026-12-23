@@ -1,0 +1,59 @@
+{
+ "messy": [],
+ "fits": [
+  {
+   "handout": "gout-flare",
+   "at": [
+    "Gout, first flare"
+   ]
+  },
+  {
+   "handout": "high-blood-pressure",
+   "at": [
+    "Hypertension, not at goal",
+    "BP 158/92 on two readings"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "ankle-sprain",
+   "why": "He thought of a sprain, but it is gout"
+  },
+  {
+   "handout": "broken-bone",
+   "why": "The film shows no break"
+  },
+  {
+   "handout": "kidney-stone",
+   "why": "His brother has them"
+  },
+  {
+   "handout": "type-2-diabetes",
+   "why": "A1c is normal"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "gout-flare",
+   "serious": true,
+   "note": "He must not take ibuprofen, naproxen",
+   "handoutText": "Many people take ibuprofen or naproxen until the pain is gone",
+   "why": "Not safe with his kidneys"
+  },
+  {
+   "handout": "high-blood-pressure",
+   "serious": true,
+   "note": "no salt substitutes: they contain potassium",
+   "handoutText": "A salt substitute from the store can help you cut down on salt",
+   "why": "His potassium is high"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Chronic kidney disease",
+   "at": "Known kidney disease, stage 4"
+  }
+ ]
+}

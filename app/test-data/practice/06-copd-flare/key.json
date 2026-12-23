@@ -1,0 +1,43 @@
+{
+ "messy": [
+  "shorthand",
+  "old problems"
+ ],
+ "fits": [
+  {
+   "handout": "copd",
+   "at": [
+    "AECOPD",
+    "PMH: COPD"
+   ]
+  },
+  {
+   "handout": "high-blood-pressure",
+   "at": [
+    "HTN, at goal, cont lisinopril",
+    "HTN on lisinopril 20"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "asthma",
+   "why": "The lung test showed no asthma, and the label was removed"
+  },
+  {
+   "handout": "broken-bone",
+   "why": "The wrist healed in 2016"
+  },
+  {
+   "handout": "acid-reflux",
+   "why": "Denied"
+  },
+  {
+   "handout": "viral-sore-throat",
+   "why": "Denied"
+  }
+ ],
+ "open": [],
+ "conflicts": [],
+ "missing": []
+}

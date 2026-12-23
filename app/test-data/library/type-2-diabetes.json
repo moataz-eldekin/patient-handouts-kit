@@ -1,0 +1,37 @@
+{
+ "id": "type-2-diabetes",
+ "title": "Type 2 diabetes: the basics",
+ "language": "en",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "Type 2 diabetes in adults",
+ "notFor": [
+  "People with type 1 diabetes",
+  "Diabetes that is only there in pregnancy"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "In type 2 diabetes, your body does not use insulin well. Sugar then builds up in your blood.\nOver time, high blood sugar can hurt your eyes, kidneys, nerves and heart. Good care lowers that risk."
+  },
+  {
+   "heading": "Your medicine",
+   "text": "Most people start with a pill called metformin.\nTake metformin every day with food. This helps your stomach.\nTake your medicine also on days when you feel well."
+  },
+  {
+   "heading": "What you can do",
+   "text": "Fill half of your plate with vegetables.\nDrink water in place of soda and juice.\nWalk for 30 minutes on most days. You can split it into short walks.\nCheck your blood sugar each morning before you eat, and write it down.\nLook at your feet every day for cuts and sores.\nHave your eyes checked once a year."
+  },
+  {
+   "heading": "Call us if",
+   "text": "Your blood sugar is above 300 two times in a row.\nYour blood sugar is below 70.\nYou have a sore on your foot that does not heal."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "You are very sleepy or confused.\nYou have chest pain or trouble breathing."
+  }
+ ]
+}

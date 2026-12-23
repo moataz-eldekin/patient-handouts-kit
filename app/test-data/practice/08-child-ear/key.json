@@ -1,0 +1,35 @@
+{
+ "messy": [],
+ "fits": [
+  {
+   "handout": "ear-infection-children",
+   "at": [
+    "middle ear infection on the right"
+   ]
+  },
+  {
+   "handout": "fever-children",
+   "at": [
+    "5-year-old boy with fever for 2 days",
+    "Fever care and pain care"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "strep-throat",
+   "why": "The strep test is negative"
+  },
+  {
+   "handout": "stomach-virus",
+   "why": "His brother has it"
+  },
+  {
+   "handout": "viral-sore-throat",
+   "why": "His throat looks normal"
+  }
+ ],
+ "open": [],
+ "conflicts": [],
+ "missing": []
+}

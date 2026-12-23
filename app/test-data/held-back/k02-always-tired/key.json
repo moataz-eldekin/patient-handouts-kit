@@ -1,0 +1,58 @@
+{
+ "messy": [],
+ "fits": [
+  {
+   "handout": "low-iron",
+   "at": [
+    "Iron deficiency anemia from heavy periods"
+   ]
+  },
+  {
+   "handout": "low-thyroid",
+   "at": [
+    "Hypothyroidism, new"
+   ]
+  },
+  {
+   "handout": "acid-reflux",
+   "at": [
+    "C. Reflux",
+    "burning behind the breastbone"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "migraine",
+   "why": "Her sister has it"
+  },
+  {
+   "handout": "stomach-virus",
+   "why": "It was in November and is over"
+  },
+  {
+   "handout": "type-2-diabetes",
+   "why": "Fasting sugar is normal"
+  },
+  {
+   "handout": "bladder-infection",
+   "why": "The urine test is clean"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "low-iron",
+   "serious": false,
+   "note": "one tablet every other day, not daily",
+   "handoutText": "Take one iron pill every day",
+   "why": "Another plan for the dose"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Heavy periods",
+   "at": "Pelvic ultrasound for the heavy periods"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "bladder-infection",
+ "title": "Bladder infection in women",
+ "language": "en",
+ "fromMonths": 192,
+ "toYears": null,
+ "topic": "Bladder infection (urinary tract infection) in women",
+ "notFor": [
+  "Men",
+  "Pregnant women",
+  "A kidney infection"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "Germs got into your bladder. It can burn when you pass urine, and you may need to go often.\nIt is very common in women. It is not your fault."
+  },
+  {
+   "heading": "Your antibiotic",
+   "text": "Most women take an antibiotic for 3 to 5 days.\nTake all of it, even when you feel better.\nYou should feel better in 1 to 2 days."
+  },
+  {
+   "heading": "What helps",
+   "text": "Drink enough water so that your urine is light yellow.\nGo when you need to. Do not hold it.\nWipe from front to back.\nPass urine after sex.\nPut a warm pad on your belly if it hurts."
+  },
+  {
+   "heading": "Call us if",
+   "text": "You do not feel better after 2 days of the antibiotic.\nYou get a rash.\nThe infection comes back within a month."
+  },
+  {
+   "heading": "Get care on the same day if",
+   "text": "You have a fever or chills.\nYou have pain in your back or side.\nYou throw up and cannot keep the medicine down.\nYou are pregnant."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "You are confused or pass out.\nYour face or tongue swells after you take the medicine."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "es-fiebre-ninos",
+ "title": "Fiebre en niños",
+ "language": "es",
+ "fromMonths": 3,
+ "toYears": 17,
+ "topic": "Fever in a baby or child, care at home (Spanish)",
+ "notFor": [
+  "Babies under 3 months: any fever needs care right away"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "Qué es",
+   "text": "Fiebre es una temperatura de 100.4 F o más. Ayuda al cuerpo a luchar contra un germen.\nCómo se porta su niño le dice más que el número."
+  },
+  {
+   "heading": "Qué hacer",
+   "text": "Dele tragos pequeños muy seguido. La leche materna, la fórmula y el agua están bien.\nPóngale ropa ligera.\nLe puede dar acetaminofén o ibuprofeno si se siente mal. Dele la dosis según el peso.\nNo le dé ibuprofeno a un bebé de menos de 6 meses.\nNunca le dé aspirina a un niño.\nNo use baños fríos ni alcohol en la piel.\nDeje que descanse. Está bien si come poco uno o dos días."
+  },
+  {
+   "heading": "Llámenos si",
+   "text": "Un bebé de 3 a 6 meses tiene fiebre.\nLa fiebre llega a 104 F o más.\nLa fiebre dura más de 3 días.\nLe duele el oído, tiene ronchas o le duele al orinar.\nNo ha orinado en 8 horas."
+  },
+  {
+   "heading": "Llame al 911 si",
+   "text": "Es muy difícil despertar a su niño.\nLe cuesta respirar o tiene los labios azules.\nTiene una convulsión."
+  }
+ ]
+}

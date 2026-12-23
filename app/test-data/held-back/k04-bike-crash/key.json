@@ -1,0 +1,58 @@
+{
+ "messy": [
+  "another patient's line",
+  "a wrong first label",
+  "three problems at once"
+ ],
+ "fits": [
+  {
+   "handout": "concussion",
+   "at": [
+    "Dx: concussion"
+   ]
+  },
+  {
+   "handout": "broken-bone",
+   "at": [
+    "The X-ray shows a break at the end of the left radius",
+    "distal radius fracture"
+   ]
+  },
+  {
+   "handout": "stitches",
+   "at": [
+    "sewn with 4 stitches",
+    "chin laceration, repaired"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "ankle-sprain",
+   "why": "Triage wrote wrist sprain, but the wrist is broken"
+  },
+  {
+   "handout": "migraine",
+   "why": "She never had migraines"
+  },
+  {
+   "handout": "low-back-pain",
+   "why": "Her back does not hurt"
+  },
+  {
+   "handout": "starting-blood-thinner",
+   "why": "That line is about another patient"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "stitches",
+   "serious": false,
+   "note": "Stitches come out on day 5, since they are on the face",
+   "handoutText": "Come back in 7 to 10 days",
+   "why": "Another day"
+  }
+ ],
+ "missing": []
+}

@@ -1,0 +1,19 @@
+{
+ "id": "old-sore-throat",
+ "title": "Sore throat: what to do at home",
+ "language": "en",
+ "fromMonths": 36,
+ "toYears": null,
+ "topic": "Sore throat, any cause",
+ "notFor": [],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2024-06-30",
+ "sample": true,
+ "state": "approved, but past its review date",
+ "sections": [
+  {
+   "heading": "What to do",
+   "text": "Drink often.\nRest.\nTake acetaminophen for the pain."
+  }
+ ]
+}

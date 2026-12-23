@@ -1,0 +1,36 @@
+{
+ "id": "acid-reflux",
+ "title": "Acid reflux (GERD)",
+ "language": "en",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "Acid reflux or heartburn that comes back often",
+ "notFor": [
+  "Chest pain that has not been checked"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "Acid from your stomach comes back up. It can burn in your chest or throat.\nIt is common, and it often gets better with small changes."
+  },
+  {
+   "heading": "What you can do",
+   "text": "Eat smaller meals.\nDo not lie down for 3 hours after you eat.\nRaise the head of your bed by 6 inches.\nCut down on coffee, alcohol, chocolate and fatty food if they bother you.\nIf you smoke, ask us for help to stop.\nLosing a little weight can help if you weigh too much."
+  },
+  {
+   "heading": "Your medicine",
+   "text": "Take your acid medicine 30 minutes before breakfast.\nTake it every day for 8 weeks, and then see us again.\nYou can use an antacid now and then for quick relief."
+  },
+  {
+   "heading": "Call us if",
+   "text": "You still have heartburn after 4 weeks of medicine.\nFood gets stuck when you swallow.\nYou lose weight without trying."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "You have chest pain with sweating, or pain that goes to your arm or jaw.\nYou throw up blood, or your stool is black."
+  }
+ ]
+}

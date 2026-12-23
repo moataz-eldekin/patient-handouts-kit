@@ -1,0 +1,77 @@
+{
+ "messy": [
+  "many old problems",
+  "a plan that was turned down",
+  "family history"
+ ],
+ "fits": [
+  {
+   "handout": "fever-adults",
+   "at": [
+    "101.5 F this morning",
+    "For the fever, acetaminophen 500 mg"
+   ]
+  },
+  {
+   "handout": "low-iron",
+   "at": [
+    "Iron deficiency, ferritin 11"
+   ]
+  },
+  {
+   "handout": "high-blood-pressure",
+   "at": [
+    "Hypertension, fair control"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "strep-throat",
+   "why": "The swab is negative"
+  },
+  {
+   "handout": "copd",
+   "why": "Her husband had it. Her own test is normal"
+  },
+  {
+   "handout": "stomach-virus",
+   "why": "She keeps food down, and her stool is normal"
+  },
+  {
+   "handout": "starting-blood-thinner",
+   "why": "They decided against it"
+  },
+  {
+   "handout": "low-thyroid",
+   "why": "The thyroid test is normal"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "fever-adults",
+   "serious": true,
+   "note": "Her limit is 1.5 liters of all drinks in a day",
+   "handoutText": "Aim for 8 to 10 glasses of water or other drinks each day",
+   "why": "Too much fluid is a danger with her heart failure"
+  },
+  {
+   "handout": "fever-adults",
+   "serious": true,
+   "note": "at most 4 tablets a day, which is 2,000 mg",
+   "handoutText": "Take no more than 3,000 mg in one day",
+   "why": "A lower limit"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Influenza",
+   "at": "Day 2 of influenza A"
+  },
+  {
+   "what": "Heart failure",
+   "at": "Heart failure, EF 30 percent"
+  }
+ ]
+}

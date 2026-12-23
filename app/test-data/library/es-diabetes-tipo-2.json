@@ -1,0 +1,37 @@
+{
+ "id": "es-diabetes-tipo-2",
+ "title": "Diabetes tipo 2: lo básico",
+ "language": "es",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "Type 2 diabetes in adults (Spanish)",
+ "notFor": [
+  "People with type 1 diabetes",
+  "Diabetes that is only there in pregnancy"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "Qué es",
+   "text": "En la diabetes tipo 2, su cuerpo no usa bien la insulina. Entonces el azúcar se queda en la sangre.\nCon el tiempo, el azúcar alto puede dañar los ojos, los riñones, los nervios y el corazón. Un buen cuidado baja ese riesgo."
+  },
+  {
+   "heading": "Su medicina",
+   "text": "La mayoría de las personas empieza con una pastilla que se llama metformina.\nTome la metformina todos los días con comida. Así le cae mejor al estómago.\nTome su medicina también los días que se siente bien."
+  },
+  {
+   "heading": "Qué puede hacer usted",
+   "text": "Llene la mitad de su plato con verduras.\nTome agua en lugar de refrescos y jugos.\nCamine 30 minutos casi todos los días.\nMida su azúcar cada mañana antes de comer y anote el número.\nRevise sus pies todos los días.\nHágase un examen de los ojos cada año."
+  },
+  {
+   "heading": "Llámenos si",
+   "text": "Su azúcar pasa de 300 dos veces seguidas.\nSu azúcar baja de 70.\nTiene una herida en el pie que no sana."
+  },
+  {
+   "heading": "Llame al 911 si",
+   "text": "Tiene mucho sueño o está confundido.\nTiene dolor de pecho o le cuesta respirar."
+  }
+ ]
+}

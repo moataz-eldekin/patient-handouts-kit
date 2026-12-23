@@ -1,0 +1,40 @@
+{
+ "id": "low-iron",
+ "title": "Iron pills for low iron",
+ "language": "en",
+ "fromMonths": 144,
+ "toYears": null,
+ "topic": "Low iron (iron deficiency anemia), treated with iron pills",
+ "notFor": [
+  "Anemia that is not from low iron"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "Your body needs iron to make red blood cells. With low iron, you can feel tired, cold or short of breath.\nLow iron can come from heavy periods, from food with little iron, or from slow bleeding."
+  },
+  {
+   "heading": "How to take your iron",
+   "text": "Take one iron pill every day.\nTake it on an empty stomach with water or orange juice.\nDo not take it with milk, tea, coffee, calcium or antacids. Wait 2 hours.\nYour stool may turn dark green or black. That is normal with iron.\nIf it upsets your stomach, take it with a little food.\nDrink water and eat fiber, because iron can make your stool hard."
+  },
+  {
+   "heading": "How long",
+   "text": "Most people feel better in 2 to 4 weeks.\nKeep taking it for 3 months, or as long as we told you.\nWe will check your blood again."
+  },
+  {
+   "heading": "Keep it safe",
+   "text": "Keep iron pills away from children. A few pills can poison a small child."
+  },
+  {
+   "heading": "Call us if",
+   "text": "You cannot take the pills because of your stomach.\nYour periods get heavier."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "You pass out, or you have chest pain.\nYour stool is bloody, or black and sticky like tar."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "fever-adults",
+ "title": "Fever in adults",
+ "language": "en",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "Fever in an adult, care at home",
+ "notFor": [
+  "Children",
+  "People in cancer treatment"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "A fever is a body temperature of 100.4 F or higher. It helps your body fight a germ.\nA fever by itself is not a danger for most healthy adults."
+  },
+  {
+   "heading": "What to do",
+   "text": "Drink a lot. Aim for 8 to 10 glasses of water or other drinks each day.\nRest. Wear light clothes and use a light blanket.\nYou can take acetaminophen to feel better. Take no more than 3,000 mg in one day.\nRead the labels of cold and flu medicines. Many of them also have acetaminophen in them.\nTake your temperature two times a day and write it down."
+  },
+  {
+   "heading": "Protect other people",
+   "text": "Stay home until you have had no fever for 24 hours without medicine.\nWash your hands often."
+  },
+  {
+   "heading": "Call us if",
+   "text": "Your fever is 103 F or higher.\nYour fever lasts more than 3 days.\nYou have pain when you pass urine, a new rash, or a bad cough."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "You are confused or very hard to wake up.\nYou have a stiff neck and a bad headache.\nYou have trouble breathing."
+  }
+ ]
+}

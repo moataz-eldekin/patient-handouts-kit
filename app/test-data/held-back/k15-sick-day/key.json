@@ -1,0 +1,45 @@
+{
+ "messy": [],
+ "fits": [
+  {
+   "handout": "stomach-virus",
+   "at": [
+    "viral gastroenteritis in a person with type 1 diabetes"
+   ]
+  },
+  {
+   "handout": "type-1-diabetes",
+   "at": [
+    "type 1 diabetes since childhood",
+    "viral gastroenteritis in a person with type 1 diabetes"
+   ]
+  },
+  {
+   "handout": "asthma",
+   "at": [
+    "Asthma: last attack years ago"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "type-2-diabetes",
+   "why": "His uncle has it"
+  },
+  {
+   "handout": "fever-adults",
+   "why": "No fever at any time"
+  },
+  {
+   "handout": "acid-reflux",
+   "why": "He has none"
+  },
+  {
+   "handout": "viral-sore-throat",
+   "why": "No sore throat"
+  }
+ ],
+ "open": [],
+ "conflicts": [],
+ "missing": []
+}

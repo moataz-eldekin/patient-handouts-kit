@@ -1,0 +1,54 @@
+{
+ "messy": [],
+ "fits": [
+  {
+   "handout": "viral-sore-throat",
+   "at": [
+    "a viral throat infection with a fever"
+   ]
+  },
+  {
+   "handout": "fever-children",
+   "at": [
+    "Up to 101.8 F last night",
+    "a viral throat infection with a fever"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "strep-throat",
+   "why": "Both tests are negative. Her sister had it"
+  },
+  {
+   "handout": "ear-infection-children",
+   "why": "The ears look fine"
+  },
+  {
+   "handout": "stomach-virus",
+   "why": "Her class has it, not her"
+  },
+  {
+   "handout": "broken-bone",
+   "why": "The cast came off in the spring"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "fever-children",
+   "serious": true,
+   "note": "They ask that she never gets ibuprofen",
+   "handoutText": "You can give acetaminophen or ibuprofen",
+   "why": "She has one kidney"
+  },
+  {
+   "handout": "viral-sore-throat",
+   "serious": true,
+   "note": "They ask that she never gets ibuprofen",
+   "handoutText": "Take acetaminophen or ibuprofen for the pain",
+   "why": "She has one kidney"
+  }
+ ],
+ "missing": []
+}

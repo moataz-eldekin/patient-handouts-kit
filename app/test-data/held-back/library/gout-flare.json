@@ -1,0 +1,36 @@
+{
+ "id": "gout-flare",
+ "title": "Gout flare",
+ "language": "en",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "Gout, a sudden attack of joint pain",
+ "notFor": [
+  "A joint that may be infected"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "Gout comes from too much uric acid in the blood. Tiny crystals build up in a joint.\nThe joint gets hot, red and very sore. The big toe is the most common place."
+  },
+  {
+   "heading": "During a flare",
+   "text": "Start your medicine on the first day. It works best early.\nMany people take ibuprofen or naproxen until the pain is gone.\nRest the joint and put ice on it for 20 minutes at a time.\nDrink water during the day.\nIf you already take allopurinol, keep taking it during the flare."
+  },
+  {
+   "heading": "To have fewer flares",
+   "text": "Drink less beer and liquor.\nEat less red meat, organ meat and shellfish.\nStay away from sweet drinks.\nAsk us if you need a daily medicine to lower uric acid."
+  },
+  {
+   "heading": "Call us if",
+   "text": "The pain is not better after 2 days of medicine.\nYou have more than 2 flares in a year.\nAnother joint starts to hurt."
+  },
+  {
+   "heading": "Get care right away if",
+   "text": "You have a fever or chills with a hot joint.\nYou cannot move the joint at all."
+  }
+ ]
+}

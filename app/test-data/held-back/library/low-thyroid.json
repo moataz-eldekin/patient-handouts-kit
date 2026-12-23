@@ -1,0 +1,36 @@
+{
+ "id": "low-thyroid",
+ "title": "Low thyroid: taking levothyroxine",
+ "language": "en",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "Low thyroid (hypothyroidism), treated with levothyroxine",
+ "notFor": [
+  "An overactive thyroid"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "Your thyroid is a small gland in your neck. When it makes too little hormone, your body slows down.\nYou can feel tired and cold, gain weight, or have dry skin.\nA daily pill called levothyroxine gives your body the hormone."
+  },
+  {
+   "heading": "How to take it",
+   "text": "Take it every morning with water, on an empty stomach.\nWait 30 to 60 minutes before you eat or drink coffee.\nDo not take iron, calcium or antacids within 4 hours of it.\nTake it every day, also when you feel well. Most people take it for life.\nIf you miss a dose, take it when you remember. Do not take two the next day."
+  },
+  {
+   "heading": "What to expect",
+   "text": "You may feel better in 2 to 3 weeks. It can take longer.\nWe check your blood about 6 weeks after each change of dose."
+  },
+  {
+   "heading": "Call us if",
+   "text": "You are pregnant or plan to be. You may need a higher dose.\nYou lose weight fast, sweat a lot or cannot sleep.\nYou still feel tired after 2 months."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "You have chest pain.\nYour heart beats very fast and does not slow down."
+  }
+ ]
+}

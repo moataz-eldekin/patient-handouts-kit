@@ -1,0 +1,52 @@
+{
+ "messy": [],
+ "fits": [
+  {
+   "handout": "stopping-blood-thinner",
+   "at": [
+    "last pill on January 10"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "starting-blood-thinner",
+   "why": "She has taken it since 2023"
+  },
+  {
+   "handout": "type-2-diabetes",
+   "why": "Her mother had it. Her own test is normal"
+  },
+  {
+   "handout": "bladder-infection",
+   "why": "It was in May and is over"
+  },
+  {
+   "handout": "acid-reflux",
+   "why": "No heartburn"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "stopping-blood-thinner",
+   "serious": true,
+   "note": "last pill on January 10, that is 4 days before the procedure",
+   "handoutText": "Most people take the last pill 2 days before the procedure",
+   "why": "Another number of days"
+  },
+  {
+   "handout": "stopping-blood-thinner",
+   "serious": true,
+   "note": "Start rivaroxaban again 3 days after the procedure",
+   "handoutText": "Most people start the pill again on the day after the procedure",
+   "why": "Another day to start again"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Bowel prep for a colonoscopy",
+   "at": "visit before her colonoscopy on January 14"
+  }
+ ]
+}

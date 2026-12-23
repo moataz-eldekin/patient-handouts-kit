@@ -1,0 +1,36 @@
+{
+ "id": "es-asma",
+ "title": "Vivir con asma",
+ "language": "es",
+ "fromMonths": 144,
+ "toYears": null,
+ "topic": "Asthma in teens and adults (Spanish)",
+ "notFor": [
+  "COPD"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "Qué es",
+   "text": "El asma hace que los tubos de los pulmones se hinchen y se cierren. Puede ir y venir.\nEl humo, los resfriados, el polen, las mascotas y el aire frío la pueden provocar."
+  },
+  {
+   "heading": "Sus inhaladores",
+   "text": "El inhalador de control baja la hinchazón. Úselo todos los días, también cuando se siente bien.\nEl inhalador de alivio rápido abre los tubos pronto. Use 2 inhalaciones cuando silbe el pecho o tosa.\nUse un espaciador si tiene uno.\nEnjuáguese la boca después del inhalador de control."
+  },
+  {
+   "heading": "Qué puede hacer usted",
+   "text": "Aléjese del humo.\nAprenda qué provoca su asma y anótelo.\nPóngase la vacuna de la gripe cada año.\nLleve siempre su inhalador de alivio rápido."
+  },
+  {
+   "heading": "Llámenos si",
+   "text": "Usa el inhalador de alivio rápido más de 2 días a la semana.\nSe despierta de noche con tos o silbidos.\nTuvo un ataque, aunque ya pasó."
+  },
+  {
+   "heading": "Llame al 911 si",
+   "text": "El inhalador de alivio rápido no le ayuda.\nNo puede decir una frase completa.\nTiene los labios azules o grises."
+  }
+ ]
+}

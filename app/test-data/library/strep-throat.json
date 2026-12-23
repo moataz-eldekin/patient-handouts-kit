@@ -1,0 +1,40 @@
+{
+ "id": "strep-throat",
+ "title": "Strep throat",
+ "language": "en",
+ "fromMonths": 36,
+ "toYears": null,
+ "topic": "Strep throat, treated with an antibiotic",
+ "notFor": [
+  "Sore throat from a virus"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "Strep throat is an infection with a germ called strep. A throat swab shows it.\nIt needs an antibiotic. The antibiotic helps you heal and protects your heart."
+  },
+  {
+   "heading": "Your antibiotic",
+   "text": "The usual antibiotic is penicillin or amoxicillin.\nTake it for all 10 days. Do not stop when you feel better.\nIf you miss a dose, take it when you remember. Do not take two doses at once."
+  },
+  {
+   "heading": "What helps",
+   "text": "Take acetaminophen or ibuprofen for pain and fever. Follow the label.\nDrink often and eat soft food.\nRinse your throat with warm salt water."
+  },
+  {
+   "heading": "Protect other people",
+   "text": "Stay home from school or work until you have taken the antibiotic for 24 hours and have no fever.\nGet a new toothbrush after 2 days.\nDo not share cups or forks."
+  },
+  {
+   "heading": "Call us if",
+   "text": "You do not feel better after 2 days of the antibiotic.\nYou get a rash.\nYou throw up the medicine."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "You have trouble breathing.\nYour face or tongue swells.\nYou cannot swallow your own spit."
+  }
+ ]
+}

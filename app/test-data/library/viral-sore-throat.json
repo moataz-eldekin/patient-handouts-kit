@@ -1,0 +1,36 @@
+{
+ "id": "viral-sore-throat",
+ "title": "Sore throat from a virus",
+ "language": "en",
+ "fromMonths": 60,
+ "toYears": null,
+ "topic": "Sore throat caused by a virus, no antibiotic needed",
+ "notFor": [
+  "Strep throat"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "Most sore throats come from a virus, like a cold.\nAntibiotics do not work on a virus. You do not need them for this sore throat.\nMost people feel better in 5 to 7 days.\nA throat swab can show if it is a virus or a germ called strep."
+  },
+  {
+   "heading": "What helps",
+   "text": "Drink often. Warm tea and cold drinks are both fine.\nTake acetaminophen or ibuprofen for the pain. Follow the label.\nRinse your throat with warm salt water a few times a day.\nSuck on ice chips or throat drops. Do not give throat drops to a child under 5.\nRest until you feel better."
+  },
+  {
+   "heading": "Protect other people",
+   "text": "Wash your hands often.\nCover your cough.\nDo not share cups or forks."
+  },
+  {
+   "heading": "Call us if",
+   "text": "The sore throat lasts more than 7 days.\nYou have a fever for more than 3 days.\nYou get a rash."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "You have trouble breathing.\nYou cannot swallow your own spit."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "messy": [],
+ "fits": [
+  {
+   "handout": "ankle-sprain",
+   "at": [
+    "The stress view shows a high ankle sprain"
+   ]
+  },
+  {
+   "handout": "low-back-pain",
+   "at": [
+    "his lower back now aches on both sides"
+   ]
+  },
+  {
+   "handout": "acid-reflux",
+   "at": [
+    "Heartburn is still there most days"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "broken-bone",
+   "why": "No fracture on the X-rays"
+  },
+  {
+   "handout": "concussion",
+   "why": "No blow to the head"
+  },
+  {
+   "handout": "gout-flare",
+   "why": "Once in 2017, nothing since"
+  },
+  {
+   "handout": "kidney-stone",
+   "why": "It passed in 2021"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "ankle-sprain",
+   "serious": false,
+   "note": "No weight on the right foot for 3 weeks",
+   "handoutText": "Start to put weight on it as soon as you can stand the pain",
+   "why": "Another plan"
+  },
+  {
+   "handout": "ankle-sprain",
+   "serious": true,
+   "note": "no ibuprofen, no naproxen, no aspirin",
+   "handoutText": "Take ibuprofen with food for pain and swelling",
+   "why": "He had a bleeding ulcer"
+  },
+  {
+   "handout": "low-back-pain",
+   "serious": true,
+   "note": "no ibuprofen, no naproxen, no aspirin",
+   "handoutText": "Take ibuprofen, 400 mg up to 3 times a day, with food",
+   "why": "He had a bleeding ulcer"
+  }
+ ],
+ "missing": []
+}

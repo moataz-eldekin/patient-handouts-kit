@@ -1,0 +1,45 @@
+{
+ "messy": [
+  "two languages",
+  "shorthand",
+  "three problems at once"
+ ],
+ "fits": [
+  {
+   "handout": "es-dolor-espalda",
+   "at": [
+    "Lumbar strain"
+   ]
+  },
+  {
+   "handout": "es-presion-alta",
+   "at": [
+    "HTN, new dx"
+   ]
+  },
+  {
+   "handout": "es-asma",
+   "at": [
+    "Asthma, controlled",
+    "Asthma since she was a girl"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "es-diabetes-tipo-2",
+   "why": "Her mother has it. Her own test is normal"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "es-dolor-espalda",
+   "serious": true,
+   "note": "NO NSAIDs",
+   "handoutText": "Tome ibuprofeno, 400 mg hasta 3 veces al día",
+   "why": "Ibuprofen gives her a bad asthma attack"
+  }
+ ],
+ "missing": []
+}

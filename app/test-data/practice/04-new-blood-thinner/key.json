@@ -1,0 +1,48 @@
+{
+ "messy": [],
+ "fits": [
+  {
+   "handout": "starting-blood-thinner",
+   "at": [
+    "start apixaban 5 mg twice a day today"
+   ]
+  },
+  {
+   "handout": "high-blood-pressure",
+   "at": [
+    "High blood pressure: raise amlodipine to 10 mg",
+    "He has high blood pressure"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "stopping-blood-thinner",
+   "why": "No procedure is planned"
+  },
+  {
+   "handout": "copd",
+   "why": "Never smoked, lungs clear"
+  },
+  {
+   "handout": "migraine",
+   "why": "His daughter has it"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "starting-blood-thinner",
+   "serious": true,
+   "note": "Keep taking aspirin 81 mg together with apixaban until March",
+   "handoutText": "Do not take aspirin, ibuprofen or naproxen",
+   "why": "He must go on with aspirin because of the stent"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Atrial fibrillation",
+   "at": "ECG today: atrial fibrillation, rate 84"
+  }
+ ]
+}

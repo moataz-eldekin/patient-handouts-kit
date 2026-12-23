@@ -1,0 +1,36 @@
+{
+ "id": "concussion",
+ "title": "Concussion: care at home",
+ "language": "en",
+ "fromMonths": 144,
+ "toYears": null,
+ "topic": "Concussion after a hit to the head",
+ "notFor": [
+  "Children under 12"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "A concussion is a mild brain injury from a hit or a jolt to the head. A scan often looks normal.\nYou may have a headache, feel foggy, or be bothered by light. Most people get better in 2 to 4 weeks."
+  },
+  {
+   "heading": "The first 2 days",
+   "text": "Rest at home. Do light things only.\nCut down on screens if they make you feel worse.\nSleep as much as you need. It is safe to sleep.\nTake acetaminophen for the headache. Do not take ibuprofen or aspirin for the first 2 days.\nDo not drink alcohol.\nDo not drive until you feel clear."
+  },
+  {
+   "heading": "After that",
+   "text": "Go back to work or school step by step.\nStart with easy walks. Stop if your signs come back.\nDo not play any sport where you could hit your head until we clear you."
+  },
+  {
+   "heading": "Call us if",
+   "text": "You still have signs after 2 weeks.\nYou feel very sad or worried.\nYou have trouble with sleep."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "The headache gets worse and worse.\nYou throw up more than once.\nYou have a seizure, or you are very hard to wake up.\nYou are weak, or you cannot speak well."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "messy": [],
+ "fits": [
+  {
+   "handout": "ankle-sprain",
+   "at": [
+    "Assessment: left ankle sprain"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "broken-bone",
+   "why": "The X-ray shows no fracture"
+  },
+  {
+   "handout": "low-back-pain",
+   "why": "It is gone"
+  },
+  {
+   "handout": "stopping-blood-thinner",
+   "why": "Apixaban goes on with no change"
+  }
+ ],
+ "open": [
+  {
+   "handout": "starting-blood-thinner",
+   "why": "She takes it, but she has done so for two years"
+  }
+ ],
+ "conflicts": [
+  {
+   "handout": "ankle-sprain",
+   "serious": true,
+   "note": "No ibuprofen or naproxen while she takes apixaban",
+   "handoutText": "Take ibuprofen with food for pain and swelling",
+   "why": "Bleeding risk with apixaban"
+  }
+ ],
+ "missing": []
+}

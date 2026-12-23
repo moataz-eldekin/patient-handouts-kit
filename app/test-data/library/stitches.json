@@ -1,0 +1,40 @@
+{
+ "id": "stitches",
+ "title": "Care for your stitches",
+ "language": "en",
+ "fromMonths": 24,
+ "toYears": null,
+ "topic": "Cut closed with stitches, care at home",
+ "notFor": [
+  "Cuts closed with glue or tape"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "The first day",
+   "text": "Keep the stitches clean and dry for 24 hours.\nLeave the first bandage on for that time.\nKeep the cut raised above your heart if you can."
+  },
+  {
+   "heading": "After the first day",
+   "text": "Wash the cut gently with soap and water once a day. Pat it dry.\nPut on a thin layer of petroleum jelly and a clean bandage.\nA quick shower is fine. No baths, pools or hot tubs until the stitches are out.\nDo not pull on the stitches or cut them yourself."
+  },
+  {
+   "heading": "Taking them out",
+   "text": "Come back in 7 to 10 days so that we can take the stitches out.\nThe scar will fade over about a year. Keep the sun off it."
+  },
+  {
+   "heading": "Pain",
+   "text": "Take acetaminophen if it hurts. Follow the label."
+  },
+  {
+   "heading": "Call us if",
+   "text": "The cut gets more red, warm or swollen.\nYou see pus, or it smells bad.\nYou have a fever.\nA stitch opens."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "It bleeds and does not stop after 10 minutes of firm pressure."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "asthma",
+ "title": "Living with asthma",
+ "language": "en",
+ "fromMonths": 144,
+ "toYears": null,
+ "topic": "Asthma in teens and adults",
+ "notFor": [
+  "COPD"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "Asthma makes the tubes in your lungs swell and get tight. It can come and go.\nSmoke, colds, pollen, pets and cold air can set it off."
+  },
+  {
+   "heading": "Your inhalers",
+   "text": "Your controller inhaler keeps the swelling down. Use it every day, also when you feel well.\nYour quick-relief inhaler opens the tubes fast. Use 2 puffs when you wheeze or cough.\nUse a spacer if you have one.\nRinse your mouth after the controller inhaler."
+  },
+  {
+   "heading": "What you can do",
+   "text": "Stay away from smoke.\nLearn what sets off your asthma, and write it down.\nGet a flu shot every year.\nKeep your quick-relief inhaler with you."
+  },
+  {
+   "heading": "Call us if",
+   "text": "You use your quick-relief inhaler more than 2 days a week.\nYou wake up at night with a cough or wheeze.\nYou had an attack, even if it is over."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "Your quick-relief inhaler does not help.\nYou cannot speak a full sentence.\nYour lips look blue or gray."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "fever-children",
+ "title": "Fever in children",
+ "language": "en",
+ "fromMonths": 3,
+ "toYears": 17,
+ "topic": "Fever in a baby or child, care at home",
+ "notFor": [
+  "Babies under 3 months: any fever needs care right away"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "A fever is a temperature of 100.4 F or higher. It helps the body fight a germ.\nHow your child acts tells you more than the number."
+  },
+  {
+   "heading": "What to do",
+   "text": "Give small drinks often. Breast milk, formula and water are all fine.\nDress your child in light clothes.\nYou can give acetaminophen or ibuprofen if your child feels bad. Give the dose for your child's weight.\nDo not give ibuprofen to a baby under 6 months.\nNever give aspirin to a child.\nDo not use cold baths or alcohol rubs.\nLet your child rest. It is fine if your child eats little for a day or two."
+  },
+  {
+   "heading": "Call us if",
+   "text": "A baby of 3 to 6 months has any fever.\nThe fever is 104 F or higher.\nThe fever lasts more than 3 days.\nYour child has an earache, a rash, or pain when passing urine.\nYour child has not passed urine for 8 hours."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "Your child is very hard to wake up.\nYour child has trouble breathing or blue lips.\nYour child has a seizure."
+  }
+ ]
+}

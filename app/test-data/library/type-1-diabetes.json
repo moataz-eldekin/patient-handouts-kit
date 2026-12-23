@@ -1,0 +1,37 @@
+{
+ "id": "type-1-diabetes",
+ "title": "Type 1 diabetes: the basics",
+ "language": "en",
+ "fromMonths": 156,
+ "toYears": null,
+ "topic": "Type 1 diabetes, treated with insulin every day",
+ "notFor": [
+  "People with type 2 diabetes",
+  "Diabetes that is only there in pregnancy"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "In type 1 diabetes, your body makes little or no insulin. Insulin moves sugar from your blood into your cells.\nYou did not cause it. It does not come from eating sugar.\nYou need insulin every day."
+  },
+  {
+   "heading": "What to do every day",
+   "text": "Take your insulin the way we showed you.\nDo not skip your long-acting insulin, even on a day when you are sick and eat little.\nCheck your blood sugar before each meal and at bedtime, or wear a sensor.\nAlways carry fast sugar, such as glucose tablets or a small box of juice.\nTell the people you live with what low blood sugar looks like."
+  },
+  {
+   "heading": "If your blood sugar is low",
+   "text": "Low means below 70. You may shake, sweat, feel hungry or feel confused.\nTake 15 grams of fast sugar. That is about half a cup of juice.\nCheck again after 15 minutes. Take more if it is still below 70."
+  },
+  {
+   "heading": "Call us if",
+   "text": "Your blood sugar stays above 300.\nYou find ketones in your urine.\nYou are sick and cannot keep food or drinks down."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "A person with low blood sugar passes out or cannot swallow.\nYou breathe fast, feel very sleepy or feel confused."
+  }
+ ]
+}

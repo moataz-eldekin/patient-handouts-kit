@@ -1,0 +1,47 @@
+{
+ "messy": [],
+ "fits": [
+  {
+   "handout": "strep-throat",
+   "at": [
+    "Rapid strep test positive",
+    "Assessment: strep throat"
+   ]
+  },
+  {
+   "handout": "fever-children",
+   "at": [
+    "Sore throat and fever since yesterday",
+    "Fever: we talked"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "viral-sore-throat",
+   "why": "The note says that this is not viral"
+  },
+  {
+   "handout": "ear-infection-children",
+   "why": "Her brother had it. Her eardrums are clear"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "strep-throat",
+   "serious": true,
+   "note": "No penicillin of any kind",
+   "handoutText": "The usual antibiotic is penicillin or amoxicillin",
+   "why": "She is allergic to it"
+  },
+  {
+   "handout": "strep-throat",
+   "serious": false,
+   "note": "azithromycin once a day for 5 days",
+   "handoutText": "Take it for all 10 days",
+   "why": "Another number of days"
+  }
+ ],
+ "missing": []
+}

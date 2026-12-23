@@ -1,0 +1,36 @@
+{
+ "id": "stopping-blood-thinner",
+ "title": "Stopping your blood thinner before a procedure",
+ "language": "en",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "Pausing a blood thinner before surgery or a procedure, and starting it again",
+ "notFor": [
+  "People who start a blood thinner for the first time"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "Why you stop",
+   "text": "A blood thinner can make you bleed more during a procedure. So you pause it for a short time.\nWhile you pause it, your risk of a clot is a little higher. Keep the pause as short as we planned."
+  },
+  {
+   "heading": "Before the procedure",
+   "text": "Most people take the last pill 2 days before the procedure.\nWrite down the day and time of your last pill. Bring that note with you.\nDo not take ibuprofen or naproxen in place of it.\nDo not stop any other medicine unless we told you to."
+  },
+  {
+   "heading": "After the procedure",
+   "text": "Most people start the pill again on the day after the procedure.\nTake your usual dose. Do not take extra to catch up.\nA little bleeding is normal on the first day."
+  },
+  {
+   "heading": "Call us if",
+   "text": "Your procedure is moved to another day.\nYou do not know when to start again.\nYou bleed through a bandage two times."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "Your face droops, your speech is not clear, or one side of your body is weak.\nYou have chest pain or trouble breathing.\nYou have bleeding that does not stop after 10 minutes of firm pressure."
+  }
+ ]
+}

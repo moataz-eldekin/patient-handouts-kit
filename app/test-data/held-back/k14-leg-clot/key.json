@@ -1,0 +1,71 @@
+{
+ "messy": [
+  "dictated text",
+  "another patient's line",
+  "four problems at once"
+ ],
+ "fits": [
+  {
+   "handout": "starting-blood-thinner",
+   "at": [
+    "we begin rivaroxaban fifteen milligrams twice a day"
+   ]
+  },
+  {
+   "handout": "type-2-diabetes",
+   "at": [
+    "Diabetes type two is doing well"
+   ]
+  },
+  {
+   "handout": "high-blood-pressure",
+   "at": [
+    "Blood pressure one thirty eight over eighty eight still on lisinopril"
+   ]
+  },
+  {
+   "handout": "acid-reflux",
+   "at": [
+    "Reflux is acting up again"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "stopping-blood-thinner",
+   "why": "No surgery is planned"
+  },
+  {
+   "handout": "type-1-diabetes",
+   "why": "Never on the table"
+  },
+  {
+   "handout": "kidney-stone",
+   "why": "His father had them"
+  },
+  {
+   "handout": "gout-flare",
+   "why": "His father had it"
+  },
+  {
+   "handout": "low-thyroid",
+   "why": "That line is about another patient"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "type-2-diabetes",
+   "serious": false,
+   "note": "he can stop the finger sticks at home, no need to check",
+   "handoutText": "Check your blood sugar each morning before you eat",
+   "why": "Another plan"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Blood clot in the leg",
+   "at": "the ultrasound today shows a clot in the vein"
+  }
+ ]
+}

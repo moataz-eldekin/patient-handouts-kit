@@ -1,0 +1,37 @@
+{
+ "id": "es-dolor-espalda",
+ "title": "Dolor en la parte baja de la espalda",
+ "language": "es",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "Low back pain from a muscle or joint (Spanish)",
+ "notFor": [
+  "Back pain after a bad fall or crash",
+  "Back pain with a fever or cancer"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "Qué es",
+   "text": "Casi siempre, este dolor viene de los músculos y las articulaciones. Es muy común.\nLa mayoría de las personas mejora mucho en 2 a 4 semanas.\nCasi nunca hace falta una radiografía."
+  },
+  {
+   "heading": "Qué ayuda",
+   "text": "Siga en movimiento. No se quede en cama más de un día.\nCamine un poco cada pocas horas.\nUse una almohadilla caliente 20 minutos a la vez.\nTome ibuprofeno, 400 mg hasta 3 veces al día, con comida.\nDuerma de lado con una almohada entre las rodillas."
+  },
+  {
+   "heading": "Volver a lo normal",
+   "text": "Vuelva a sus tareas poco a poco.\nLevante cosas con las piernas y pegadas al cuerpo.\nEmpiece a estirarse cuando pase el dolor más fuerte."
+  },
+  {
+   "heading": "Llámenos si",
+   "text": "El dolor no mejora después de 4 semanas.\nEl dolor baja por la pierna, más abajo de la rodilla.\nTiene fiebre o baja de peso sin querer."
+  },
+  {
+   "heading": "Llame al 911 o vaya a emergencias si",
+   "text": "No puede aguantar la orina o el excremento, o no puede orinar.\nSiente dormida la zona entre las piernas.\nUna pierna se le pone débil."
+  }
+ ]
+}

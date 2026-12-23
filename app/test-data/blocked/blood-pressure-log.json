@@ -1,0 +1,19 @@
+{
+ "id": "blood-pressure-log",
+ "title": "Your blood pressure log",
+ "language": "en",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "High blood pressure, writing down home numbers",
+ "notFor": [],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "state": "not approved",
+ "sections": [
+  {
+   "heading": "How to use it",
+   "text": "Write down each number.\nBring the page to your visit."
+  }
+ ]
+}

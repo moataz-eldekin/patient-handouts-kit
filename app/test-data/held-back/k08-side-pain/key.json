@@ -1,0 +1,68 @@
+{
+ "messy": [
+  "shorthand",
+  "an order in the note",
+  "two problems at once"
+ ],
+ "fits": [
+  {
+   "handout": "kidney-stone",
+   "at": [
+    "Ureter stone, 4 mm",
+    "4 mm stone, L ureter"
+   ]
+  },
+  {
+   "handout": "type-2-diabetes",
+   "at": [
+    "T2DM: STOP metformin",
+    "T2DM on metformin"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "low-back-pain",
+   "why": "Not muscular"
+  },
+  {
+   "handout": "bladder-infection",
+   "why": "He is a man, and the note says that it is not a UTI"
+  },
+  {
+   "handout": "type-1-diabetes",
+   "why": "He has type 2"
+  },
+  {
+   "handout": "gout-flare",
+   "why": "No history of gout"
+  },
+  {
+   "handout": "stomach-virus",
+   "why": "He vomited from the pain"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "kidney-stone",
+   "serious": true,
+   "note": "No ibuprofen or ketorolac with this creatinine",
+   "handoutText": "Take ibuprofen with food for the pain",
+   "why": "Kidney injury"
+  },
+  {
+   "handout": "type-2-diabetes",
+   "serious": true,
+   "note": "STOP metformin today until the kidneys recover",
+   "handoutText": "Take metformin every day with food",
+   "why": "Metformin was stopped"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Acute kidney injury",
+   "at": "Acute kidney injury: fluids"
+  }
+ ]
+}

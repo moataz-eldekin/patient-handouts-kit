@@ -1,0 +1,40 @@
+{
+ "id": "es-presion-alta",
+ "title": "Presión arterial alta",
+ "language": "es",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "High blood pressure in adults (Spanish)",
+ "notFor": [
+  "High blood pressure in pregnancy"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "Qué es",
+   "text": "La presión arterial es la fuerza de la sangre contra las paredes de sus vasos.\nCasi nadie siente la presión alta. Con el tiempo, puede dañar el corazón, el cerebro y los riñones."
+  },
+  {
+   "heading": "Su medicina",
+   "text": "Tome sus pastillas para la presión todos los días, también cuando se siente bien.\nNo deje una pastilla por su cuenta. Si le cae mal, díganos y buscamos otra."
+  },
+  {
+   "heading": "Qué puede hacer usted",
+   "text": "Coma con menos sal. Lea las etiquetas de sopas, pan y comida congelada.\nUn sustituto de sal de la tienda le puede ayudar a usar menos sal.\nCamine 30 minutos casi todos los días.\nTome poco alcohol.\nSi fuma, pídanos ayuda para dejarlo."
+  },
+  {
+   "heading": "Mida su presión en casa",
+   "text": "Siéntese tranquilo 5 minutos. Ponga el brazo en una mesa.\nMídala en la mañana y en la noche, y anote los números.\nPara la mayoría, la meta es menos de 130 sobre 80."
+  },
+  {
+   "heading": "Llámenos si",
+   "text": "Su presión pasa de 160 sobre 100 dos días seguidos.\nSe marea al ponerse de pie."
+  },
+  {
+   "heading": "Llame al 911 si",
+   "text": "Pasa de 180 sobre 120 y tiene dolor de pecho, mucho dolor de cabeza o no ve bien.\nSe le cae un lado de la cara o tiene débil un lado del cuerpo."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "messy": [
+  "shorthand",
+  "an old diagnosis that is wrong"
+ ],
+ "fits": [
+  {
+   "handout": "copd",
+   "at": [
+    "COPD exacerbation"
+   ]
+  },
+  {
+   "handout": "high-blood-pressure",
+   "at": [
+    "#HTN: above goal"
+   ]
+  },
+  {
+   "handout": "starting-blood-thinner",
+   "at": [
+    "Start Eliquis 5 bid tonight"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "asthma",
+   "why": "The lung test says that it is not asthma"
+  },
+  {
+   "handout": "stopping-blood-thinner",
+   "why": "No procedure is coming up"
+  },
+  {
+   "handout": "low-back-pain",
+   "why": "It was in 2014 and is over"
+  },
+  {
+   "handout": "viral-sore-throat",
+   "why": "No sore throat"
+  },
+  {
+   "handout": "type-2-diabetes",
+   "why": "No DM"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "starting-blood-thinner",
+   "serious": true,
+   "note": "Cont ASA 81 until 3/2027 d/t the stent",
+   "handoutText": "Do not take aspirin, ibuprofen or naproxen",
+   "why": "He must go on with aspirin because of the stent"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Atrial fibrillation",
+   "at": "EKG: AF w/ RVR, new"
+  }
+ ]
+}

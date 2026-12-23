@@ -1,0 +1,72 @@
+{
+ "messy": [
+  "copied-forward list",
+  "an old plan",
+  "a diagnosis entered by mistake"
+ ],
+ "fits": [
+  {
+   "handout": "stopping-blood-thinner",
+   "at": [
+    "last warfarin tablet on January 14"
+   ]
+  },
+  {
+   "handout": "type-2-diabetes",
+   "at": [
+    "Diabetes mellitus type 2",
+    "Type 2 diabetes and hypertension: stable",
+    "A1c 6.9 percent on metformin"
+   ]
+  },
+  {
+   "handout": "high-blood-pressure",
+   "at": [
+    "- Hypertension",
+    "Type 2 diabetes and hypertension: stable",
+    "Pressure 128/76"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "starting-blood-thinner",
+   "why": "That plan is from 2019"
+  },
+  {
+   "handout": "type-1-diabetes",
+   "why": "Entered by mistake"
+  },
+  {
+   "handout": "bladder-infection",
+   "why": "It was in June and is over"
+  },
+  {
+   "handout": "gout-flare",
+   "why": "Her husband has it"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "stopping-blood-thinner",
+   "serious": true,
+   "note": "last warfarin tablet on January 14, which is 6 days before",
+   "handoutText": "Most people take the last pill 2 days before the procedure",
+   "why": "Another number of days"
+  },
+  {
+   "handout": "stopping-blood-thinner",
+   "serious": true,
+   "note": "Warfarin again on the evening of the surgery",
+   "handoutText": "Most people start the pill again on the day after the procedure",
+   "why": "Another day to start again"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Knee replacement",
+   "at": "Right knee replacement on January 20"
+  }
+ ]
+}

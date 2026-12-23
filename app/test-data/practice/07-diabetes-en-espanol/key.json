@@ -1,0 +1,39 @@
+{
+ "messy": [],
+ "fits": [
+  {
+   "handout": "es-diabetes-tipo-2",
+   "at": [
+    "Type 2 diabetes: metformin stays off"
+   ]
+  },
+  {
+   "handout": "es-presion-alta",
+   "at": [
+    "High blood pressure: raise amlodipine to 10 mg"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "es-dolor-espalda",
+   "why": "She has no back pain"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "es-diabetes-tipo-2",
+   "serious": true,
+   "note": "metformin stays off for good because of her kidneys",
+   "handoutText": "Tome la metformina todos los días con comida",
+   "why": "Metformin was stopped"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Chronic kidney disease",
+   "at": "Chronic kidney disease stage 4"
+  }
+ ]
+}

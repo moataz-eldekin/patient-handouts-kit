@@ -1,0 +1,61 @@
+{
+ "messy": [
+  "pulled-forward text",
+  "old problems",
+  "family history",
+  "two and more problems at once"
+ ],
+ "fits": [
+  {
+   "handout": "migraine",
+   "at": [
+    "Migraine without aura"
+   ]
+  },
+  {
+   "handout": "asthma",
+   "at": [
+    "Asthma, not controlled"
+   ]
+  },
+  {
+   "handout": "low-thyroid",
+   "at": [
+    "Hypothyroid: TSH 2.1 on levothyroxine 88 mcg"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "concussion",
+   "why": "It was last year, and she was cleared"
+  },
+  {
+   "handout": "type-2-diabetes",
+   "why": "It was only in the pregnancy, and it is over"
+  },
+  {
+   "handout": "low-iron",
+   "why": "It was in 2024. The iron is normal now"
+  },
+  {
+   "handout": "copd",
+   "why": "Her father has it"
+  },
+  {
+   "handout": "viral-sore-throat",
+   "why": "That was her son"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "migraine",
+   "serious": true,
+   "note": "cardiology says no triptans of any kind",
+   "handoutText": "Many people take a triptan, such as sumatriptan",
+   "why": "A triptan is not safe with coronary spasm"
+  }
+ ],
+ "missing": []
+}

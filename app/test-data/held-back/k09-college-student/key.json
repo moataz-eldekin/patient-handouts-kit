@@ -1,0 +1,44 @@
+{
+ "messy": [],
+ "fits": [
+  {
+   "handout": "type-1-diabetes",
+   "at": [
+    "Type 1 diabetes. She gives herself glargine"
+   ]
+  },
+  {
+   "handout": "bladder-infection",
+   "at": [
+    "Simple bladder infection"
+   ]
+  },
+  {
+   "handout": "migraine",
+   "at": [
+    "Neurology called it migraine with aura"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "type-2-diabetes",
+   "why": "Urgent care was wrong"
+  },
+  {
+   "handout": "low-thyroid",
+   "why": "Her mother has it. Her own test is normal"
+  },
+  {
+   "handout": "acid-reflux",
+   "why": "Denied"
+  },
+  {
+   "handout": "kidney-stone",
+   "why": "Never had one"
+  }
+ ],
+ "open": [],
+ "conflicts": [],
+ "missing": []
+}

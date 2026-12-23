@@ -1,0 +1,37 @@
+{
+ "id": "low-back-pain",
+ "title": "Low back pain",
+ "language": "en",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "Low back pain from a muscle or joint",
+ "notFor": [
+  "Back pain after a bad fall or crash",
+  "Back pain with a fever or cancer"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "Most low back pain comes from muscles and joints. It is common.\nMost people feel much better in 2 to 4 weeks.\nYou do not need an X-ray for most back pain."
+  },
+  {
+   "heading": "What helps",
+   "text": "Keep moving. Do not stay in bed for more than a day.\nWalk a little every few hours.\nUse a warm pad for 20 minutes at a time.\nTake ibuprofen, 400 mg up to 3 times a day, with food.\nSleep on your side with a pillow between your knees."
+  },
+  {
+   "heading": "Going back to normal",
+   "text": "Go back to your daily tasks step by step.\nLift with your legs, and keep the load close to your body.\nStart to stretch when the worst pain is over."
+  },
+  {
+   "heading": "Call us if",
+   "text": "The pain is not better after 4 weeks.\nThe pain goes down your leg below the knee.\nYou have a fever or lose weight without trying."
+  },
+  {
+   "heading": "Call 911 or go to the emergency room if",
+   "text": "You cannot hold your urine or stool, or you cannot pass urine.\nYou feel numb between your legs.\nYour leg gets weak."
+  }
+ ]
+}

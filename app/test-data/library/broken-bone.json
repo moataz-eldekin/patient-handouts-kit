@@ -1,0 +1,36 @@
+{
+ "id": "broken-bone",
+ "title": "A broken bone in a cast or splint",
+ "language": "en",
+ "fromMonths": 60,
+ "toYears": null,
+ "topic": "Broken bone (fracture) treated with a cast or splint",
+ "notFor": [
+  "A sprain without a broken bone"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "You have a broken bone. The cast or splint holds it still so that it can heal.\nMost broken bones heal in 6 to 8 weeks."
+  },
+  {
+   "heading": "Care for the cast or splint",
+   "text": "Keep it dry. Cover it with a plastic bag when you wash.\nDo not take it off by yourself.\nDo not push anything inside it to scratch.\nKeep the arm or leg up on a pillow for the first 3 days.\nMove your fingers or toes often.\nIf a leg or foot is broken, do not put weight on it until we tell you."
+  },
+  {
+   "heading": "Pain",
+   "text": "Take acetaminophen for pain. Follow the label.\nPain should get less each day."
+  },
+  {
+   "heading": "Call us if",
+   "text": "The cast gets wet, cracks or feels loose.\nYou smell something bad from the cast.\nYour skin is sore at the edge."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "Your fingers or toes turn blue, white or cold.\nYou cannot move or feel them.\nThe pain gets much worse and medicine does not help."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "migraine",
+ "title": "Migraine",
+ "language": "en",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "Migraine headaches in adults",
+ "notFor": [
+  "A headache after a hit to the head"
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true,
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "A migraine is a strong headache, often on one side. Light and sound can hurt, and you may feel sick to your stomach.\nIt is not a sign of brain damage."
+  },
+  {
+   "heading": "When a migraine starts",
+   "text": "Take your medicine as soon as the pain starts. It works best early.\nMany people take a triptan, such as sumatriptan.\nLie down in a dark, quiet room.\nPut a cold cloth on your head.\nDrink water."
+  },
+  {
+   "heading": "Fewer migraines",
+   "text": "Sleep and eat at the same times each day.\nWrite down each headache and what came before it.\nDo not take headache medicine on more than 2 days a week. Taking it more often can cause more headaches.\nAsk us about medicine that helps to prevent migraines."
+  },
+  {
+   "heading": "Call us if",
+   "text": "You have a migraine on more than 4 days a month.\nYour medicine does not work.\nYour headaches change."
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "You have the worst headache of your life, and it came on fast.\nYou have a headache with a fever and a stiff neck.\nYou are weak on one side, or you cannot speak well."
+  }
+ ]
+}
