@@ -62,7 +62,7 @@ export function HandoutFields({ value, set }: { value: FormValue; set: (v: FormV
             </Field>
             <label className="flex gap-3 text-[14px]">
               <input type="checkbox" className="mt-0.5 h-4 w-4 shrink-0 accent-ink" checked={s.help === true} onChange={(e) => section(i, { help: e.target.checked || undefined })} />
-              <span>Section {i + 1} only says when to call or when to get care. M1 then never shows its lines as a conflict.</span>
+              <span>Section {i + 1} only says when to call or when to get care. The app then never shows its lines as a conflict.</span>
             </label>
           </div>
         ))}

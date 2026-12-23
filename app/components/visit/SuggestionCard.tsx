@@ -119,7 +119,7 @@ export function SuggestionCard({ card: c, visit: v, url, prefix, checked, save, 
       ) : null}
       {c.quiet.length ? (
         <div className="flex flex-col gap-3 rounded-[12px] border border-fog p-4">
-          <p className="text-[14px] text-graphite">{QUIET}. M1 found that they are near each other, but not against each other.</p>
+          <p className="text-[14px] text-graphite">{QUIET}. M1 took them as about the same thing, and not against each other. It can be wrong.</p>
           {c.quiet.map((x) => (
             <SideBySide key={x.handout.n} pair={x} lang={c.content.language} />
           ))}

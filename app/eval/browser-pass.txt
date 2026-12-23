@@ -26,12 +26,16 @@ ok    a draft
 ok    the conflict shows the handout line beside the note line
 ok    "Give it" is off until the extra confirmation
 ok    and the server refuses it without the confirmation
+ok    the strong flag says what it is about
+ok    the problems that M1 found are on the page, with the lines of the note
 ok    "Ready to give" is off
 ok    the whole handout can be read on the card
 ok    the choice shows the name and the reason
 
 4. A handout by hand
 ok    on the page now, not decided
+ok    the card says that its text was not compared with the note
+ok    demo mode has no saved reply for that: it says so, and the card is still not compared
 ok    a Spanish handout is not offered
 ok    and the page says why
 
@@ -50,11 +54,15 @@ ok    clinic, phone, the note and both handouts are printed; version 2 of the ne
 ok    the clinic on every page, and the sample label on every page of the sample
 ok    the printed handout is the approved text, line by line, and nothing else
 ok    no words of M1 or of the note in the packet
+ok    the print command of the browser menu, without a fresh check: no packet on paper
+ok    and the page itself is still there
+ok    Ctrl+P asks the server first, and then prints
 ok    a visit with a ready packet cannot be deleted
 
 6. A change after "Ready to give"
 ok    another clinician cannot see it
 ok    adding a colleague takes it back to draft
+ok    the open packet page checks again before it prints: draft on every page
 ok    the open packet page says draft again
 ok    the earlier packet is kept
 ok    and it says that it is old
@@ -67,6 +75,7 @@ ok    the packet page too, and what the patient got is the same
 ok    the draft says which handout cannot be given any more
 
 7. Two people on one visit
+ok    a quiet note: both texts, no extra confirmation
 ok    the second person is told, and nothing is overwritten
 ok    the page shows the colleague's choice, and the typed reason is not lost
 ok    two notes: both versions are shown, nothing is chosen
@@ -114,13 +123,14 @@ ok    keyboard: the samples
 ok    keyboard: Add
 ok    keyboard: decision 1, the focus stays on the card
 ok    keyboard: decision 2, the focus stays on the card
+ok    keyboard: decision 3, the focus stays on the card
 ok    keyboard: the read box
 ok    keyboard: Ready to give
 ok    keyboard: ready
 ok    the focus can be seen
 ok    no script error on any page
 
-97 checks passed, 0 failed
+107 checks passed, 0 failed
 
 With a made-up Sully on this computer, sections 12 to 14:
 
@@ -138,6 +148,12 @@ ok    a person asks again: the suggestions are there
 ok    while M1 reads, the page says so and stays usable
 ok    typing works while M1 reads
 ok    then the suggestions are back
+ok    the age is changed during the first reading: the page says so when M1 is done
+ok    the server was started again during a reading: the page says so
+ok    and M1 can be asked again at once
+ok    by hand: not compared yet, with a button
+ok    while M1 compares, the card says so and has no decision
+ok    compared: the conflict is on the card
 
 14. A slow, a hanging and a failed save
 ok    slow: the page can be used while it saves
@@ -158,4 +174,4 @@ ok    a new visit whose answer is lost: a message
 ok    adding it again makes no second visit
 ok    no script error on any page
 
-28 checks passed, 0 failed
+34 checks passed, 0 failed

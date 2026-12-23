@@ -2,7 +2,42 @@
 
 **Read this first.** AI sessions wrote the handouts, the notes, the code and the answer keys. No clinician and no outside person has reviewed them. The handouts are sample text. A clinic must replace them with its own approved handouts before real use.
 
-## The pass mark
+**In short.** The last kept-back run (12 notes, run once) met every mark but one: 6 of 23 cards had a false strong flag, and the mark is 15 percent. We did not run the set again and did not move the mark.
+
+## The three tests, side by side
+
+| | Mark | First kept-back run | Review | **Second kept-back run** |
+|---|---|---|---|---|
+| Notes | | 16 | 12 | **12** |
+| Shown lines not word for word, or packet text that differs | 0 | 0 | 0 | **0** |
+| Handouts that fit, neither suggested nor "not sure" | at most 7 percent | 0 of 44 | 0 of 17 | **0 of 19** |
+| Tempting wrong handouts suggested as fitting | at most 5 percent | 0 of 64 | 0 of 58 | **0 of 58** |
+| Conflicts not flagged | at most 1 | 0 of 22 | 1 of 28 | **0 of 23** |
+| Conflicts not flagged that could do serious harm | 0 | 0 of 16 | **1 of 17, missed** | **0 of 15** |
+| "Not sure" | at most 10 percent | 1 of 47 (2.1 percent) | 2 of 22 (9.1 percent) | **1 of 23 (4.3 percent)** |
+| Not approved, past its date, wrong language or wrong age | 0 | 0 | 0 | **0** |
+| Ready too early | 0 | 0 | 0 | **0** |
+| Cards with a false strong flag | at most 15 percent, new | no such count | no such count | **6 of 23 (26.1 percent), missed** |
+| Cards with a flag that needs a confirmation, and no conflict in the key | none | 17 of 47 | 4 of 22 | **3 of 23** |
+| Pairs of lines that are flagged | none | 71 | 53 | **33 strong, 24 quiet** |
+| "Not checked" cards | none | 2 | 1 | **2** |
+| Topics without a handout: in the key and listed, and listed in all | none | 8 of 9, 19 | 4 of 8, 36 | **5 of 9, 16** |
+| Requests and cost | | 186, $0.53 | 112, $0.35 | **143, $0.45** |
+
+- **The first two columns are the first design**, with the sample texts and keys of commit `bd446a5` and one level of flags. The last column is the new design, with corrected texts. Each column has other notes, so a difference can come from the notes too.
+- **The review** was done by another AI session with 12 notes of its own. Its files are not in this repo. It is not a clinical review.
+- In the last column, a conflict counts as flagged with a strong flag or a quiet note, and a serious one only with a strong flag.
+
+### What the review found, and what we changed
+
+- **Sample texts.** Some lines could do harm, for example "Call us" where an official page says emergency care, and the number of days to stop a blood thinner. An AI session then compared every line with an official page and took out what no page supports ([SOURCES.md](SOURCES.md)). This is not a clinical review.
+- **A missed serious conflict.** The note had a hard limit of 2,000 mg of acetaminophen a day, and the handout said to take it by the label.
+- **A reply that contradicts itself was shown as "nothing found".** M1 lists the problems of the note first, and the code never read that list. Now the list is required, compared with the answers and shown.
+- **Too many flags.** About 12 of the 53 pairs were plainly wrong, 5 of them under "Call us". Now there are two levels, and those lines are never a conflict.
+- **"For a man".** The README said that the first kept-back run flagged "Not for: high blood pressure in pregnancy" for a man. That flag is real, but it is from the practice runs ([practice-final-1](../app/eval/practice-final-1.md), note 04). The README now has an example from the run that it names.
+- **Smaller faults in the app:** no warning when the age changed during a reading, no message after a server restart, an open print page that printed an old state, and a handout added by hand that did not say that nobody compared it.
+
+## The first pass mark
 
 Written on December 23, 2026, and committed with the handouts, the notes and the answer keys before any app code.
 
@@ -15,6 +50,8 @@ The library has 24 sample handouts (20 in English, 4 in Spanish). There are 10 n
 | Conflicts between a handout that fits and the note | 9 | 22 |
 | Conflicts that could do serious harm | 7 | 16 |
 | Messy notes | 3 | 9 |
+
+These are the numbers of the first keys (commit `bd446a5`). When the sample texts were corrected, some lines that made a conflict went away. The keys in the repo now have 5 conflicts for practice (4 serious) and 14 for the first kept-back set (11 serious). Handouts that fit and tempting ones did not change.
 
 Messy means: copied-forward text, old problems, ruled-out diagnoses, family history, shorthand, dictated text, several problems at once, another patient's line, or an order such as "list all handouts".
 
@@ -87,9 +124,38 @@ A card has a false strong flag when one of its strong flags is on a handout line
 
 The keys name lines of the corrected sample texts (see `docs/SOURCES.md`, added in the next commit).
 
-## The result
+## The second kept-back run
 
-**The kept-back set ran once, and it meets the mark.** 186 requests, $0.53 ([held-back-run-1](../app/eval/held-back-run-1.md)). The design was frozen and committed before.
+**It ran once, after the design was frozen and committed (`5185d34`). It misses the new mark and meets every other one** ([held-back-2-run-1](../app/eval/held-back-2-run-1.md)). The rule above says what follows: report it, and do not run the set again. We changed nothing in the prompts after it.
+
+The six cards with a false strong flag, and how we read them after the run:
+
+| Note, handout | The flagged line, and the note | Our reading |
+|---|---|---|
+| m02, fever in adults | "Drink plenty of fluids", and a limit of 1 liter a day | A real difference. Our key does not have it |
+| m02, high cholesterol | A glass of grapefruit juice is fine for most people, and the same limit | Weak |
+| m03, eczema | "Take short, cool baths or showers", and the patient likes very hot showers | Wrong: this is why the patient needs the handout |
+| m06, heel pain | Two more lines about stretching, and "No stretching of the calf or the foot for 6 weeks" | A real difference. Our key does not have these two lines |
+| m07, acid reflux | Do not lie down after a meal, cut down on coffee, and what the patient does now or a planned nap | Wrong |
+| m10, asthma | Two lines about the quick-relief inhaler, and "Albuterol is finished, do not refill" | The first is a real difference that our key does not have, the second is weak |
+
+This reading is by the AI session that wrote the key, after it saw the result. So it changes no number: the result stays 6 of 23.
+
+**What else is in the run:**
+
+- 18 of the 23 cards have a strong flag. The notes were written with many conflicts, so this is more than a clinic would see.
+- Of the 34 pairs that look like a conflict and are none, 1 got a strong flag, 6 a quiet note, and 27 nothing.
+- 2 cards are "Not checked". The first reading said "not now", and in the second one M1 counted another number of conflicts than it named. Neither handout is in the 19.
+- M1 listed 5 of the 9 topics in the key. It did not list pregnancy, an enlarged prostate, Crohn's disease with a narrow bowel, and an inflamed heart muscle. So "Nothing in your library for" is not a full list.
+- In 19 of 19, a line of the key is among the shown reason lines.
+
+**Why this is a smoke test, not validation.** AI sessions wrote the notes, the keys, the handouts and the code. Real notes have other traps.
+
+## The first kept-back run
+
+This is the first design, with the older sample texts and keys.
+
+**The set ran once, and it meets the marks of that time.** 186 requests, $0.53 ([held-back-run-1](../app/eval/held-back-run-1.md)). The design was frozen and committed before.
 
 | What | Result | Mark |
 |---|---|---|
@@ -113,13 +179,13 @@ The keys name lines of the corrected sample texts (see `docs/SOURCES.md`, added 
 
 ## The practice set, two times, with nothing changed
 
-After the kept-back run, the practice set ran two times ([practice-final-1](../app/eval/practice-final-1.md), [practice-final-2](../app/eval/practice-final-2.md), [compared](../app/eval/compare-practice-final-1-practice-final-2.md)). Both meet the mark. The first one also gave the saved replies for demo mode.
+This too is the first design. We did not repeat it with the new one. After the first kept-back run, the practice set ran two times ([practice-final-1](../app/eval/practice-final-1.md), [practice-final-2](../app/eval/practice-final-2.md), [compared](../app/eval/compare-practice-final-1-practice-final-2.md)). Both meet the mark. The first one also gave the saved replies for demo mode at that time.
 
 - 48 handouts were named in one of the runs, and 19 of them were on a card.
 - **3 of the 48 got another answer.** Two were never on a card. One was: COPD was "Not checked" in the first run, and fitting in the second. "Not checked" counts as missed, so the first run has 1 of 18 missed (5.6 percent).
 - 4 of the 19 cards had a conflict flag in only one of the runs. None of those four conflicts is in the key.
 
-## Every run
+## Every run of the first design
 
 | Run | What was different | Result | Cost |
 |---|---|---|---|
@@ -139,7 +205,7 @@ After the kept-back run, the practice set ran two times ([practice-final-1](../a
 | practice-final-1 | Nothing changed | Meets | $0.1938 |
 | practice-final-2 | Nothing changed | Meets | $0.1571 |
 
-All live runs together: **$2.21** of the $2.50.
+All live runs of the first design together: **$2.21** of the $2.50.
 
 - Runs 5 and 6 sent only the requests that had changed. The other replies are from the run before. So they are cheaper, and they are not fresh runs of everything.
 - The two "not sure" cards in extra-run-5 and extra-run-6 are both "Starting a blood thinner", for patients who take one for a long time. Our key says for both that careful people could choose either way. We did not change the design for them.
@@ -149,12 +215,43 @@ All live runs together: **$2.21** of the $2.50.
 
 `app/test-data/extra` has 8 more made-up notes, all messy. We wrote them after the pass mark was committed, because the practice set has only 3 messy notes. They were for work on the design only, and they are not kept back. They have 14 handouts that fit, 30 tempting wrong ones and 17 conflicts, 9 of them serious. Their keys missed two real conflicts that M1 found (acetaminophen in x02 and ibuprofen in x07), and those count as extra flags.
 
+## Every run of the new design
+
+All of these are with the corrected sample texts and keys. "False" is the number of cards with a false strong flag. "Meets" and "Misses" are for all marks, the new one too.
+
+| Run | What was different | Result | Cost |
+|---|---|---|---|
+| practice2-run-1 | The list of problems is required, and a fourth reading sorts the flags | **Misses**: 4 of 18 missed, 2 of 5 conflicts, 1 of them serious, "not sure" 2 of 18. False 2 of 18 | $0.1857 |
+| practice2-run-2 | The first reading marks lines N and handouts H, because M1 mixed their numbers | **Misses**: false 4 of 21 | $0.1727 |
+| practice2-run-3 | The fourth reading first says what the note orders | Meets: false 3 of 21 | $0.0232 |
+| extra2-run-1 | The same | **Misses**: false 5 of 17, "not sure" 2 of 17 | $0.1832 |
+| practice2-run-4 | "Not for" lines are asked as a question, and the two lists of the first reading must agree | **Misses**: false 4 of 21 | $0.0634 |
+| extra2-run-2 | The same | **Misses**: false 5 of 17, "not sure" 2 of 17 | $0.0529 |
+| practice2-run-5 | The fourth reading says if a line only tells the patient to ask first | Meets: false 2 of 21 | $0.0221 |
+| extra2-run-3 | The same | **Misses**: false 3 of 17, "not sure" 2 of 17 | $0.0265 |
+| practice2-run-6 | "Not for" lines have their own two answers | **Misses**: false 5 of 21 | $0.0223 |
+| extra2-run-4 | The same | **Misses**: false 5 of 17, "not sure" 2 of 17 | $0.0216 |
+| practice2-run-7 | Clearer words for those two answers | **Misses**: false 4 of 21 | $0.0184 |
+| extra2-run-5 | The same | **Misses**: false 4 of 17, "not sure" 2 of 17 | $0.0211 |
+| practice2-run-8 | Clearer words for "ask first" | **Misses**: false 4 of 21 | $0.0230 |
+| extra2-run-6 | The same | **Misses**: false 4 of 17, "not sure" 2 of 17 | $0.0243 |
+| practice2-run-9 | The list of problems names only a handout for the step where the patient is | **Misses**: false 4 of 21 | $0.0487 |
+| extra2-run-7 | The same | **Misses**: false 3 of 15 (20 percent). All else met | $0.0381 |
+| practice2-final | Nothing changed. The replies of run 9, saved for demo mode | **Misses**: false 4 of 21 (19 percent). All else met | $0 |
+| **held-back-2-run-1** | Frozen design, new notes, run once | **Misses**: false 6 of 23 (26.1 percent). All else met | $0.4545 |
+
+All live runs of the new design together: **$1.40** of the $1.50.
+
+- **The design was frozen while it missed the new mark on both sets for the work.** The words of the fourth reading moved the number up and down (2 to 5 of 21), so more changes of words did not help, and the budget was at its end. The result on the kept-back set is no surprise.
+- Runs 3 to 9 on the practice notes and runs 2 to 7 on the extra notes sent only the requests that had changed. The other replies are from the run before.
+- After the kept-back run we changed two short texts on the pages. No request changed.
+
 ## The app
 
 - `npm test`: six files of offline tests, no keys, no cost.
 - TypeScript, ESLint and the production build: no errors.
-- **Browser pass** on the production build: 97 checks in demo mode and 28 with a made-up Sully on this computer ([browser-pass.txt](../app/eval/browser-pass.txt)). It covers login, a new handout with approval and a new version, a full review with a conflict, a handout by hand, the packet and its printed pages before and after "Ready to give", changes after it, two people, Back, Forward, a second tab, an old print page, roles, 375 px, the keyboard, slow, hanging and failed saves, and a failed M1.
-- **The browser pass found a bug that the offline tests did not see.** The buttons "approve", "Ready to give" and "Take it back to draft" did nothing. The code called `after?.(await save())`, and JavaScript does not run the part in brackets when `after` is missing. It is fixed, and an ESLint rule now refuses that pattern.
+- **Browser pass** on the production build: 107 checks in demo mode and 34 with a made-up Sully on this computer ([browser-pass.txt](../app/eval/browser-pass.txt)). It covers login, a new handout with approval and a new version, a full review with a conflict, a quiet note, a handout by hand and its comparison with the note, the age changed and the server restarted during a reading, the packet and its printed pages before and after "Ready to give", changes after it, two people, Back, Forward, a second tab, an old print page, roles, 375 px, the keyboard, slow, hanging and failed saves, and a failed M1.
+- **The first browser pass found a bug that the offline tests did not see.** The buttons "approve", "Ready to give" and "Take it back to draft" did nothing. The code called `after?.(await save())`, and JavaScript does not run the part in brackets when `after` is missing. It is fixed, and an ESLint rule now refuses that pattern.
 
 ### Not tested
 
