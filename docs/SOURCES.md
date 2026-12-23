@@ -2,7 +2,7 @@
 
 An AI session compared every line of every sample handout with an official page (CDC, NIH, MedlinePlus of the National Library of Medicine), and took out what no page supports. **This is not a clinical review.** No clinician has read the handouts. A clinic must use its own approved handouts.
 
-822 lines, 110 pages.
+829 lines, 110 pages.
 
 How to read the tables:
 
@@ -139,11 +139,11 @@ How to read the tables:
 | Call us if: The cast cracks, gets soft, or feels too tight or too loose. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
 | Call us if: It smells bad, or you have a fever or chills. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
 | Call us if: Your skin itches, burns or hurts under it. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
-| Go to the emergency room if: Your fingers or toes turn blue, pale, white or black. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
-| Go to the emergency room if: They are numb or tingle, or it is hard to move them. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
-| Go to the emergency room if: The pain does not go away with medicine. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
-| Go to the emergency room if: You have chest pain, trouble breathing, or a cough that starts suddenly. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
-| Go to the emergency room if: You took too much acetaminophen, even if you feel fine. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
+| Call 911 or go to the emergency room if: Your fingers or toes turn blue, pale, white or black. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
+| Call 911 or go to the emergency room if: They are numb or tingle, or it is hard to move them. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
+| Call 911 or go to the emergency room if: The pain does not go away with medicine. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
+| Call 911 or go to the emergency room if: You have chest pain, trouble breathing, or a cough that starts suddenly. | [MedlinePlus: Closed reduction of a fractured bone - aftercare](https://medlineplus.gov/ency/patientinstructions/000522.htm) |
+| Call 911 or go to the emergency room if: You took too much acetaminophen, even if you feel fine. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 
 ### Living with COPD (`copd`)
 
@@ -162,9 +162,9 @@ How to read the tables:
 | Eat small meals more often. | [MedlinePlus: Chronic obstructive pulmonary disease - adults - discharge](https://medlineplus.gov/ency/patientinstructions/000009.htm) |
 | Do not use sleeping pills from the store. They can make it harder to breathe. | [MedlinePlus: Day to day with COPD](https://medlineplus.gov/ency/patientinstructions/000697.htm) |
 | Call us if: You cough up more mucus, or it turns dark. | [MedlinePlus: Day to day with COPD](https://medlineplus.gov/ency/patientinstructions/000697.htm) |
-| Call us if: It gets harder to breathe, or you breathe faster than before. | [MedlinePlus: Day to day with COPD](https://medlineplus.gov/ency/patientinstructions/000697.htm) |
 | Call us if: You have a fever. | [MedlinePlus: Day to day with COPD](https://medlineplus.gov/ency/patientinstructions/000697.htm) |
 | Call us if: Your ankles swell. | [MedlinePlus: COPD flare-ups](https://medlineplus.gov/ency/patientinstructions/000698.htm) |
+| Call us right away if: It gets harder to breathe, or you breathe faster than before. | [MedlinePlus: Day to day with COPD](https://medlineplus.gov/ency/patientinstructions/000697.htm) |
 | Call 911 if: You are suddenly much more short of breath, or you cannot finish a sentence. | [MedlinePlus: Chronic obstructive pulmonary disease (COPD)](https://medlineplus.gov/ency/article/000091.htm); [MedlinePlus: COPD flare-ups](https://medlineplus.gov/ency/patientinstructions/000698.htm) |
 | Call 911 if: You have chest pain. | [MedlinePlus: COPD flare-ups](https://medlineplus.gov/ency/patientinstructions/000698.htm); [MedlinePlus: Heart attack](https://medlineplus.gov/ency/article/000195.htm) |
 | Call 911 if: Your lips or nails look blue. | [MedlinePlus: Day to day with COPD](https://medlineplus.gov/ency/patientinstructions/000697.htm); [MedlinePlus: Asthma](https://medlineplus.gov/ency/article/000141.htm) |
@@ -191,11 +191,11 @@ How to read the tables:
 | Call us if: Your child does not hear well. | [CDC: Ear Infection Basics](https://www.cdc.gov/ear-infection/about/index.html) |
 | Get care right away if: Your child is under 6 months old and has a fever. | [MedlinePlus: Ear infections in children - acute](https://medlineplus.gov/ency/article/000638.htm) |
 | Get care right away if: The skin behind or around the ear is swollen. | [MedlinePlus: Ear infections in children - acute](https://medlineplus.gov/ency/article/000638.htm) |
-| Get care right away if: Your child has a very bad headache or is dizzy. | [MedlinePlus: Ear infections in children - acute](https://medlineplus.gov/ency/article/000638.htm) |
+| Get care right away if: Your child is dizzy. | [MedlinePlus: Ear infections in children - acute](https://medlineplus.gov/ency/article/000638.htm) |
 | Get care right away if: The muscles of the face twitch. | [MedlinePlus: Ear infections in children - acute](https://medlineplus.gov/ency/article/000638.htm) |
-| Get care right away if: Your child has a stiff neck. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
-| Get care right away if: Your child is very hard to wake up. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
 | Get care right away if: Your child got too much acetaminophen, even if your child seems fine. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
+| Call 911 if: Your child is very hard to wake up. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Call 911 if: Your child has a stiff neck or a very bad headache. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
 
 ### Diabetes tipo 2: lo básico (`es-diabetes-tipo-2`)
 
@@ -214,7 +214,7 @@ How to read the tables:
 | Hágase un examen de los ojos cada año. | [MedlinePlus: Type 2 diabetes](https://medlineplus.gov/ency/article/000313.htm) |
 | Primero tome 15 gramos de azúcar rápida, como 4 tabletas de glucosa o media taza de jugo. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
 | Mida otra vez después de 15 minutos. Tome 15 gramos más si sigue por debajo de 70. | [CDC: Treatment of Low Blood Sugar](https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html) |
-| No maneje mientras esté baja. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
+| No maneje mientras su azúcar esté por debajo de 70. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
 | Después llámenos, para revisar su medicina. | [MedlinePlus: Low blood sugar - self-care](https://medlineplus.gov/ency/patientinstructions/000085.htm) |
 | Llámenos de inmediato si: Su azúcar pasa de 240 por más de 1 día. | [MedlinePlus: Diabetes - when you are sick](https://medlineplus.gov/ency/patientinstructions/000079.htm) |
 | Llámenos de inmediato si: Vomita, o toma mucho menos líquido que siempre. Tal vez tenga que dejar la metformina por un tiempo. | [MedlinePlus: Metformin](https://medlineplus.gov/druginfo/meds/a696005.html) |
@@ -526,7 +526,7 @@ How to read the tables:
 | Call us right away if: There is blood in your stool. | [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm) |
 | Call us right away if: The diarrhea lasts for more than a few days. | [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm) |
 | Call 911 if: You are confused, have a seizure or pass out. | [MedlinePlus: Dehydration](https://medlineplus.gov/ency/article/000982.htm) |
-| Call 911 if: You lost a lot of fluid, and you have a fever over 102 F, a very fast pulse or fast breathing. | [MedlinePlus: Dehydration](https://medlineplus.gov/ency/article/000982.htm) |
+| Call 911 if: You throw up or have diarrhea, and you have a fever over 102 F, a very fast pulse or fast breathing. | [MedlinePlus: Dehydration](https://medlineplus.gov/ency/article/000982.htm) |
 | Call 911 if: You drink, and you still get worse. | [MedlinePlus: Dehydration](https://medlineplus.gov/ency/article/000982.htm) |
 | Call 911 if: You throw up blood or something that looks like coffee grounds, or your stool is black like tar. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm) |
 
@@ -573,13 +573,16 @@ How to read the tables:
 | Get a new toothbrush after 2 or 3 days. | [MedlinePlus: Strep throat](https://medlineplus.gov/ency/article/000639.htm) |
 | Do not share cups or forks. | [CDC: About Strep Throat](https://www.cdc.gov/group-a-strep/about/strep-throat.html) |
 | Call us if: You do not feel better 1 to 2 days after you start the antibiotic. | [MedlinePlus: Strep throat](https://medlineplus.gov/ency/article/000639.htm) |
-| Call us if: You get a rash, or your joints swell and hurt. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
 | Call us if: You see blood when you spit. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
 | Call us if: A small child drools a lot, or a child drinks very little. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
+| Call us right away if: You get a rash. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
+| Call us right away if: Your joints swell and hurt. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
 | Call 911 if: You have trouble breathing, or you cannot swallow. | [MedlinePlus: Pharyngitis - viral](https://medlineplus.gov/ency/article/001392.htm); [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
 | Call 911 if: You have chest pain or weakness on one side, or your speech is not clear. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Call 911 if: You took too much acetaminophen, even if you feel fine. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 | Call 911 if: Your face or tongue swells. | [MedlinePlus: Anaphylaxis](https://medlineplus.gov/ency/article/000844.htm) |
+| Call 911 if: A child has a fever and a new rash or bruises. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Call 911 if: You throw up blood, or your stool is black like tar. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm); [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 
 ### Type 1 diabetes: the basics (`type-1-diabetes`)
 
@@ -661,14 +664,17 @@ How to read the tables:
 | Wash your hands often. | [MedlinePlus: Pharyngitis - viral](https://medlineplus.gov/ency/article/001392.htm) |
 | Do not share cups or forks. | [MedlinePlus: Pharyngitis - viral](https://medlineplus.gov/ency/article/001392.htm) |
 | Call us if: The sore throat does not get better after several days. | [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
-| Call us if: You have a high fever or a rash. | [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
 | Call us if: You see blood when you spit. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
 | Call us if: A small child drools a lot, or a child drinks very little. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
 | Call us if: Your joints swell and hurt. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html) |
+| Call us right away if: You get a rash. | [CDC: Sore Throat Basics](https://www.cdc.gov/sore-throat/about/index.html); [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
+| Call us right away if: You have a high fever. | [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
 | Call 911 if: You have trouble breathing. | [MedlinePlus: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm) |
 | Call 911 if: You have chest pain or weakness on one side, or your speech is not clear. | [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 | Call 911 if: You took too much acetaminophen, even if you feel fine. | [MedlinePlus: Acetaminophen](https://medlineplus.gov/druginfo/meds/a681004.html) |
 | Call 911 if: It is so hard to swallow that you cannot drink. | [MedlinePlus: Pharyngitis - viral](https://medlineplus.gov/ency/article/001392.htm) |
+| Call 911 if: A child has a fever and a new rash or bruises. | [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
+| Call 911 if: You throw up blood, or your stool is black like tar. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm); [MedlinePlus: Ibuprofen](https://medlineplus.gov/druginfo/meds/a682159.html) |
 
 ## The first kept-back library (6)
 
@@ -692,11 +698,12 @@ How to read the tables:
 | Do not play sports until we have checked you. | [MedlinePlus: Concussion in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000126.htm) |
 | Call us if: You are not better after 2 to 3 weeks. | [MedlinePlus: Concussion in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000126.htm) |
 | Call us if: You feel very sad or worried, or you do not sleep well. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
-| Call us right away if: You have a fever, a stiff neck or double vision. | [MedlinePlus: Concussion in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000126.htm) |
+| Call us right away if: You have a fever or double vision. | [MedlinePlus: Concussion in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000126.htm) |
 | Call 911 if: The headache gets worse and does not go away. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
 | Call 911 if: You throw up again and again. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
 | Call 911 if: You pass out, have a seizure, or are very hard to wake up. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
 | Call 911 if: One pupil is bigger than the other. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
+| Call 911 if: You have a stiff neck. | [MedlinePlus: Concussion in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000126.htm); [MedlinePlus: When your baby or infant has a fever](https://medlineplus.gov/ency/patientinstructions/000319.htm) |
 | Call 911 if: Fluid or blood comes out of your nose or ears. | [MedlinePlus: Concussion in adults - discharge](https://medlineplus.gov/ency/patientinstructions/000126.htm) |
 | Call 911 if: You are weak or numb, lose your balance, or your speech is not clear. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
 | Call 911 if: You are confused or restless, do not know people or places, or act in a strange way. | [CDC: Signs and Symptoms of Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) |
@@ -845,7 +852,7 @@ How to read the tables:
 | Call us if: You have had no stool for 3 days. | [MedlinePlus: Constipation - self-care](https://medlineplus.gov/ency/patientinstructions/000120.htm) |
 | Call us if: Your belly is swollen or hurts. | [MedlinePlus: Constipation - self-care](https://medlineplus.gov/ency/patientinstructions/000120.htm) |
 | Call us if: You feel sick or throw up. | [MedlinePlus: Constipation - self-care](https://medlineplus.gov/ency/patientinstructions/000120.htm) |
-| Call us if: You see blood in your stool. | [MedlinePlus: Constipation - self-care](https://medlineplus.gov/ency/patientinstructions/000120.htm) |
+| Call us right away if: You see blood in your stool. | [MedlinePlus: Constipation - self-care](https://medlineplus.gov/ency/patientinstructions/000120.htm); [MedlinePlus: Viral gastroenteritis (stomach flu)](https://medlineplus.gov/ency/article/000252.htm) |
 | Call 911 if: Your stool is black like tar, or you throw up blood. | [MedlinePlus: Heartburn](https://medlineplus.gov/ency/article/003114.htm) |
 
 ### Living with eczema (`eczema`)
@@ -1064,8 +1071,8 @@ A second AI session found lines that put an emergency sign too low. So on Decemb
 | Living with asthma (`asthma`) | Under "Call us", and now "right away": more medicine than the plan says, getting worse. New: short of breath while talking, peak flow of 50 to 80 percent, a fast heartbeat after the inhaler. New under 911: short of breath at rest, very bad chest pain, fast pulse, great fear, hunching over, peak flow under 50 percent. |
 | Bladder infection in women (`bladder-infection`) | Nothing. The pages list fever, chills, back or side pain and vomiting as "right away", and the text has them there. |
 | A broken bone in a cast or splint (`broken-bone`) | White skin, tingling, and a cough that starts suddenly. Too much acetaminophen. |
-| Living with COPD (`copd`) | Nothing under 911: the page has a fast increase in shortness of breath, and the text has it. Two signs that a page has under "contact your provider" are now under 911, because other pages have them there: chest pain, and no full sentences. |
-| Ear infection in children (`ear-infection-children`) | A fever in a child under 6 months ("right away"). Swelling around the ear and twitching of the face, which the page has under "contact your provider". Too much acetaminophen. |
+| Living with COPD (`copd`) | Nothing under 911: the page has a fast increase in shortness of breath, and the text has it. Harder or faster breathing was under "Call us", and is now "right away", as for pneumonia. Two signs that a page has under "contact your provider" are now under 911, because other pages have them there: chest pain, and no full sentences. |
+| Ear infection in children (`ear-infection-children`) | A fever in a child under 6 months ("right away"). Swelling around the ear and twitching of the face, which the page has under "contact your provider". Too much acetaminophen. Hard to wake up, a stiff neck and a very bad headache were lower than 911, where the page about fever has them. |
 | Diabetes tipo 2: lo básico (`es-diabetes-tipo-2`) | The same as in the English text. |
 | Dolor en la parte baja de la espalda (`es-dolor-espalda`) | The same as in the English text. |
 | Fiebre en niños (`es-fiebre-ninos`) | The same as in the English text. |
@@ -1079,17 +1086,17 @@ A second AI session found lines that put an emergency sign too low. So on Decemb
 | Care for your stitches (`stitches`) | Black edges of the cut ("right away"). Too much acetaminophen. |
 | Vomiting and diarrhea from a virus (`stomach-virus`) | Seizure, fever over 102 F, fast pulse or breathing, worse in spite of drinking (Dehydration). The signs of fluid loss were under "Call us", and one page says "right away". |
 | Stopping your blood thinner before a procedure (`stopping-blood-thinner`) | Weak or numb legs, or no control of urine or stool, after a shot or tube in the back. Blood in vomit, red or black stool. |
-| Strep throat (`strep-throat`) | Nothing in the pages about strep. From the pages about the medicines: the emergency signs of ibuprofen, and too much acetaminophen. The CDC page also lists swollen joints, blood when spitting, and drooling, without a time. They are now under "Call us". |
+| Strep throat (`strep-throat`) | Nothing in the pages about strep. From the pages about the medicines: the emergency signs of ibuprofen, and too much acetaminophen. The CDC page also lists swollen joints, blood when spitting, and drooling, without a time. A rash and swollen joints are now "right away", the other two are under "Call us". From the page about fever in children: a fever with a new rash is 911. |
 | Type 1 diabetes: the basics (`type-1-diabetes`) | Chest pain, a seizure, red and painful skin that spreads, a call after glucagon, blood sugar that stays below 60, and the same signs on sick days as for type 2. |
 | Type 2 diabetes: the basics (`type-2-diabetes`) | Cannot keep food or drinks down. Low blood sugar that does not get better, or stays below 60. Fainting, a seizure. Breath that smells like fruit. Red, painful skin that spreads. On sick days: 5 pounds lost, vomiting or bad diarrhea for more than 6 hours, a fever over 101 F for 24 hours. |
-| Sore throat from a virus (`viral-sore-throat`) | The same as for strep throat. |
+| Sore throat from a virus (`viral-sore-throat`) | The same as for strep throat, but swollen joints stay under "Call us" (see the list below). A high fever is now "right away". |
 | Concussion: care at home (`concussion`) | One pupil bigger, passing out, loss of balance, restless, does not know people or places (CDC). Fluid or blood from the nose or ears, fever, stiff neck and double vision (MedlinePlus, "contact your provider sooner"). Too much acetaminophen. |
 | Vivir con asma (`es-asma`) | The same as in the English text. |
 | Gout flare (`gout-flare`) | Nothing about gout. New: the emergency signs of the ibuprofen page. |
 | Passing a kidney stone at home (`kidney-stone`) | The page of NIDDK says "right away" for all signs, and three of them were under "Call us". New: cannot pass urine. Any vomiting, not only when drinks do not stay down. The emergency signs of the ibuprofen page. |
 | Iron pills for low iron (`low-iron`) | Nothing. Black and sticky stool, red streaks and belly pain are "right away" on the page and in the text. For a child who swallows iron, the page and the text name poison control. |
 | Low thyroid: taking levothyroxine (`low-thyroid`) | A fast heartbeat, restless, sweating: under "Call us", and now "right away". New: hives, swelling. |
-| Constipation (`constipation`) | Nothing. The pages have no part for 911. Black stool and blood in vomit are from the page about heartburn. |
+| Constipation (`constipation`) | Nothing. The pages have no part for 911. Blood in the stool was under "Call us", and is now "right away", as for a stomach virus. Black stool and blood in vomit are from the page about heartburn. |
 | Living with eczema (`eczema`) | Nothing. The pages have no part for 911. |
 | Colesterol alto (`es-colesterol`) | The same as in the English text. |
 | Hay fever (`hay-fever`) | A fast heartbeat or feeling dizzy after a decongestant ("immediately" on the page about pseudoephedrine). |
@@ -1100,3 +1107,22 @@ A second AI session found lines that put an emergency sign too low. So on Decemb
 | Pneumonia: getting well at home (`pneumonia`) | The page says "contact your provider or call 911" for all signs. The text now puts trouble breathing, sleepy or confused, and blue lips or fingertips under 911, and the others under "right away". New: must lean forward to breathe, more headaches. |
 | Your blood pressure log (`blood-pressure-log`) | No medical signs in this text. |
 | Sore throat: what to do at home (`old-sore-throat`) | This text can never be shown. It has no emergency part. |
+
+## The same sign, the same level
+
+We also compared all handouts with each other, with a script and by eye: chest pain, trouble breathing, a stiff neck, a rash with a fever in a child, blood in vomit or black stool, confusion, hard to wake up, and blue lips. Where a handout names one of these signs, it is under 911 or the emergency room. These differences stay:
+
+| Sign | Where it is lower | Why |
+|---|---|---|
+| Chest pain | Pneumonia: "Your chest hurts when you take a deep breath" is "right away" | The page about pneumonia lists this pain as a sign of the illness. Trouble breathing is 911 there too |
+| Chest pain | Asthma, in both languages: only "very bad" chest pain is named, under 911 | These are the words of the page |
+| Trouble breathing | Asthma, in both languages: short of breath when talking is "right away". Hardly able to talk or walk is 911 | The page has these two levels |
+| Trouble breathing | COPD: harder or faster breathing is "right away". Suddenly much more short of breath is 911 | The pages have two levels, and people with COPD are often short of breath |
+| Trouble breathing | Pneumonia: faster breathing is "right away". Harder breathing is 911 | One page has both together, as "contact your provider or call 911" |
+| Trouble breathing | Hay fever: "You wheeze or cough more" is under "Call us". Trouble breathing is 911 | The page says to contact the provider |
+| Rash | Fever in adults: a new rash or bruises are "right away" | The page about fever has them at 911 for children only |
+| Rash | Strep throat and sore throat from a virus: a rash without a fever is "right away". For a child with a fever it is 911 | The pages about sore throat give no 911 for a rash |
+| Black stool | Low iron: "black and sticky like tar" is "right away" | Iron pills make the stool black, and the page about iron says to talk to the provider right away |
+| Blood that comes up | Pneumonia: coughing up blood is "right away". Strep throat and sore throat from a virus: blood when spitting is under "Call us". With a blood thinner, coughing up blood is 911 | The levels of the pages. A blood thinner makes bleeding worse |
+| Hard to wake up | Fever in children, in both languages: not more alert when the fever comes down is "right away". Very hard to wake up is 911 | The page has these two levels |
+| Swollen joints | Sore throat from a virus: under "Call us". Strep throat: "right away" | The page gives no time. Strep can lead to rheumatic fever |

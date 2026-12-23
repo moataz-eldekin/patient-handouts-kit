@@ -26,12 +26,17 @@
   },
   {
    "heading": "Call us if",
-   "text": "The sore throat does not get better after several days.\nYou have a high fever or a rash.\nYou see blood when you spit.\nA small child drools a lot, or a child drinks very little.\nYour joints swell and hurt.",
+   "text": "The sore throat does not get better after several days.\nYou see blood when you spit.\nA small child drools a lot, or a child drinks very little.\nYour joints swell and hurt.",
+   "help": true
+  },
+  {
+   "heading": "Call us right away if",
+   "text": "You get a rash.\nYou have a high fever.",
    "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "You have trouble breathing.\nYou have chest pain or weakness on one side, or your speech is not clear.\nYou took too much acetaminophen, even if you feel fine.\nIt is so hard to swallow that you cannot drink.",
+   "text": "You have trouble breathing.\nYou have chest pain or weakness on one side, or your speech is not clear.\nYou took too much acetaminophen, even if you feel fine.\nIt is so hard to swallow that you cannot drink.\nA child has a fever and a new rash or bruises.\nYou throw up blood, or your stool is black like tar.",
    "help": true
   }
  ]

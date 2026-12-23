@@ -26,7 +26,12 @@
   },
   {
    "heading": "Call us if",
-   "text": "You cough up more mucus, or it turns dark.\nIt gets harder to breathe, or you breathe faster than before.\nYou have a fever.\nYour ankles swell.",
+   "text": "You cough up more mucus, or it turns dark.\nYou have a fever.\nYour ankles swell.",
+   "help": true
+  },
+  {
+   "heading": "Call us right away if",
+   "text": "It gets harder to breathe, or you breathe faster than before.",
    "help": true
   },
   {

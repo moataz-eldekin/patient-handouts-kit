@@ -30,12 +30,17 @@
   },
   {
    "heading": "Call us if",
-   "text": "You do not feel better 1 to 2 days after you start the antibiotic.\nYou get a rash, or your joints swell and hurt.\nYou see blood when you spit.\nA small child drools a lot, or a child drinks very little.",
+   "text": "You do not feel better 1 to 2 days after you start the antibiotic.\nYou see blood when you spit.\nA small child drools a lot, or a child drinks very little.",
+   "help": true
+  },
+  {
+   "heading": "Call us right away if",
+   "text": "You get a rash.\nYour joints swell and hurt.",
    "help": true
   },
   {
    "heading": "Call 911 if",
-   "text": "You have trouble breathing, or you cannot swallow.\nYou have chest pain or weakness on one side, or your speech is not clear.\nYou took too much acetaminophen, even if you feel fine.\nYour face or tongue swells.",
+   "text": "You have trouble breathing, or you cannot swallow.\nYou have chest pain or weakness on one side, or your speech is not clear.\nYou took too much acetaminophen, even if you feel fine.\nYour face or tongue swells.\nA child has a fever and a new rash or bruises.\nYou throw up blood, or your stool is black like tar.",
    "help": true
   }
  ]

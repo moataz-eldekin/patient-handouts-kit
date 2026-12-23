@@ -9,6 +9,7 @@ export const CHECKING = "Checking...";
 export const NOT_CONFIRMED_LABEL = "Not confirmed";
 export const NOT_CHECKED = "Not checked, a person must read it";
 export const OTHER_PATIENT = "M1 pointed at a handout for this visit, but it is in another language or for another age. See the list below.";
+export const NOT_NOW_ONLY = "M1 named a handout for a problem in this note, but read it as not for this patient now. See the lists below.";
 export const NO_HANDOUT_NAMED = "M1 read problems in this note, but named no handout for them. See the list below, and add one by hand if it fits.";
 export const NOTHING_FITS = "M1 did not point at any handout for this visit. It can miss one: read the note, and add a handout by hand.";
 export const CHANGED = "This changed since you opened it";
@@ -43,4 +44,4 @@ export const changesBy = (log: { by: string; byId?: string; what: string }[], fr
 
 /** What the page says in place of cards when a full reading left none. It never says that M1 pointed at nothing when code took a handout away. */
 export const noCards = (v: Pick<VisitView, "excluded" | "found">): string =>
-  v.excluded.length ? OTHER_PATIENT : v.found.length && v.found.every((f) => !f.handouts.length) ? NO_HANDOUT_NAMED : NOTHING_FITS;
+  v.excluded.length ? OTHER_PATIENT : v.found.some((f) => f.handouts.length) ? NOT_NOW_ONLY : v.found.length ? NO_HANDOUT_NAMED : NOTHING_FITS;

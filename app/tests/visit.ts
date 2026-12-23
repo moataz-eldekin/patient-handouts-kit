@@ -1,7 +1,7 @@
 /** The state of a visit: cards, decisions, and when a packet is ready. Run: npx tsx tests/visit.ts */
 import { addByHand, askAgain, backToDraft, beginCompare, beginRun, decide, makeReady, mayDelete, setNote, setPatient, setTeam, takeReading, withoutStoppedRun } from "../lib/pipeline";
 import { approve, editHandout, handoutInput, withdraw } from "../lib/library";
-import { NO_HANDOUT_NAMED, noCards, NOTHING_FITS, OLD_LABEL, OTHER_PATIENT, packetLabel, READY_LABEL } from "../lib/labels";
+import { NO_HANDOUT_NAMED, noCards, NOT_NOW_ONLY, NOTHING_FITS, OLD_LABEL, OTHER_PATIENT, packetLabel, READY_LABEL } from "../lib/labels";
 import type { Conflict, Handout, Library, Status, Visit } from "../lib/types";
 import { buildView, changedSince, isReady, kindOf, sawOf, seal, stateOf } from "../lib/view";
 import { content, dana, haddad, handout, item, library, makeVisit, match, nair, version } from "./fixtures";
@@ -37,9 +37,11 @@ const says = (over: Partial<Visit>) => { const e = view(makeVisit({ items: [], .
 same("a handout for another age only", says({ items: [item("child", match("now"))], found: [{ lines: [1], handouts: ["child"] }] }), [0, undefined, OTHER_PATIENT]);
 same("a handout in another language only", says({ items: [item("es", match("unsure"))], found: [] }), [0, undefined, OTHER_PATIENT]);
 same("a problem that is there now, and M1 named no handout for it", says({ items: [], found: [{ lines: [1], handouts: [] }] }), [0, undefined, NO_HANDOUT_NAMED]);
+same("a handout named for a problem that is there now, and both readings say not now", says({ items: [item("asthma", match("not_now", "not_now"))], found: [{ lines: [1], handouts: ["asthma"] }] }), [0, undefined, NOT_NOW_ONLY]);
+same("the same, with another problem that has no handout", says({ items: [item("asthma", match("not_now", "not_now"))], found: [{ lines: [1], handouts: [] }, { lines: [2], handouts: ["asthma"] }] }), [0, undefined, NOT_NOW_ONLY]);
 same("nothing named at all", says({ items: [], found: [] }), [0, undefined, NOTHING_FITS]);
 same("only named as past", says({ items: [item("asthma", match("not_now", "not_now"))], found: [] }), [0, undefined, NOTHING_FITS]);
-same("the words of the page", [OTHER_PATIENT, NO_HANDOUT_NAMED], ["M1 pointed at a handout for this visit, but it is in another language or for another age. See the list below.", "M1 read problems in this note, but named no handout for them. See the list below, and add one by hand if it fits."]);
+same("the words of the page", [OTHER_PATIENT, NOT_NOW_ONLY, NO_HANDOUT_NAMED], ["M1 pointed at a handout for this visit, but it is in another language or for another age. See the list below.", "M1 named a handout for a problem in this note, but read it as not for this patient now. See the lists below.", "M1 read problems in this note, but named no handout for them. See the list below, and add one by hand if it fits."]);
 
 // Decisions.
 const give = (x: Visit, id: string, over = {}) => decide(x, L, id, { answer: "give", reason: "", confirmed: false, rev: x.items.find((i) => i.handout === id)?.rev, ...over }, nair);

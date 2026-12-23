@@ -31,7 +31,12 @@
   },
   {
    "heading": "Get care right away if",
-   "text": "Your child is under 6 months old and has a fever.\nThe skin behind or around the ear is swollen.\nYour child has a very bad headache or is dizzy.\nThe muscles of the face twitch.\nYour child has a stiff neck.\nYour child is very hard to wake up.\nYour child got too much acetaminophen, even if your child seems fine.",
+   "text": "Your child is under 6 months old and has a fever.\nThe skin behind or around the ear is swollen.\nYour child is dizzy.\nThe muscles of the face twitch.\nYour child got too much acetaminophen, even if your child seems fine.",
+   "help": true
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "Your child is very hard to wake up.\nYour child has a stiff neck or a very bad headache.",
    "help": true
   }
  ]

@@ -26,7 +26,12 @@
   },
   {
    "heading": "Call us if",
-   "text": "You have had no stool for 3 days.\nYour belly is swollen or hurts.\nYou feel sick or throw up.\nYou see blood in your stool.",
+   "text": "You have had no stool for 3 days.\nYour belly is swollen or hurts.\nYou feel sick or throw up.",
+   "help": true
+  },
+  {
+   "heading": "Call us right away if",
+   "text": "You see blood in your stool.",
    "help": true
   },
   {
