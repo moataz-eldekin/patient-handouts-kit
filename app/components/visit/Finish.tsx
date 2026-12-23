@@ -26,7 +26,8 @@ export function Finish({ visit: v, url, prefix, checked, news, readNews, save, r
     setBusy(name);
     setError(null);
     try {
-      after?.(await save(fn));
+      const saved = await save(fn);
+      after?.(saved);
     } catch (err) {
       setError({ at: name, ...asAppError(err) });
       void refresh();

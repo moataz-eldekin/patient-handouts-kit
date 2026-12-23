@@ -41,7 +41,8 @@ export function HandoutPage({ initial, role, userId }: { initial: HandoutView; r
     setBusy(name);
     setError(null);
     try {
-      after?.(await save(fn));
+      const saved = await save(fn);
+      after?.(saved);
     } catch (err) {
       setError(asAppError(err));
       void refresh();

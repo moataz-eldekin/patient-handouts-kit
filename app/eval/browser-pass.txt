@@ -1,0 +1,161 @@
+Browser pass on the production build, December 23, 2026. Playwright with Chromium. Nothing was sent to Sully.
+Demo mode, sections 1 to 11:
+
+1. Login and roles
+ok    without a login, / goes to the login page
+ok    a wrong password: a message, and still on the login page
+ok    the API without a login: 401
+ok    after the login, back to the page that was asked for
+ok    an editor has no visits
+
+2. A new handout, its approval, and a new version
+ok    the reading level shows while the editor types
+ok    the typed text is still there after a reload
+ok    it waits for a clinician
+ok    an editor cannot approve: no button
+ok    and the server refuses it too
+ok    a clinician cannot change the text
+ok    approved, with a name
+ok    a change is version 2 and needs approval again
+ok    while it waits, it cannot be added to a visit
+ok    version 2 is approved
+
+3. A new visit and a full review with a conflict
+ok    M1's suggestions, nothing chosen in advance
+ok    a draft
+ok    the conflict shows the handout line beside the note line
+ok    "Give it" is off until the extra confirmation
+ok    and the server refuses it without the confirmation
+ok    "Ready to give" is off
+ok    the whole handout can be read on the card
+ok    the choice shows the name and the reason
+
+4. A handout by hand
+ok    on the page now, not decided
+ok    a Spanish handout is not offered
+ok    and the page says why
+
+5. The packet before and after "Ready to give"
+ok    the packet page says draft
+ok    the title too
+ok    every printed page says draft (3 pages)
+ok    an unsaved note stops "Ready to give", and the page says why
+ok    the note is saved
+ok    the tick was for the page before: it is off again
+ok    ready
+ok    no "draft" on the visit page any more
+ok    the open packet page follows
+ok    no printed page says draft
+ok    clinic, phone, the note and both handouts are printed; version 2 of the new one
+ok    the clinic on every page, and the sample label on every page of the sample
+ok    the printed handout is the approved text, line by line, and nothing else
+ok    no words of M1 or of the note in the packet
+ok    a visit with a ready packet cannot be deleted
+
+6. A change after "Ready to give"
+ok    another clinician cannot see it
+ok    adding a colleague takes it back to draft
+ok    the open packet page says draft again
+ok    the earlier packet is kept
+ok    and it says that it is old
+ok    on every printed page
+ok    ready again
+ok    "Ask M1 again" takes it back to draft
+ok    the same answers keep the choices
+ok    a new version in the library: the packet is old
+ok    the packet page too, and what the patient got is the same
+ok    the draft says which handout cannot be given any more
+
+7. Two people on one visit
+ok    the second person is told, and nothing is overwritten
+ok    the page shows the colleague's choice, and the typed reason is not lost
+ok    two notes: both versions are shown, nothing is chosen
+ok    both are kept
+ok    the first person sees what changed, by name
+ok    and must read it before "Ready to give"
+ok    then it works
+ok    a clinician who was removed sees nothing any more
+
+8. Back, Forward, a second tab, and an old print page
+ok    the packet is ready
+ok    Back: the visit says draft
+ok    Back: it never said ready
+ok    Forward: the packet says draft
+ok    Forward: it never said ready
+ok    a page that cannot ask the server hides the packet
+ok    and it prints "Not confirmed" only
+
+9. Your own note, and files
+ok    no language is chosen in advance
+ok    without a language: refused, and the text stays
+ok    without the permission box: refused
+ok    demo mode, own note: not checked, never "nothing fits"
+ok    the draft of the form is gone after it was saved
+ok    a text file that is not UTF-8 is refused
+ok    a PDF with text works
+
+10. Roles
+ok    an admin can read a visit but not decide
+ok    the server refuses an admin's decision
+ok    an admin can add a clinician, and the packet goes back to draft
+ok    an editor cannot open a visit or a packet
+ok    an admin manages the logins
+ok    the login cookie is not sent by other sites, and scripts cannot read it
+
+11. 375 px and keyboard
+ok    no sideways scroll on /
+ok    no sideways scroll on /library
+ok    no sideways scroll on /library/ankle-sprain
+ok    no sideways scroll on /visits/new
+ok    no sideways scroll on /visits/<id>
+ok    no sideways scroll on /visits/<id>
+ok    no sideways scroll on /print/<id>
+ok    keyboard: the samples
+ok    keyboard: Add
+ok    keyboard: decision 1, the focus stays on the card
+ok    keyboard: decision 2, the focus stays on the card
+ok    keyboard: the read box
+ok    keyboard: Ready to give
+ok    keyboard: ready
+ok    the focus can be seen
+ok    no script error on any page
+
+97 checks passed, 0 failed
+
+With a made-up Sully on this computer, sections 12 to 14:
+
+12. With Sully keys (a made-up Sully on this computer): the samples need a clinician first
+ok    no sample is approved
+ok    a visit before that: nothing was sent, and it says so
+ok    approved with the name of the clinician
+
+13. A failed, a cut off and a slow M1
+ok    M1 fails: "Not checked", never "no handout fits"
+ok    M1 fails: sent one time, not again on its own
+ok    the reply is cut off: "Not checked", never "no handout fits"
+ok    the reply is cut off: sent one time, not again on its own
+ok    a person asks again: the suggestions are there
+ok    while M1 reads, the page says so and stays usable
+ok    typing works while M1 reads
+ok    then the suggestions are back
+
+14. A slow, a hanging and a failed save
+ok    slow: the page can be used while it saves
+ok    slow: what was typed during the save stays, as not saved
+ok    slow: the first text is saved
+ok    failed: a message, and the text stays
+ok    no connection: the same
+ok    hanging: the page is not locked
+ok    hanging: it gives up after 20 seconds, with a message, and the text stays
+ok    after a reload the typed text is still there
+ok    "Ready to give" is off while the note is not saved
+ok    then it saves
+ok    a decision that fails: a message, no choice on the page, and the reason stays
+ok    "Ready to give" is saved but the answer is lost: an error, then the page asks the server and shows the truth
+ok    "Ready to give" fails: it stays a draft
+ok    the API calls panel shows the requests and no key
+ok    a new visit whose answer is lost: a message
+ok    adding it again makes no second visit
+ok    no script error on any page
+
+28 checks passed, 0 failed

@@ -95,6 +95,7 @@ export function SuggestionCard({ card: c, visit: v, url, prefix, checked, save, 
               </div>
             </div>
           ))}
+          <p className="border-t border-fog pt-3 text-[14px] text-graphite">The handout is printed as it is. If you still give it, say in your note for the patient what is different for them.</p>
         </div>
       ) : null}
       <details className="rounded-[12px] border border-fog p-4">
