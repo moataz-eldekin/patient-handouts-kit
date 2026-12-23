@@ -49,7 +49,7 @@ npx tsx scripts/eval.ts practice --name my-run                # live M1, about 2
 npx tsx scripts/compare.ts practice-final-1 my-run            # what differs between two runs
 ```
 
-The replay says "Misses the mark for false strong flags", because the saved run does (4 of 21 cards, [practice3-run-1](eval/practice3-run-1.md)). The live eval reads the keys from the environment.
+The replay says "Meets the pass mark", because the saved replies do ([practice3-run-2](eval/practice3-run-2.md), 3 of 22 cards with a false strong flag). The run before had 4 of 21 and missed that mark, and so did the last kept-back run. The live eval reads the keys from the environment.
 
 ## Change the prompts
 

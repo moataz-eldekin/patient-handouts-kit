@@ -149,6 +149,7 @@ ok    typing works while M1 reads
 ok    then the suggestions are back
 ok    M1 points only at a handout for another age: the page says so, and lists it
 ok    M1 names a handout for an unclear problem and then says no: "Not checked"
+ok    M1 names a handout for a problem, but both readings say not now: the page says so, and lists both
 ok    M1 reads a problem and names no handout: the page says so, and lists the problem
 ok    the age is changed during the first reading: the page says so when M1 is done
 ok    the server was started again during a reading: the page says so
@@ -176,4 +177,4 @@ ok    a new visit whose answer is lost: a message
 ok    adding it again makes no second visit
 ok    no script error on any page
 
-37 checks passed, 0 failed
+38 checks passed, 0 failed

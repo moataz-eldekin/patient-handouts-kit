@@ -49,7 +49,9 @@ After the last kept-back run, another AI session compared the sample handouts wi
   - When M1 named a handout for a problem that is "unclear" and then answered "no" for it, the code let it pass. Now that is a contradiction too, and the handout is "Not checked". We looked for this in the kept replies of the second kept-back run, the last extra run and the new practice run: it is in none of them, so it changes none of those results.
   - The page said "M1 did not point at any handout" also when M1 did and code took the handout away for its language or age. Now it says so.
   - The page said the same when M1 read problems but named no handout for them. Now it says that.
-- **A new practice run.** Demo mode finds its saved replies by the whole request, so the practice notes ran once more, live ([practice3-run-1](../app/eval/practice3-run-1.md)). It misses the mark for false strong flags (4 of 21 cards, 19.0 percent) and meets every other one. One tempting handout was shown as fitting: "Starting a blood thinner", in note 05, for a patient who has taken one since 2023. In the run before, the same card was "not sure". One card is "Not checked". We did not run it again.
+- **The last corrections.** A recheck of the corrected texts found a few more lines, for example a stiff neck that was 911 in one handout and lower in another. We corrected them, and compared the same sign over all handouts ([SOURCES.md](SOURCES.md#the-same-sign-the-same-level) lists the differences that stay). No key changed. The page also has a new sentence for the case that M1 named a handout for a problem, but both readings say that it is not for this patient now.
+- **A new practice run.** Demo mode finds its saved replies by the whole request, so the practice notes ran once more, live ([practice3-run-1](../app/eval/practice3-run-1.md)). It misses the mark for false strong flags (4 of 21 cards, 19.0 percent) and meets every other one. One tempting handout was shown as fitting: "Starting a blood thinner", in note 05, for a patient who has taken one since 2023. In the run before, the same card was "not sure". One card is "Not checked".
+- **The changed requests, sent again.** After the last corrections, 15 of the 99 requests were new. Only those were sent, one time, and the other 84 replies are from the run before ([practice3-run-2](../app/eval/practice3-run-2.md)). It meets every mark: false strong flags on 3 of 22 cards (13.6 percent), the same wrong handout shown as fitting (1 of 32), "not sure" 1 of 22, and 2 "Not checked" cards. The change is one card: M1 now gave a quiet note for a "Not for" line of the strep throat handout. **This is no proof that the app got better.** It is one card, on notes that we used for the work, and mostly old replies. The kept-back result (6 of 23) is the one that counts.
 
 ## The first pass mark
 
@@ -253,9 +255,10 @@ All of these are with the corrected sample texts and keys. "False" is the number
 | extra2-run-7 | The same | **Misses**: false 3 of 15 (20 percent). All else met | $0.0381 |
 | practice2-final | Nothing changed. The replies of run 9, saved for demo mode at that time | **Misses**: false 4 of 21 (19 percent). All else met | $0 |
 | **held-back-2-run-1** | Frozen design, new notes, run once | **Misses**: false 6 of 23 (26.1 percent). All else met | $0.4545 |
-| practice3-run-1 | The same prompts, with the texts of the third check. Its replies are saved for demo mode | **Misses**: false 4 of 21 (19 percent). All else met | $0.2353 |
+| practice3-run-1 | The same prompts, with the texts of the third check | **Misses**: false 4 of 21 (19 percent). All else met | $0.2353 |
+| practice3-run-2 | The last corrections. Only the 15 changed requests were sent. Its replies are saved for demo mode | Meets: false 3 of 22 (13.6 percent) | $0.0431 |
 
-The live runs of the new design up to the kept-back run: **$1.40** of the $1.50. The last practice run had its own budget of $0.40.
+The live runs of the new design up to the kept-back run: **$1.40** of the $1.50. The two practice runs after it had their own budgets of $0.40 and $0.30.
 
 - **The design was frozen while it missed the new mark on both sets for the work.** The words of the fourth reading moved the number up and down (2 to 5 of 21), so more changes of words did not help, and the budget was at its end. The result on the kept-back set is no surprise.
 - Runs 3 to 9 on the practice notes and runs 2 to 7 on the extra notes sent only the requests that had changed. The other replies are from the run before.
@@ -265,7 +268,7 @@ The live runs of the new design up to the kept-back run: **$1.40** of the $1.50.
 
 - `npm test`: six files of offline tests, no keys, no cost.
 - TypeScript, ESLint and the production build: no errors.
-- **Browser pass** on the production build: 106 checks in demo mode and 37 with a made-up Sully on this computer ([browser-pass.txt](../app/eval/browser-pass.txt)). It covers login, a new handout with approval and a new version, a full review with a conflict, a quiet note, a handout by hand and its comparison with the note, the age changed and the server restarted during a reading, the packet and its printed pages before and after "Ready to give", changes after it, two people, Back, Forward, a second tab, an old print page, roles, 375 px, the keyboard, slow, hanging and failed saves, a failed M1, and the three things that the page says when no card is left.
+- **Browser pass** on the production build: 106 checks in demo mode and 38 with a made-up Sully on this computer ([browser-pass.txt](../app/eval/browser-pass.txt)). It covers login, a new handout with approval and a new version, a full review with a conflict, a quiet note, a handout by hand and its comparison with the note, the age changed and the server restarted during a reading, the packet and its printed pages before and after "Ready to give", changes after it, two people, Back, Forward, a second tab, an old print page, roles, 375 px, the keyboard, slow, hanging and failed saves, a failed M1, and what the page says when no card is left.
 - **The first browser pass found a bug that the offline tests did not see.** The buttons "approve", "Ready to give" and "Take it back to draft" did nothing. The code called `after?.(await save())`, and JavaScript does not run the part in brackets when `after` is missing. It is fixed, and an ESLint rule now refuses that pattern.
 
 ### Not tested

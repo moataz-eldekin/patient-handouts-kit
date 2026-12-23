@@ -73,7 +73,7 @@ A reply that fails, is cut off or contradicts itself is **"Not checked, a person
 - **No flag.** That is not a promise. Read the handout.
 - **"Not sure, read both."** For example a treatment that goes on for a long time, and a handout about starting it.
 - **A handout that is right except for one line.** The app prints it as it is. Say in your note for the patient what is different, or do not give it.
-- **No suggestion.** The page says if M1 pointed at nothing, named no handout for the problems that it read, or pointed at one that is in another language or for another age. M1 can miss one in each case. Read the note.
+- **No suggestion.** The page says if M1 pointed at nothing, named no handout for the problems that it read, named one but read it as not for this patient now, or pointed at one that is in another language or for another age. M1 can miss one in each case. Read the note.
 
 ## Two ways to use it
 
@@ -115,7 +115,7 @@ In the first two columns the app had one level of flags and older sample texts. 
 
 **Texts changed after the run.** After the last kept-back run we corrected more safety lines in the sample handouts. The numbers here are from the texts of commit c82da6c. We did not run the kept-back sets again.
 
-**The missed mark.** We did not run the set again and did not move the mark. The final design missed the same mark on both sets that we used for the work: 4 of 21 cards on the practice notes, 3 of 15 on the extra notes. With the corrected texts, the practice notes ran once more, with the same result for this mark: 4 of 21. The six cards are listed in [docs/TESTING.md](docs/TESTING.md), with every other run and every miss on the way.
+**The missed mark.** We did not run the set again and did not move the mark. The final design missed the same mark on both sets that we used for the work: 4 of 21 cards on the practice notes, 3 of 15 on the extra notes. With the corrected texts, the practice notes ran once more, with the same result for this mark: 4 of 21. After the last corrections we sent only the 15 requests that had changed and kept the other 84 replies ([practice3-run-2](app/eval/practice3-run-2.md)): 3 of 22 cards had a false strong flag (13.6 percent), 1 of 32 tempting wrong handouts was shown as fitting ("Starting a blood thinner", for a patient who has taken one since 2023), and 2 cards were "Not checked". That is inside the marks by one card, on notes that we used for the work, so it does not change the result above. The six cards are listed in [docs/TESTING.md](docs/TESTING.md), with every other run and every miss on the way.
 
 **The same notes, two times.** With the first design and nothing changed, 3 of 48 named handouts got another answer. We did not repeat this with the new design.
 
