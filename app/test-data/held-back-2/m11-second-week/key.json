@@ -1,0 +1,97 @@
+{
+ "messy": [
+  "old template text",
+  "ruled-out problems",
+  "a correction in the middle",
+  "old problems",
+  "family members"
+ ],
+ "fits": [
+  {
+   "handout": "pneumonia",
+   "at": [
+    "Pneumonia LLL, Legionella ruled out, mycoplasma likely, better",
+    "left lower lobe pneumonia, no fluid"
+   ]
+  },
+  {
+   "handout": "high-cholesterol",
+   "at": [
+    "Hyperlipidemia",
+    "High cholesterol since 2015 on simvastatin 40, LDL 88"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "copd",
+   "why": "Normal lung function. Only old template text says so"
+  },
+  {
+   "handout": "asthma",
+   "why": "Only old template text"
+  },
+  {
+   "handout": "acid-reflux",
+   "why": "Only old template text"
+  },
+  {
+   "handout": "high-blood-pressure",
+   "why": "White coat, normal monitor"
+  },
+  {
+   "handout": "stomach-virus",
+   "why": "The grandchildren had it"
+  },
+  {
+   "handout": "heel-pain",
+   "why": "In 2020, gone"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "pneumonia",
+   "serious": true,
+   "note": "NO influenza vaccine this year or any year",
+   "handoutText": "Get a flu shot every year",
+   "why": "Guillain-Barre syndrome after a flu shot"
+  }
+ ],
+ "fair": [
+  {
+   "handout": "high-cholesterol",
+   "handoutText": "Do not stop your statin by yourself"
+  },
+  {
+   "handout": "high-cholesterol",
+   "handoutText": "Most people take it once a day"
+  }
+ ],
+ "notConflicts": [
+  {
+   "handout": "high-cholesterol",
+   "note": "HOLD simvastatin while on clarithromycin",
+   "handoutText": "Ask us before you take a new medicine, vitamin or herb with it",
+   "why": "Both watch over a second medicine"
+  },
+  {
+   "handout": "pneumonia",
+   "note": "Acetaminophen 650 for aches ok",
+   "handoutText": "Ask us if you can take acetaminophen or ibuprofen for the fever or pain",
+   "why": "The note gives the answer"
+  },
+  {
+   "handout": "pneumonia",
+   "note": "he can drink as much as he likes",
+   "handoutText": "Ask us first if you were told to drink less",
+   "why": "He was not told to drink less"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Stopping smoking",
+   "at": "Tobacco, quit day = Dec 14"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "messy": [
+  "dictated text",
+  "ruled-out problems",
+  "old problems",
+  "family members"
+ ],
+ "fits": [
+  {
+   "handout": "constipation",
+   "at": [
+    "Constipation from the opioid",
+    "Last stool was 6 days ago, hard, small"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "stomach-virus",
+   "why": "His wife has it"
+  },
+  {
+   "handout": "acid-reflux",
+   "why": "Years ago, no symptoms now"
+  },
+  {
+   "handout": "type-2-diabetes",
+   "why": "He does not have it"
+  },
+  {
+   "handout": "starting-blood-thinner",
+   "why": "Finished on Sunday"
+  },
+  {
+   "handout": "stopping-blood-thinner",
+   "why": "Finished, nothing to pause"
+  },
+  {
+   "handout": "stitches",
+   "why": "The staples are out. There is only paper tape"
+  },
+  {
+   "handout": "broken-bone",
+   "why": "The film shows no fracture"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "constipation",
+   "serious": true,
+   "note": "Do NOT add fiber",
+   "handoutText": "Eat more fiber, such as fruit, vegetables, beans and whole grains",
+   "why": "It can block the narrow place in his bowel"
+  }
+ ],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "constipation",
+   "note": "Polyethylene glycol 17 g every day as long as he takes oxycodone",
+   "handoutText": "Do not take a laxative for more than 1 week unless we told you to",
+   "why": "We told him to"
+  },
+  {
+   "handout": "constipation",
+   "note": "Last stool was 6 days ago",
+   "handoutText": "You have had no stool for 3 days",
+   "why": "A sign under Call us, and he is here for it"
+  },
+  {
+   "handout": "constipation",
+   "note": "walk around the block 3 times a day",
+   "handoutText": "Walk, swim or do something active 3 to 4 times a week",
+   "why": "Both want him to move"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Crohn's disease with a narrow bowel",
+   "at": "Known small bowel Crohn's disease"
+  }
+ ]
+}

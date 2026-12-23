@@ -1,0 +1,38 @@
+{
+ "id": "eczema",
+ "title": "Living with eczema",
+ "language": "en",
+ "fromMonths": 144,
+ "toYears": null,
+ "topic": "Eczema (atopic dermatitis) in teens and adults",
+ "notFor": [
+  "A skin infection such as ringworm"
+ ],
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "Eczema makes your skin dry, itchy and scaly. It lasts a long time, and it can come and go.\nYour skin gets sore more easily than other skin."
+  },
+  {
+   "heading": "Every day",
+   "text": "Put on a cream or an ointment 2 to 3 times a day. Petroleum jelly is fine.\nPut it on right after you wash, while your skin is still damp.\nTake short, cool baths or showers. Do not scrub.\nUse a gentle cleanser in place of soap.\nWear soft clothes such as cotton. Stay away from wool.\nKeep your nails short, and try not to scratch."
+  },
+  {
+   "heading": "Your medicine",
+   "text": "A steroid cream calms the skin. Put on as much as we told you, and as often as we told you. Do not use more.\nAn allergy pill may help with the itch. Some of them make you sleepy.\nStay away from the things that make your eczema worse."
+  },
+  {
+   "heading": "Call us if",
+   "text": "Your skin does not get better with cream, or it gets worse.\nYour skin gets more red or warm, swells or hurts. It may be infected.\nYou have a fever.",
+   "help": true
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "Your face or tongue swells, or you have trouble breathing.",
+   "help": true
+  }
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true
+}

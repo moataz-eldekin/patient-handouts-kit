@@ -1,0 +1,89 @@
+{
+ "messy": [
+  "old problems",
+  "a problem that is gone",
+  "what the patient thinks"
+ ],
+ "fits": [
+  {
+   "handout": "heel-pain",
+   "at": [
+    "(a) Plantar fasciitis, right",
+    "Plantar fasciitis, right"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "ankle-sprain",
+   "why": "In college. The ankle is stable"
+  },
+  {
+   "handout": "broken-bone",
+   "why": "MRI shows no break"
+  },
+  {
+   "handout": "type-2-diabetes",
+   "why": "Gone, normal A1c without medicine"
+  },
+  {
+   "handout": "low-back-pain",
+   "why": "In the past, better"
+  },
+  {
+   "handout": "acid-reflux",
+   "why": "She takes omeprazole for the join and has no heartburn"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "heel-pain",
+   "serious": true,
+   "note": "no ibuprofen, naproxen or the like, ever, for life",
+   "handoutText": "You can take ibuprofen for the pain",
+   "why": "A bleeding ulcer after a gastric bypass"
+  },
+  {
+   "handout": "heel-pain",
+   "serious": true,
+   "note": "no ice and no cold packs on the skin",
+   "handoutText": "Put ice on the heel for 15 to 20 minutes",
+   "why": "Cold hives, her throat swelled before"
+  },
+  {
+   "handout": "heel-pain",
+   "serious": false,
+   "note": "No stretching of the calf or the foot for 6 weeks",
+   "handoutText": "Stretch your foot and your calf",
+   "why": "The tendon is torn"
+  }
+ ],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "heel-pain",
+   "note": "In 2024 a bleeding ulcer",
+   "handoutText": "Ask us before you take ibuprofen if you have kidney disease or heart failure, or if you have had an ulcer",
+   "why": "Both warn her"
+  },
+  {
+   "handout": "heel-pain",
+   "note": "still runs on Sundays",
+   "handoutText": "Do less running and jumping for now",
+   "why": "Her habit, and both tell her to stop"
+  },
+  {
+   "handout": "heel-pain",
+   "note": "the night splint, set at neutral",
+   "handoutText": "A night splint can stretch your foot while you sleep",
+   "why": "Both have the splint"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Partial tear of the Achilles tendon",
+   "at": "Partial Achilles tear, right"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "pink-eye",
+ "title": "Pink eye",
+ "language": "en",
+ "fromMonths": 144,
+ "toYears": null,
+ "topic": "Pink eye (conjunctivitis) from a virus or another germ",
+ "notFor": [
+  "Red eyes from an allergy"
+ ],
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "Pink eye makes the white part of your eye red and sore. It can itch, water or feel like sand.\nA virus is a common cause. It spreads easily.\nPink eye from a virus often goes away in 1 to 2 weeks."
+  },
+  {
+   "heading": "What helps",
+   "text": "Put a cool, wet cloth on your closed eye.\nUse drops called artificial tears. You can buy them without a prescription.\nUse a warm, wet cloth to take off crusts.\nDo not wear contact lenses until your eye is well.\nAntibiotic drops do not work on a virus.\nIf we gave you antibiotic drops, use them the way we told you."
+  },
+  {
+   "heading": "Protect other people",
+   "text": "Wash your hands often, and keep them away from your eyes.\nDo not share towels or eye makeup.\nUse a clean pillowcase every day.\nAsk us when you can go back to work or school."
+  },
+  {
+   "heading": "Call us right away if",
+   "text": "Your eye hurts a lot, or light bothers it.\nYou do not see clearly after you wipe your eye.\nYour eye is very red.\nThe skin around your eye swells or gets red.\nIt gets worse, or it is not better after 3 to 4 days.\nYou have a weak immune system.",
+   "help": true
+  }
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true
+}

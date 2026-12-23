@@ -1,0 +1,33 @@
+{
+ "id": "heel-pain",
+ "title": "Heel pain from a sore foot band",
+ "language": "en",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "Heel pain from plantar fasciitis",
+ "notFor": [
+  "A broken bone in the foot"
+ ],
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "A thick band runs under your foot from the heel to the toes. When it is sore, your heel hurts.\nThe pain is often worst with the first steps in the morning.\nMost people get better without surgery, but it can take many months."
+  },
+  {
+   "heading": "What helps",
+   "text": "Do less running and jumping for now. Swimming or a bike is easier on your foot.\nStretch your foot and your calf. Do it in the morning before you get out of bed.\nPut ice on the heel for 15 to 20 minutes, 2 to 3 times a day. Keep a cloth between the ice and your skin.\nWear shoes with good support and a soft heel.\nA night splint can stretch your foot while you sleep.\nYou can take ibuprofen for the pain, as the label or your care team says.\nAsk us before you take ibuprofen if you have kidney disease or heart failure, or if you have had an ulcer.\nAsk us first also if you take a blood thinner or are pregnant."
+  },
+  {
+   "heading": "Going back to normal",
+   "text": "Do a little more each week.\nChoose soft, flat ground when you walk or run."
+  },
+  {
+   "heading": "Call us if",
+   "text": "It is not better after 2 weeks of care at home.\nYou have trouble walking or standing on the foot.\nYou feel a sharp pain in your ankle.",
+   "help": true
+  }
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true
+}

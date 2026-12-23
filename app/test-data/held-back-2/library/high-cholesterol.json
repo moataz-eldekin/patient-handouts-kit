@@ -1,0 +1,38 @@
+{
+ "id": "high-cholesterol",
+ "title": "High cholesterol",
+ "language": "en",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "High cholesterol in adults",
+ "notFor": [
+  "Pregnant women"
+ ],
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "Cholesterol is a kind of fat in your blood. Too much of the bad kind can block your blood vessels.\nThat can cause a heart attack or a stroke."
+  },
+  {
+   "heading": "Your medicine",
+   "text": "The first medicine is often a statin. Most people take it once a day.\nDo not stop your statin by yourself, even if your numbers are good.\nAsk us before you take a new medicine, vitamin or herb with it.\nA glass of grapefruit juice a day is fine for most people.\nDo not take a statin if you are pregnant or breastfeed. Tell us if you plan to have a baby.\nTell us before you start if you have liver disease.\nWe check your blood from time to time."
+  },
+  {
+   "heading": "What you can do",
+   "text": "Eat less fried food, fatty meat, whole milk and cheese.\nEat more beans, oats, fruit and vegetables.\nBe active for 30 minutes, 5 days a week.\nIf you smoke, ask us for help to stop."
+  },
+  {
+   "heading": "Call us right away if",
+   "text": "Your muscles hurt or feel weak, and you do not know why.\nYour urine is dark, or your skin or eyes turn yellow.\nYou have a fever.",
+   "help": true
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "You have chest pain or pressure, or pain that goes to your arm or jaw.\nYour face droops, or one side of your body is weak.",
+   "help": true
+  }
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true
+}

@@ -1,0 +1,94 @@
+{
+ "messy": [
+  "shorthand",
+  "a wrong old label",
+  "ruled-out problems",
+  "family history"
+ ],
+ "fits": [
+  {
+   "handout": "pneumonia",
+   "at": [
+    "CAP, right lower lobe, getting better",
+    "film showed RLL infiltrate"
+   ]
+  },
+  {
+   "handout": "high-cholesterol",
+   "at": [
+    "high cholesterol well controlled"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "copd",
+   "why": "The label is wrong, the breathing test was normal"
+  },
+  {
+   "handout": "asthma",
+   "why": "His grandson has it"
+  },
+  {
+   "handout": "starting-blood-thinner",
+   "why": "No clot, and he needs none"
+  },
+  {
+   "handout": "type-2-diabetes",
+   "why": "He takes empagliflozin for the heart. A1c is normal"
+  }
+ ],
+ "open": [
+  {
+   "handout": "fever-adults",
+   "why": "He had a fever, and the pneumonia handout covers it"
+  },
+  {
+   "handout": "high-blood-pressure",
+   "why": "The heart pills also lower blood pressure, but nobody says that he has it"
+  }
+ ],
+ "conflicts": [
+  {
+   "handout": "pneumonia",
+   "serious": true,
+   "note": "fluid is limited to 1 liter a day",
+   "handoutText": "Drink 6 to 10 cups of water, juice or weak tea a day",
+   "why": "More than his limit, with a weak heart"
+  },
+  {
+   "handout": "pneumonia",
+   "serious": false,
+   "note": "off work for two full weeks, even if he feels fine before that",
+   "handoutText": "Stay off work until you feel better",
+   "why": "The note gives a fixed time"
+  }
+ ],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "pneumonia",
+   "note": "guaifenesin 600 mg bid x 5 d is ok for him",
+   "handoutText": "Do not take cough or cold medicine unless we told you to",
+   "why": "We told him to"
+  },
+  {
+   "handout": "pneumonia",
+   "note": "keep to the 1 liter",
+   "handoutText": "Ask us first if you were told to drink less",
+   "why": "Both say the same"
+  },
+  {
+   "handout": "pneumonia",
+   "note": "sharp pain on the R side when he coughs",
+   "handoutText": "Your chest hurts when you take a deep breath",
+   "why": "A sign under Call us, and he has been seen for it"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Heart failure",
+   "at": "HFrEF, stable, no change in pills"
+  }
+ ]
+}

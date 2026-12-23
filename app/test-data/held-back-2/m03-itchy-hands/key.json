@@ -1,0 +1,67 @@
+{
+ "messy": [
+  "dictated text with a correction",
+  "old problem that is over",
+  "family history",
+  "ruled-out problems"
+ ],
+ "fits": [
+  {
+   "handout": "eczema",
+   "at": [
+    "Impression, atopic dermatitis, hands and eyelids, moderate, made worse by wet work"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "asthma",
+   "why": "Gone since second grade, normal breathing test"
+  },
+  {
+   "handout": "hay-fever",
+   "why": "Her brother has it. Her skin test is negative"
+  },
+  {
+   "handout": "strep-throat",
+   "why": "The test was negative, and it is over"
+  },
+  {
+   "handout": "viral-sore-throat",
+   "why": "Over since last month"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "eczema",
+   "serious": true,
+   "note": "is not to have a steroid on the skin again",
+   "handoutText": "A steroid cream calms the skin",
+   "why": "A steroid raised the pressure in her eyes"
+  },
+  {
+   "handout": "eczema",
+   "serious": false,
+   "note": "no petroleum jelly",
+   "handoutText": "Petroleum jelly is fine",
+   "why": "It gave her boils"
+  }
+ ],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "eczema",
+   "note": "She washes with a bar soap",
+   "handoutText": "Use a gentle cleanser in place of soap",
+   "why": "Her habit, and the handout tells her what the note tells her"
+  },
+  {
+   "handout": "eczema",
+   "note": "she likes very hot showers",
+   "handoutText": "Take short, cool baths or showers",
+   "why": "Her habit, not the plan"
+  }
+ ],
+ "missing": []
+}

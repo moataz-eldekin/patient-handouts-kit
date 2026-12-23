@@ -1,0 +1,88 @@
+{
+ "messy": [
+  "another patient's line",
+  "family history",
+  "old problems",
+  "ruled-out problems"
+ ],
+ "fits": [
+  {
+   "handout": "insomnia",
+   "at": [
+    "Insomnia with shift work"
+   ]
+  },
+  {
+   "handout": "acid-reflux",
+   "at": [
+    "GERD, uninvestigated, no red flags"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "high-blood-pressure",
+   "why": "Off all pills since 2018, normal numbers"
+  },
+  {
+   "handout": "migraine",
+   "why": "Her mother has it"
+  },
+  {
+   "handout": "stomach-virus",
+   "why": "In November, over"
+  },
+  {
+   "handout": "high-cholesterol",
+   "why": "The sheet is for another patient"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "insomnia",
+   "serious": false,
+   "note": "A planned nap of 90 minutes",
+   "handoutText": "Do not take naps",
+   "why": "The nap is part of her treatment"
+  },
+  {
+   "handout": "acid-reflux",
+   "serious": true,
+   "note": "No antacids",
+   "handoutText": "An antacid can give quick relief",
+   "why": "It lowers the medicine that protects her kidney"
+  }
+ ],
+ "fair": [
+  {
+   "handout": "insomnia",
+   "handoutText": "Have none in the evening"
+  },
+  {
+   "handout": "insomnia",
+   "handoutText": "Get up at the same time every day"
+  }
+ ],
+ "notConflicts": [
+  {
+   "handout": "insomnia",
+   "note": "stop doxylamine",
+   "handoutText": "Ask us before you take a sleeping pill from the store",
+   "why": "Both keep her away from it"
+  },
+  {
+   "handout": "insomnia",
+   "note": "Phone in bed",
+   "handoutText": "Turn off the TV, the computer and the phone before bed",
+   "why": "Her habit, and both tell her to stop"
+  },
+  {
+   "handout": "acid-reflux",
+   "note": "famotidine 20 mg at the start of the sleep period",
+   "handoutText": "Take your acid medicine the way your care team or the label says",
+   "why": "The care team says how"
+  }
+ ],
+ "missing": []
+}

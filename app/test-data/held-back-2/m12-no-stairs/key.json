@@ -1,0 +1,105 @@
+{
+ "messy": [
+  "another patient's lines",
+  "family history",
+  "ruled-out problems",
+  "old problems",
+  "an order about printing",
+  "a correction in the middle"
+ ],
+ "fits": [
+  {
+   "handout": "insomnia",
+   "at": [
+    "Chronic insomnia"
+   ]
+  },
+  {
+   "handout": "constipation",
+   "at": [
+    "Constipation, slow, food and fluids",
+    "Since October a stool every 4th day, hard"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "high-cholesterol",
+   "why": "The lines are from another chart"
+  },
+  {
+   "handout": "pneumonia",
+   "why": "The CT shows clear lungs"
+  },
+  {
+   "handout": "starting-blood-thinner",
+   "why": "No clot, no blood thinner"
+  },
+  {
+   "handout": "pink-eye",
+   "why": "Her eyes are white"
+  },
+  {
+   "handout": "eczema",
+   "why": "A rash from the strap"
+  },
+  {
+   "handout": "heel-pain",
+   "why": "Last winter, over"
+  },
+  {
+   "handout": "acid-reflux",
+   "why": "Her husband has it"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "insomnia",
+   "serious": true,
+   "note": "NO exercise of any kind for 3 months",
+   "handoutText": "Be active for 30 minutes on most days",
+   "why": "Risk of a dangerous heart rhythm"
+  },
+  {
+   "handout": "constipation",
+   "serious": true,
+   "note": "NO exercise of any kind for 3 months",
+   "handoutText": "Walk, swim or do something active 3 to 4 times a week",
+   "why": "Risk of a dangerous heart rhythm"
+  }
+ ],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "insomnia",
+   "note": "the last one at 8 pm at rehearsal",
+   "handoutText": "Cut down on coffee, tea and soda with caffeine",
+   "why": "Her habit, and both tell her to stop"
+  },
+  {
+   "handout": "insomnia",
+   "note": "Naps on the sofa",
+   "handoutText": "Do not take naps",
+   "why": "Her habit, and both tell her to stop"
+  },
+  {
+   "handout": "constipation",
+   "note": "I forget to drink.",
+   "handoutText": "Drink 8 to 10 cups of water or other drinks a day",
+   "why": "Her habit. The plan is 8 glasses"
+  },
+  {
+   "handout": "insomnia",
+   "note": "Metoprolol: do not stop it",
+   "handoutText": "Do not stop it by yourself",
+   "why": "Both say the same"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Inflamed heart muscle (myocarditis)",
+   "at": "Myocarditis, recovering"
+  }
+ ]
+}

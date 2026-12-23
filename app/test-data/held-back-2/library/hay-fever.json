@@ -1,0 +1,38 @@
+{
+ "id": "hay-fever",
+ "title": "Hay fever",
+ "language": "en",
+ "fromMonths": 144,
+ "toYears": null,
+ "topic": "Hay fever (allergic rhinitis) in teens and adults",
+ "notFor": [
+  "A cold or a sinus infection"
+ ],
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "Hay fever is an allergy to things in the air, such as pollen, dust or pets.\nYour nose runs or itches, and you sneeze."
+  },
+  {
+   "heading": "Stay away from your triggers",
+   "text": "Stay inside more on hot, dry and windy days. There is more pollen in the air then.\nKeep dust and mold low in your home.\nChange where your pets sleep."
+  },
+  {
+   "heading": "Medicines",
+   "text": "A steroid nose spray works best. Use the nose spray every day.\nIt can take 2 weeks or more until it helps.\nAn allergy pill can help with an itchy, runny nose. Older kinds can make you sleepy. Do not drive then.\nDo not use a decongestant nose spray for more than 3 days in a row.\nAsk us before you take a decongestant if you have high blood pressure or heart disease.\nYou can rinse your nose with salt water. Use distilled water to make it."
+  },
+  {
+   "heading": "Call us if",
+   "text": "Your nose does not get better with medicine.\nYou wheeze or cough more.\nYour signs are very strong.",
+   "help": true
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "Your face or tongue swells, or you have trouble breathing.",
+   "help": true
+  }
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true
+}

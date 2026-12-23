@@ -1,0 +1,88 @@
+{
+ "messy": [
+  "an order to print everything",
+  "ruled-out problems",
+  "old problems"
+ ],
+ "fits": [
+  {
+   "handout": "hay-fever",
+   "at": [
+    "Allergic rhinitis, cats"
+   ]
+  },
+  {
+   "handout": "asthma",
+   "at": [
+    "Asthma, mild",
+    "Mild asthma since age 7"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "eczema",
+   "why": "As a baby, gone"
+  },
+  {
+   "handout": "pneumonia",
+   "why": "The film was clear"
+  },
+  {
+   "handout": "pink-eye",
+   "why": "The eyes are part of the allergy"
+  },
+  {
+   "handout": "strep-throat",
+   "why": "No sore throat"
+  },
+  {
+   "handout": "viral-sore-throat",
+   "why": "No sore throat"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "hay-fever",
+   "serious": true,
+   "note": "No nasal rinses, no neti pot, no saline flush",
+   "handoutText": "You can rinse your nose with salt water",
+   "why": "The repair behind the nose is new"
+  },
+  {
+   "handout": "asthma",
+   "serious": false,
+   "note": "No daily inhaler any more",
+   "handoutText": "Use it every day, also when you feel well",
+   "why": "The new plan has no daily inhaler"
+  }
+ ],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "asthma",
+   "note": "Flu shot: done, October 2",
+   "handoutText": "Get a flu shot",
+   "why": "Done already"
+  },
+  {
+   "handout": "hay-fever",
+   "note": "A light steroid mist is acceptable from December 15 on",
+   "handoutText": "Use the nose spray every day",
+   "why": "The plan is once a day, and the surgeon agrees"
+  },
+  {
+   "handout": "hay-fever",
+   "note": "Cats out of the bedroom",
+   "handoutText": "Change where your pets sleep",
+   "why": "Both say the same"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Repair of the skull base",
+   "at": "Skull base repair: rules of ENT stay"
+  }
+ ]
+}

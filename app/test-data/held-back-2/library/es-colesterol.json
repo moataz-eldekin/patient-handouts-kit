@@ -1,0 +1,38 @@
+{
+ "id": "es-colesterol",
+ "title": "Colesterol alto",
+ "language": "es",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "High cholesterol in adults (Spanish)",
+ "notFor": [
+  "Pregnant women"
+ ],
+ "sections": [
+  {
+   "heading": "Qué es",
+   "text": "El colesterol es un tipo de grasa en la sangre. Demasiado colesterol malo puede tapar los vasos.\nEso puede causar un ataque al corazón o un derrame cerebral."
+  },
+  {
+   "heading": "Su medicina",
+   "text": "La primera medicina suele ser una estatina. La mayoría la toma una vez al día.\nNo deje la estatina por su cuenta, aunque sus números estén bien.\nPregúntenos antes de tomar otra medicina, vitamina o hierba con ella.\nUn vaso de jugo de toronja al día está bien para la mayoría.\nNo tome una estatina si está embarazada o da el pecho. Díganos si piensa tener un bebé.\nDíganos antes de empezar si tiene una enfermedad del hígado.\nLe hacemos análisis de sangre de vez en cuando."
+  },
+  {
+   "heading": "Qué puede hacer usted",
+   "text": "Coma menos frituras, carne grasosa, leche entera y queso.\nComa más frijoles, avena, frutas y verduras.\nMuévase 30 minutos, 5 días a la semana.\nSi fuma, pídanos ayuda para dejarlo."
+  },
+  {
+   "heading": "Llámenos de inmediato si",
+   "text": "Le duelen los músculos o los siente débiles, y no sabe por qué.\nSu orina es oscura, o la piel o los ojos se le ponen amarillos.\nTiene fiebre.",
+   "help": true
+  },
+  {
+   "heading": "Llame al 911 si",
+   "text": "Tiene dolor o presión en el pecho, o un dolor que va al brazo o a la mandíbula.\nSe le cae un lado de la cara, o tiene débil un lado del cuerpo.",
+   "help": true
+  }
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true
+}

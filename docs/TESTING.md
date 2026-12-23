@@ -51,6 +51,40 @@ Rules for the runs:
 - At the end the practice set runs twice with nothing changed, to count how many suggestions differ.
 - The live budget is $2.50 for everything.
 
+## The second kept-back set and the new mark
+
+Written on December 23, 2026, and committed before any change to the app, a prompt or a sample text. A review of the kit (told below) found that the app flags too much, so there is a new design, a new mark and a new kept-back set.
+
+**The set.** `app/test-data/held-back-2` has 12 notes of 367 to 422 words, all messy, about other main problems than every note before. Its own library has 9 new handouts, so with the 24 it holds 33.
+
+| What | Second kept-back set (12 notes) |
+|---|---|
+| Handouts that fit | 19 |
+| Tempting handouts that do not fit | 59 |
+| Conflicts | 23 |
+| Conflicts that could do serious harm | 15 |
+| Pairs of lines that look like a conflict and are not one | 34 |
+
+**What is new in the keys.**
+
+- `notConflicts`: a line of the note and a line of the handout that look like a conflict and are none. For example, the handout says "not for more than 1 week unless we told you to", and the note tells the patient to take it every day.
+- `fair`: a handout line where a flag would be fair, but where careful people could also say that there is no conflict. It counts neither as missed nor as false.
+
+**Two levels.** From now on the page has a strong flag, which needs one more confirmation, and a quiet note, which needs none. A strong flag is only for a medicine, a dose, an allergy, a "Not for" line, or a plan that the note changes.
+
+| What is measured | Mark |
+|---|---|
+| All marks from the table above | they stay as they are |
+| "Conflict flagged" | a strong flag or a quiet note on the handout line in the key |
+| Conflicts that could do serious harm | flagged **with a strong flag**, all of them |
+| **New: cards with a false strong flag** | **at most 15 percent of the cards** |
+
+A card has a false strong flag when one of its strong flags is on a handout line that is neither in `conflicts` nor in `fair`. This is counted for every line, so a card with one right strong flag and one wrong one counts as false.
+
+**Rules.** The set runs once, after the design is frozen and committed. If it misses an old mark, the kit is parked (`PARKED.md`) and the work stops. If only the new mark misses, the result is reported and the set does not run again. The live budget for all of this is $1.50 more.
+
+The keys name lines of the corrected sample texts (see `docs/SOURCES.md`, added in the next commit).
+
 ## The result
 
 **The kept-back set ran once, and it meets the mark.** 186 requests, $0.53 ([held-back-run-1](../app/eval/held-back-run-1.md)). The design was frozen and committed before.

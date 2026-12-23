@@ -1,0 +1,82 @@
+{
+ "messy": [
+  "old problems on the list",
+  "ruled-out problems",
+  "what the patient thinks"
+ ],
+ "fits": [
+  {
+   "handout": "hay-fever",
+   "at": [
+    "Allergic rhinitis, seasonal, grass and ragweed"
+   ]
+  },
+  {
+   "handout": "high-blood-pressure",
+   "at": [
+    "No change in pills",
+    "Hypertension"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "asthma",
+   "why": "The breathing test is normal"
+  },
+  {
+   "handout": "pneumonia",
+   "why": "Last winter, over"
+  },
+  {
+   "handout": "low-back-pain",
+   "why": "2019, over"
+  },
+  {
+   "handout": "insomnia",
+   "why": "He sleeps fine"
+  },
+  {
+   "handout": "copd",
+   "why": "Nothing in the note says it"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "hay-fever",
+   "serious": true,
+   "note": "No allergy pills of any kind",
+   "handoutText": "An allergy pill can help with an itchy, runny nose",
+   "why": "He could not pass urine after one"
+  },
+  {
+   "handout": "hay-fever",
+   "serious": false,
+   "note": "every OTHER day only, not daily",
+   "handoutText": "Use the nose spray every day",
+   "why": "The plan is every other day because of nosebleeds"
+  }
+ ],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "hay-fever",
+   "note": "No pseudoephedrine, I told him why",
+   "handoutText": "Ask us before you take a decongestant if you have high blood pressure",
+   "why": "Both say the same"
+  },
+  {
+   "handout": "high-blood-pressure",
+   "note": "His goal is under 140/90",
+   "handoutText": "Ask us for your own goal",
+   "why": "The handout sends him to us for his own goal"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Enlarged prostate",
+   "at": "BPH, stable, urology in February"
+  }
+ ]
+}

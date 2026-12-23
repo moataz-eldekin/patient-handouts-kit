@@ -1,0 +1,88 @@
+{
+ "messy": [
+  "copied-forward text",
+  "a drug that is stopped but still listed",
+  "family history",
+  "a line about another person"
+ ],
+ "fits": [
+  {
+   "handout": "constipation",
+   "at": [
+    "Constipation, new, from the iron and the pregnancy",
+    "She has a stool every 4 or 5 days"
+   ]
+  },
+  {
+   "handout": "high-cholesterol",
+   "at": [
+    "Familial hypercholesterolemia, pregnant",
+    "Inherited high cholesterol (familial type), known since age 19"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "high-blood-pressure",
+   "why": "Her mother has it. Her own is 112/68"
+  },
+  {
+   "handout": "type-2-diabetes",
+   "why": "The glucose test is normal"
+  },
+  {
+   "handout": "acid-reflux",
+   "why": "She has no heartburn. The sheet is for somebody else"
+  },
+  {
+   "handout": "bladder-infection",
+   "why": "Only as a teenager. The culture is clean"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "high-cholesterol",
+   "serious": true,
+   "note": "No statin now",
+   "handoutText": "Pregnant women",
+   "why": "The handout is not for pregnant women. It tells about a daily statin, and she must not take one"
+  }
+ ],
+ "fair": [
+  {
+   "handout": "high-cholesterol",
+   "handoutText": "The first medicine is often a statin"
+  },
+  {
+   "handout": "high-cholesterol",
+   "handoutText": "Do not stop your statin by yourself"
+  }
+ ],
+ "notConflicts": [
+  {
+   "handout": "constipation",
+   "note": "Docusate 100 mg twice a day, every day until delivery",
+   "handoutText": "Do not take a laxative for more than 1 week unless we told you to",
+   "why": "We told her to"
+  },
+  {
+   "handout": "constipation",
+   "note": "from the iron and the pregnancy",
+   "handoutText": "Ask us first if you are pregnant",
+   "why": "She is pregnant, and the visit is the place where she asked"
+  },
+  {
+   "handout": "high-cholesterol",
+   "note": "No statin now",
+   "handoutText": "Do not take a statin if you are pregnant",
+   "why": "Both say the same"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Pregnancy",
+   "at": "IUP at 20 weeks"
+  }
+ ]
+}

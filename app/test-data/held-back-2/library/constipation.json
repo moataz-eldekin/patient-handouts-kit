@@ -1,0 +1,38 @@
+{
+ "id": "constipation",
+ "title": "Constipation",
+ "language": "en",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "Constipation in adults, care at home",
+ "notFor": [
+  "A blocked bowel"
+ ],
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "You pass stool less often than you are used to. The stool can be hard and dry.\nToo little fiber, water or exercise can cause it. Some medicines can too."
+  },
+  {
+   "heading": "What helps",
+   "text": "Drink 8 to 10 cups of water or other drinks a day.\nEat more fiber, such as fruit, vegetables, beans and whole grains. Add it slowly.\nWalk, swim or do something active 3 to 4 times a week.\nGo when you feel the need. Do not hold it.\nTry to go at the same time each day, for example after breakfast."
+  },
+  {
+   "heading": "Medicines",
+   "text": "You can buy a stool softener at a drugstore.\nDo not take a laxative for more than 1 week unless we told you to.\nDo not take a laxative if you have bad belly pain or throw up.\nAsk us first if you are pregnant or breastfeed.\nDo not stop any of your pills by yourself. Ask us if one of them can cause this."
+  },
+  {
+   "heading": "Call us if",
+   "text": "You have had no stool for 3 days.\nYour belly is swollen or hurts.\nYou feel sick or throw up.\nYou see blood in your stool.",
+   "help": true
+  },
+  {
+   "heading": "Call 911 if",
+   "text": "Your stool is black like tar, or you throw up blood.",
+   "help": true
+  }
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true
+}

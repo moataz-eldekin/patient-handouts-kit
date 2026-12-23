@@ -1,0 +1,37 @@
+{
+ "id": "pneumonia",
+ "title": "Pneumonia: getting well at home",
+ "language": "en",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "Pneumonia in adults, treated at home with an antibiotic",
+ "notFor": [
+  "Pneumonia that needs hospital care"
+ ],
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "Pneumonia is an infection in your lungs. You may cough, have a fever and feel short of breath.\nYour cough gets better slowly, over 1 to 2 weeks. It can take longer to get your strength back."
+  },
+  {
+   "heading": "Your antibiotic",
+   "text": "Take all of your antibiotic, even when you feel better. Do not miss a dose."
+  },
+  {
+   "heading": "What helps",
+   "text": "Drink 6 to 10 cups of water, juice or weak tea a day.\nAsk us first if you were told to drink less.\nTake 2 or 3 deep breaths every hour. This helps to open your lungs.\nGet a lot of rest.\nDo not smoke, and do not drink alcohol.\nDo not take cough or cold medicine unless we told you to. Coughing helps to clear your lungs.\nAsk us if you can take acetaminophen or ibuprofen for the fever or pain.\nStay off work until you feel better."
+  },
+  {
+   "heading": "To stay well",
+   "text": "Get a flu shot every year. Ask us about the pneumonia shot.\nWash your hands often."
+  },
+  {
+   "heading": "Call us or call 911 if",
+   "text": "It gets harder to breathe, or you breathe faster than before.\nYour chest hurts when you take a deep breath.\nYour fever comes back.\nYou cough up dark mucus or blood.\nYou feel sleepy or confused.\nThe tips of your fingers look blue.",
+   "help": true
+  }
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true
+}

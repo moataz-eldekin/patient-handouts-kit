@@ -1,0 +1,42 @@
+{
+ "id": "insomnia",
+ "title": "Trouble sleeping",
+ "language": "en",
+ "fromMonths": 216,
+ "toYears": null,
+ "topic": "Insomnia (trouble falling or staying asleep) in adults",
+ "notFor": [
+  "Sleep apnea"
+ ],
+ "sections": [
+  {
+   "heading": "What it is",
+   "text": "You have trouble falling asleep or staying asleep, or you wake up too early.\nNew sleep habits often help. They take some time to work."
+  },
+  {
+   "heading": "During the day",
+   "text": "Get up at the same time every day.\nDo not take naps.\nBe active for 30 minutes on most days, but not in the 2 hours before bed.\nCut down on coffee, tea and soda with caffeine. Have none in the evening."
+  },
+  {
+   "heading": "In the evening",
+   "text": "Do not drink alcohol in the evening.\nDo not eat a big meal in the 2 hours before bed.\nTurn off the TV, the computer and the phone before bed.\nKeep your bedroom quiet, cool and dark.\nIf you cannot sleep after 30 minutes, get up. Do something quiet until you feel sleepy."
+  },
+  {
+   "heading": "Medicines",
+   "text": "Ask us before you take a sleeping pill from the store. Your body gets used to them quickly.\nAsk us if one of your medicines keeps you awake. Do not stop it by yourself."
+  },
+  {
+   "heading": "Call us if",
+   "text": "You feel sad or worried on most days.\nPain keeps you awake.\nYou feel sleepy when you drive.",
+   "help": true
+  },
+  {
+   "heading": "Get help right away if",
+   "text": "You think about hurting yourself. Call or text 988, or call 911.",
+   "help": true
+  }
+ ],
+ "source": "Written by an AI session for this kit",
+ "reviewBy": "2028-12-31",
+ "sample": true
+}

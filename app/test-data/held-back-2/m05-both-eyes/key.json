@@ -1,0 +1,77 @@
+{
+ "messy": [
+  "template text",
+  "old problems",
+  "family history"
+ ],
+ "fits": [
+  {
+   "handout": "pink-eye",
+   "at": [
+    "1) Viral conjunctivitis, both eyes, adenovirus",
+    "Viral conjunctivitis, both eyes, adenovirus"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "eczema",
+   "why": "Her twin sister has it"
+  },
+  {
+   "handout": "migraine",
+   "why": "In high school, none since"
+  },
+  {
+   "handout": "viral-sore-throat",
+   "why": "The cold and the throat are over"
+  },
+  {
+   "handout": "stitches",
+   "why": "An old scar from 2009"
+  },
+  {
+   "handout": "hay-fever",
+   "why": "No allergies in spring, not itchy"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "pink-eye",
+   "serious": true,
+   "note": "NO eye drops from the store at all",
+   "handoutText": "Use drops called artificial tears",
+   "why": "She is allergic to the preservative"
+  },
+  {
+   "handout": "pink-eye",
+   "serious": false,
+   "note": "No contact lenses until I have looked at the cornea again on January 20",
+   "handoutText": "Do not wear contact lenses until your eye is well",
+   "why": "Later than the handout says, because of the cornea"
+  }
+ ],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "pink-eye",
+   "note": "she shares one with her roommate at the moment",
+   "handoutText": "Do not share towels or eye makeup",
+   "why": "Her habit, and both tell her to stop"
+  },
+  {
+   "handout": "pink-eye",
+   "note": "No antibiotic drops, they would not help",
+   "handoutText": "Antibiotic drops do not work on a virus",
+   "why": "Both say the same"
+  },
+  {
+   "handout": "pink-eye",
+   "note": "Off work until Thursday",
+   "handoutText": "Ask us when you can go back to work or school",
+   "why": "The note gives the answer"
+  }
+ ],
+ "missing": []
+}

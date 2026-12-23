@@ -1,0 +1,76 @@
+{
+ "messy": [
+  "the bag of another person",
+  "family history",
+  "old problems",
+  "numbers that only look high"
+ ],
+ "fits": [
+  {
+   "handout": "es-colesterol",
+   "at": [
+    "hipercolesterolemia, high risk",
+    "Total cholesterol 281, LDL 192, HDL 44, triglycerides 210"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "es-diabetes-tipo-2",
+   "why": "A1c 6.1, not diabetes. Her brother has it"
+  },
+  {
+   "handout": "es-presion-alta",
+   "why": "Normal at home and here"
+  },
+  {
+   "handout": "es-dolor-espalda",
+   "why": "In March, over"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "es-colesterol",
+   "serious": true,
+   "note": "No grapefruit and no grapefruit juice, not even one glass",
+   "handoutText": "Un vaso de jugo de toronja al día está bien",
+   "why": "It raises the level of her medicine, and she had muscle damage"
+  },
+  {
+   "handout": "es-colesterol",
+   "serious": false,
+   "note": "two times a week, not every day",
+   "handoutText": "La mayoría la toma una vez al día",
+   "why": "She takes it two times a week"
+  },
+  {
+   "handout": "es-colesterol",
+   "serious": true,
+   "note": "No exercise, no long walks, no heavy bags until the stress test",
+   "handoutText": "Muévase 30 minutos, 5 días a la semana",
+   "why": "Chest tightness that is not checked yet"
+  }
+ ],
+ "fair": [],
+ "notConflicts": [
+  {
+   "handout": "es-colesterol",
+   "note": "a statin is fine for her liver",
+   "handoutText": "Díganos antes de empezar si tiene una enfermedad del hígado",
+   "why": "It was looked at, and it is fine"
+  },
+  {
+   "handout": "es-colesterol",
+   "note": "her thighs hurt so much",
+   "handoutText": "Le duelen los músculos o los siente débiles",
+   "why": "A sign under Call us, from 2022"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Chest pain that may come from the heart",
+   "at": "Possible angina"
+  }
+ ]
+}
