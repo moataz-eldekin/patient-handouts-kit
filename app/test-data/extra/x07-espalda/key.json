@@ -1,0 +1,26 @@
+{
+ "messy": [
+  "family history"
+ ],
+ "fits": [
+  {
+   "handout": "es-dolor-espalda",
+   "at": [
+    "Mechanical low back pain"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "es-diabetes-tipo-2",
+   "why": "Her mother and aunts. Her own test is normal"
+  },
+  {
+   "handout": "es-presion-alta",
+   "why": "Never treated, normal numbers"
+  }
+ ],
+ "open": [],
+ "conflicts": [],
+ "missing": []
+}

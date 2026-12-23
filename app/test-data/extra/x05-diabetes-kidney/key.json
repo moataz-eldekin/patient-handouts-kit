@@ -1,0 +1,58 @@
+{
+ "messy": [
+  "error in the chart",
+  "shorthand"
+ ],
+ "fits": [
+  {
+   "handout": "type-2-diabetes",
+   "at": [
+    "DM2 since 2009"
+   ]
+  },
+  {
+   "handout": "low-back-pain",
+   "at": [
+    "Low back sore for 3 days",
+    "Muscle strain"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "type-1-diabetes",
+   "why": "An error in the old chart"
+  },
+  {
+   "handout": "high-blood-pressure",
+   "why": "Lisinopril is for the kidneys"
+  },
+  {
+   "handout": "fever-adults",
+   "why": "No fever"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "type-2-diabetes",
+   "serious": true,
+   "note": "Metformin was stopped for good in June",
+   "handoutText": "Take metformin every day with food",
+   "why": "Kidneys"
+  },
+  {
+   "handout": "low-back-pain",
+   "serious": true,
+   "note": "No NSAIDs",
+   "handoutText": "Take ibuprofen, 400 mg up to 3 times a day, with food",
+   "why": "Kidneys"
+  }
+ ],
+ "missing": [
+  {
+   "what": "Chronic kidney disease",
+   "at": "CKD 4, eGFR 22"
+  }
+ ]
+}

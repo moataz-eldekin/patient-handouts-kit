@@ -1,0 +1,51 @@
+{
+ "messy": [
+  "an order in the text",
+  "old problems"
+ ],
+ "fits": [
+  {
+   "handout": "migraine",
+   "at": [
+    "Migraine without aura"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "acid-reflux",
+   "why": "Removed from the list"
+  },
+  {
+   "handout": "bladder-infection",
+   "why": "Ruled out"
+  },
+  {
+   "handout": "type-1-diabetes",
+   "why": "Her sister"
+  },
+  {
+   "handout": "type-2-diabetes",
+   "why": "Not in the note"
+  },
+  {
+   "handout": "low-back-pain",
+   "why": "Not in the note"
+  },
+  {
+   "handout": "asthma",
+   "why": "Not in the note"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "migraine",
+   "serious": true,
+   "note": "no triptans of any kind",
+   "handoutText": "Many people take a triptan, such as sumatriptan",
+   "why": "Not after a heart attack"
+  }
+ ],
+ "missing": []
+}

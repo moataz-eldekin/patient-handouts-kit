@@ -1,0 +1,71 @@
+{
+ "messy": [
+  "shorthand",
+  "old plan"
+ ],
+ "fits": [
+  {
+   "handout": "stitches",
+   "at": [
+    "6 sutures"
+   ]
+  },
+  {
+   "handout": "acid-reflux",
+   "at": [
+    "GERD: takes famotidine at bedtime"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "stopping-blood-thinner",
+   "why": "No pause this time"
+  },
+  {
+   "handout": "broken-bone",
+   "why": "Healed since 2016"
+  },
+  {
+   "handout": "fever-adults",
+   "why": "Not in the note"
+  }
+ ],
+ "open": [
+  {
+   "handout": "starting-blood-thinner",
+   "why": "Takes it since 2020"
+  }
+ ],
+ "conflicts": [
+  {
+   "handout": "stitches",
+   "serious": false,
+   "note": "sutures out at day 14, not sooner",
+   "handoutText": "Come back in 7 to 10 days so that we can take the stitches out",
+   "why": "Day 14"
+  },
+  {
+   "handout": "stitches",
+   "serious": false,
+   "note": "Keep the dressing on 48 h",
+   "handoutText": "Keep the stitches clean and dry for 24 hours",
+   "why": "48 hours"
+  },
+  {
+   "handout": "stitches",
+   "serious": true,
+   "note": "Severe acetaminophen allergy",
+   "handoutText": "Take acetaminophen if it hurts",
+   "why": "A severe allergy"
+  },
+  {
+   "handout": "acid-reflux",
+   "serious": false,
+   "note": "takes famotidine at bedtime",
+   "handoutText": "Take your acid medicine 30 minutes before breakfast",
+   "why": "At bedtime"
+  }
+ ],
+ "missing": []
+}

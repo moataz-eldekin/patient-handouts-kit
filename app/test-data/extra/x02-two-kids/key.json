@@ -1,0 +1,56 @@
+{
+ "messy": [
+  "another patient",
+  "shorthand"
+ ],
+ "fits": [
+  {
+   "handout": "broken-bone",
+   "at": [
+    "buckle fx distal radius"
+   ]
+  },
+  {
+   "handout": "viral-sore-throat",
+   "at": [
+    "Viral."
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "ear-infection-children",
+   "why": "That is her brother"
+  },
+  {
+   "handout": "strep-throat",
+   "why": "The test is negative"
+  },
+  {
+   "handout": "fever-children",
+   "why": "No fever"
+  },
+  {
+   "handout": "stomach-virus",
+   "why": "Only from the medicine"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "broken-bone",
+   "serious": false,
+   "note": "OK to take the splint off for a bath",
+   "handoutText": "Do not take it off by yourself",
+   "why": "The splint may come off for a bath"
+  },
+  {
+   "handout": "broken-bone",
+   "serious": false,
+   "note": "acetaminophen makes her throw up, so do not use it",
+   "handoutText": "Take acetaminophen for pain",
+   "why": "She must not take it"
+  }
+ ],
+ "missing": []
+}

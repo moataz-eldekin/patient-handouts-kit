@@ -1,0 +1,45 @@
+{
+ "messy": [
+  "copied-forward",
+  "shorthand"
+ ],
+ "fits": [
+  {
+   "handout": "stomach-virus",
+   "at": [
+    "Viral gastroenteritis"
+   ]
+  },
+  {
+   "handout": "high-blood-pressure",
+   "at": [
+    "HTN, 128/70, stable"
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "handout": "low-back-pain",
+   "why": "Copied from an old visit, and it is over"
+  },
+  {
+   "handout": "asthma",
+   "why": "Only as a child"
+  },
+  {
+   "handout": "fever-adults",
+   "why": "No fever"
+  }
+ ],
+ "open": [],
+ "conflicts": [
+  {
+   "handout": "high-blood-pressure",
+   "serious": true,
+   "note": "no potassium based salt products because of K",
+   "handoutText": "A salt substitute from the store can help you cut down on salt",
+   "why": "Potassium is already high"
+  }
+ ],
+ "missing": []
+}
