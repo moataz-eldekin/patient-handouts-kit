@@ -25,7 +25,7 @@ export function handoutInput(body: Record<string, unknown>): HandoutContent {
   if (!Array.isArray(body.sections) || !body.sections.length || body.sections.length > 12) throw bad("Write 1 to 12 sections.");
   const sections = (body.sections as unknown[]).map((s, i): Section => {
     const o = (s && typeof s === "object" ? s : {}) as Record<string, unknown>;
-    return { heading: textField(o.heading, `The heading of section ${i + 1}`, 80, true).replace(/\s+/g, " "), text: bodyLines(textField(o.text, `The text of section ${i + 1}`, MAX_BODY, true).replace(/\r\n?/g, "\n")).join("\n") };
+    return { heading: textField(o.heading, `The heading of section ${i + 1}`, 80, true).replace(/\s+/g, " "), text: bodyLines(textField(o.text, `The text of section ${i + 1}`, MAX_BODY, true).replace(/\r\n?/g, "\n")).join("\n"), ...(o.help === true ? { help: true as const } : {}) };
   });
   if (sections.reduce((n, s) => n + s.text.length, 0) > MAX_BODY) throw bad(`The text can be at most ${MAX_BODY} characters in all.`);
   if (sections.flatMap((s) => bodyLines(s.text)).length > 60) throw bad("The text can have at most 60 lines.");

@@ -56,6 +56,7 @@ export async function changeVisit(id: string, change: (v: Visit, lib: Library, u
   const user = await requireApiUser("clinician", ...also);
   const { visit, library } = await updateVisit(id, (v, lib) => {
     if (!onTeam(user, v) && !also.includes(user.role)) throw noVisit();
+    Object.assign(v, withoutStoppedRun(v)); // work that a restart ended is not "still going"
     change(v, lib, user);
   });
   // A person who took themselves off the visit gets the answer to that save, and cannot open it any more.

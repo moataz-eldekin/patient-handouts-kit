@@ -3,7 +3,7 @@ import { inWords } from "./handouts";
 import type { HandoutContent, Lang, Section } from "./types";
 
 export type FormValue = { title: string; language: Lang; fromYears: string; fromMonths: string; toYears: string; topic: string; notFor: string; source: string; reviewBy: string; sample: boolean; sections: Section[] };
-export const EMPTY: FormValue = { title: "", language: "en", fromYears: "18", fromMonths: "0", toYears: "", topic: "", notFor: "", source: "", reviewBy: "", sample: false, sections: [{ heading: "What it is", text: "" }, { heading: "What to do", text: "" }, { heading: "Call us if", text: "" }, { heading: "Call 911 if", text: "" }] };
+export const EMPTY: FormValue = { title: "", language: "en", fromYears: "18", fromMonths: "0", toYears: "", topic: "", notFor: "", source: "", reviewBy: "", sample: false, sections: [{ heading: "What it is", text: "" }, { heading: "What to do", text: "" }, { heading: "Call us if", text: "", help: true }, { heading: "Call 911 if", text: "", help: true }] };
 
 export const toForm = (c: HandoutContent): FormValue => ({
   title: c.title, language: c.language, fromYears: String(Math.floor(c.fromMonths / 12)), fromMonths: String(c.fromMonths % 12), toYears: c.toYears === null ? "" : String(c.toYears),

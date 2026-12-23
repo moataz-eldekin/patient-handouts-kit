@@ -24,7 +24,7 @@ import type { AppError, Role, Small, VisitView } from "@/lib/types";
 const read = (a: unknown) => (a as { visit: VisitView }).visit;
 /** An older copy never replaces a newer one. The library counts too: a handout can lose its approval while the visit stays the same. */
 const newer = (next: VisitView, now: VisitView) => next.version > now.version || (next.version === now.version && next.libraryRev >= now.libraryRev);
-const every = (v: VisitView) => (v.running ? 1500 : undefined);
+const every = (v: VisitView) => (v.running || v.cards.some((c) => c.comparing) ? 1500 : undefined);
 
 /** What every part of the page gets. */
 export type VisitPart = { visit: VisitView; url: string; prefix: string; checked: boolean; save: (send: () => Promise<unknown>) => Promise<VisitView>; refresh: () => Promise<VisitView | undefined> };
@@ -72,7 +72,7 @@ export function VisitPage({ initial, role, userId, clinicians, demo }: { initial
 
   if (gone) return <NoAnswer problem={problem!} gone />;
   const reasons = [...new Set(v.cards.flatMap((c) => c.lines.map((l) => l.n)))];
-  const askable = v.canEdit && !v.running;
+  const askable = v.canEdit && !v.running && !v.cards.some((c) => c.comparing);
   return (
     <div className="flex flex-1 flex-col">
       {v.state === "ready" && checked ? null : <p className="fixed inset-x-0 top-0 hidden bg-paper py-1 text-center text-[14px] font-semibold print:block">{waiting ? NOT_CONFIRMED_LABEL : label}</p>}
@@ -141,12 +141,25 @@ export function VisitPage({ initial, role, userId, clinicians, demo }: { initial
             {v.cards.length ? (
               <ul className="flex flex-col gap-4">
                 {v.cards.map((c) => (
-                  <SuggestionCard key={c.handout} card={c} {...part} />
+                  <SuggestionCard key={c.handout} card={c} {...part} demo={demo} />
                 ))}
               </ul>
             ) : (
               <p className="rounded-[16px] bg-paper p-5 text-[15px]">{v.running ? "M1 is reading." : v.notChecked ? v.notChecked : NOTHING_FITS}</p>
             )}
+            {v.found.length && !v.running ? (
+              <Box title={`What M1 read as a problem of this patient now (${v.found.length})`}>
+                <ul className="flex flex-col gap-3">
+                  {v.found.map((f, i) => (
+                    <li key={i} className="flex flex-col gap-1 border-t border-fog pt-2">
+                      <NoteLines lines={f.lines} />
+                      <span className="pl-10 text-[13px] text-graphite">{f.handouts.length ? `Handouts about it: ${f.handouts.join(", ")}` : "M1 names no handout about it."}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="text-[14px] text-graphite">M1 can miss a problem. Read the whole note.</p>
+              </Box>
+            ) : null}
             {v.unread.length && !v.running ? (
               <Box title={NOT_CHECKED}>
                 <p>M1 gave no answer that the app can use for: {v.unread.join(", ")}. Read the note, and add one by hand when it fits.</p>

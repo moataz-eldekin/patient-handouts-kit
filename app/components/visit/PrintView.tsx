@@ -2,7 +2,8 @@
 
 import { ArrowLeft, Printer } from "lucide-react";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { HandoutText } from "@/components/library/HandoutText";
 import { LocalDay } from "@/components/LocalDay";
 import { NoAnswer } from "@/components/NoAnswer";
@@ -15,6 +16,8 @@ import type { HandoutVersion, Lang, VisitView } from "@/lib/types";
 
 const read = (a: unknown) => (a as { visit: VisitView }).visit;
 const newer = (next: VisitView, now: VisitView) => next.version > now.version || (next.version === now.version && next.libraryRev >= now.libraryRev);
+/** A print must start this soon after the server's answer. */
+const PRINT_MS = 3_000;
 /** The few fixed words around the handouts, in the patient's language. */
 const WORDS: Record<Lang, { call: string; note: string; sample: string }> = {
   en: { call: "Questions? Call us:", note: "A note from your clinician", sample: SAMPLE_LABEL },
@@ -23,9 +26,13 @@ const WORDS: Record<Lang, { call: string; note: string; sample: string }> = {
 
 /** The packet: the approved texts as they are, the clinic, and the clinician's own note. Nothing that M1 answered is on this page. */
 export function PrintView({ initial, clinic, earlier }: { initial: VisitView; clinic: Clinic; earlier?: number }) {
-  const { data: v, checked, problem, gone, refresh } = useLive(`/api/visits/${initial.id}`, initial, read, { newer });
+  const { data: v, checked: answered, problem, gone, refresh } = useLive(`/api/visits/${initial.id}`, initial, read, { newer });
   const [asked, setAsked] = useState(0);
   const printed = useRef(0);
+  /** When the server answered a question that this page asked for a print. Without a fresh answer, the browser prints no packet. */
+  const askedAt = useRef(0);
+  const [tooOld, setTooOld] = useState(false);
+  const checked = answered && !tooOld;
   const past = earlier ? v.earlier[earlier - 1] : undefined;
   const state = earlier ? "old" : v.state;
   const label = checked ? STATE_LABEL[state] : NOT_CONFIRMED_LABEL;
@@ -39,9 +46,29 @@ export function PrintView({ initial, clinic, earlier }: { initial: VisitView; cl
     document.title = `${label}: ${v.title}`;
   }, [label, v.title]);
   /** The page asks the server first, so what is printed is the newest state. */
-  async function print() {
-    if (await refresh()) setAsked((n) => n + 1);
-  }
+  const print = useCallback(async () => {
+    if (!(await refresh())) return;
+    askedAt.current = Date.now();
+    setAsked((n) => n + 1);
+  }, [refresh]);
+  /** The browser's own print command cannot wait for the server. The keys go to our button, and the menu prints a page without the packet. */
+  useEffect(() => {
+    const keys = (e: KeyboardEvent) => {
+      if (!(e.ctrlKey || e.metaKey) || e.altKey || e.shiftKey || e.key.toLowerCase() !== "p") return;
+      e.preventDefault();
+      void print();
+    };
+    const before = () => Date.now() - askedAt.current > PRINT_MS && flushSync(() => setTooOld(true));
+    const done = () => setTooOld(false);
+    window.addEventListener("keydown", keys);
+    window.addEventListener("beforeprint", before);
+    window.addEventListener("afterprint", done);
+    return () => {
+      window.removeEventListener("keydown", keys);
+      window.removeEventListener("beforeprint", before);
+      window.removeEventListener("afterprint", done);
+    };
+  }, [print]);
   useEffect(() => {
     if (asked === printed.current) return;
     printed.current = asked;
@@ -77,7 +104,7 @@ export function PrintView({ initial, clinic, earlier }: { initial: VisitView; cl
         ) : null}
         {checked && state === "draft" && v.toDecide ? <p className="font-normal">{v.toDecide} still to decide.</p> : null}
       </div>
-      {!checked ? <p className="hidden text-[20px] font-semibold print:block">{NOT_CONFIRMED_LABEL}. Do not use this page.</p> : null}
+      {!checked ? <p className="hidden text-[20px] font-semibold print:block">{NOT_CONFIRMED_LABEL}. Do not use this page. To print the packet, use the button &ldquo;Print or save as PDF&rdquo; on the page.</p> : null}
       {checked && !handouts.length ? (
         <p>
           <strong>{label}.</strong> {earlier && !past ? "There is no such packet." : "No handout is chosen yet."}

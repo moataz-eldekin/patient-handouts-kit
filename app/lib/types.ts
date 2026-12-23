@@ -40,7 +40,12 @@ export type LogEntry = { at: string; by: string; byId?: string; what: string };
 
 export type Lang = "en" | "es";
 /** Every line of `text` is one line of the handout. */
-export type Section = { heading: string; text: string };
+export type Section = {
+  heading: string;
+  text: string;
+  /** Set by the editor: this section says when to call or when to get care. Its lines are never a conflict with a note by themselves. */
+  help?: true;
+};
 export type HandoutContent = {
   title: string;
   language: Lang;
@@ -71,8 +76,19 @@ export type Line = { n: number; from: number; to: number };
 
 /** "now": this patient has it or starts it now. "not_now": only ruled out, denied, past, or somebody else's. */
 export type Status = "now" | "not_now" | "unsure";
+/** What a conflict is about. */
+export type Matter = "medicine" | "dose" | "allergy" | "not_for" | "plan" | "not_sorted";
 /** Lines of the note, and the line of the handout that may say something else. */
-export type Conflict = { noteLines: number[]; handoutLine: number };
+export type Conflict = {
+  noteLines: number[];
+  handoutLine: number;
+  /** Set for a strong flag, which needs one more confirmation. Without it, this is a quiet note. */
+  strong?: Matter;
+  /** The line of the note that says why the handout line is about this patient, when that depends on sex, age or pregnancy. */
+  because?: number;
+};
+/** A line of the note that M1 took as a problem of this patient now, and the handouts that it named for it. */
+export type Found = { lines: number[]; handouts: string[] };
 
 /** What M1 answered about one handout, after code checked every number. No words of M1 are kept. */
 export type Match = {
@@ -80,6 +96,8 @@ export type Match = {
   n: number;
   first: { status: Status; lines: number[] };
   second?: { status: Status; lines: number[]; conflicts: Conflict[] };
+  /** The handout was added by hand, and M1 only compared its lines. It did not say if the handout is right for this patient. */
+  onlyCompared?: true;
   /** Why the second reading cannot be used. A person must read this handout against the note. */
   problem?: string;
 };
@@ -92,6 +110,8 @@ export type Item = {
   n: number;
   match?: Match;
   byHand?: string;
+  /** M1 is comparing this one handout with the note. */
+  comparing?: { id: string; startedAt: string; server?: string };
   choice?: Choice;
   /** Kept when a choice goes back to "to decide". */
   keptReason?: string;
@@ -135,7 +155,7 @@ export type Visit = {
   language: Lang;
   patientRev: number;
   /** The run in progress. A result from an older run is thrown away. */
-  run?: { id: string; startedAt: string };
+  run?: { id: string; startedAt: string; server?: string };
   error?: AppError;
   /** Why M1's first reading cannot be used in full. The visit is then "Not checked, a person must read it". */
   problem?: string;
@@ -143,6 +163,8 @@ export type Visit = {
   readWith: { id: string; n: number }[];
   /** Handouts of `readWith` for which M1 gave no answer that code could accept. */
   unread: string[];
+  /** What M1 took as a problem of this patient now. Undefined: M1 did not say it in a way that code could accept. */
+  found?: Found[];
   /** Why M1's answers are about an older state of the visit. */
   stale?: string;
   items: Item[];
@@ -160,8 +182,8 @@ export type Visit = {
 // ---------- What a page gets ----------
 
 export type Kind = "fits" | "unsure" | "not_checked" | "by_hand";
-export type HandoutLine = { n: number; heading: string; text: string };
-export type Shown = { note: { n: number; text: string }[]; handout: HandoutLine };
+export type HandoutLine = { n: number; heading: string; text: string; help?: true };
+export type Shown = { note: { n: number; text: string }[]; handout: HandoutLine; strong?: Matter; because?: { n: number; text: string } };
 /** One handout that the clinician must decide on. */
 export type Card = {
   handout: string;
@@ -173,6 +195,14 @@ export type Card = {
   /** The reason: lines of the note, word for word. */
   lines: { n: number; text: string }[];
   conflicts: Shown[];
+  /** Lines that say something else, but not about a medicine, a dose, an allergy, a "Not for" line or a changed plan. They need no confirmation. */
+  quiet: Shown[];
+  /** M1 did not compare the text of this handout with the note. A button offers it. */
+  /** What M1 said about a handout that was added by hand, when somebody asked it to compare the text. */
+  compared?: Status;
+  notCompared: boolean;
+  /** M1 is comparing it now. */
+  comparing: boolean;
   /** Why this handout cannot be given now. Exact checks by code. */
   blocked: string[];
   needsConfirm: boolean;
@@ -213,6 +243,8 @@ export type VisitView = {
   excluded: Small[];
   topics: { words: string; line: { n: number; text: string } }[];
   topicsProblem?: string;
+  /** What M1 took as a problem now, with the titles of the handouts that it named for it. */
+  found: { lines: { n: number; text: string }[]; handouts: string[] }[];
   /** Handouts for this age and language for which M1 gave no answer that code could accept. */
   unread: string[];
   /** Approved handouts that M1 has not seen for this visit. */

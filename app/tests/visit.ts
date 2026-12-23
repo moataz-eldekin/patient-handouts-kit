@@ -1,8 +1,8 @@
 /** The state of a visit: cards, decisions, and when a packet is ready. Run: npx tsx tests/visit.ts */
-import { addByHand, askAgain, backToDraft, beginRun, decide, makeReady, mayDelete, setNote, setPatient, setTeam, takeReading } from "../lib/pipeline";
+import { addByHand, askAgain, backToDraft, beginCompare, beginRun, decide, makeReady, mayDelete, setNote, setPatient, setTeam, takeReading, withoutStoppedRun } from "../lib/pipeline";
 import { approve, editHandout, handoutInput, withdraw } from "../lib/library";
 import { OLD_LABEL, packetLabel, READY_LABEL } from "../lib/labels";
-import type { Handout, Library, Status, Visit } from "../lib/types";
+import type { Conflict, Handout, Library, Status, Visit } from "../lib/types";
 import { buildView, changedSince, isReady, kindOf, sawOf, seal, stateOf } from "../lib/view";
 import { content, dana, haddad, handout, item, library, makeVisit, match, nair, version } from "./fixtures";
 import { check, done, refused, refusedWith, same } from "./harness";
@@ -12,7 +12,8 @@ process.env.SULLY_API_KEY = "test"; // the actions ask the app itself if it runs
 const S: Status[] = ["now", "not_now", "unsure"];
 const copy = <T,>(x: T): T => JSON.parse(JSON.stringify(x)) as T;
 const view = (v: Visit, lib: Library) => buildView(v, lib, w, { canEdit: true, calls: true });
-const conflict = [{ handoutLine: 2, noteLines: [2] }];
+const conflict: Conflict[] = [{ handoutLine: 2, noteLines: [2], strong: "medicine" }];
+const quiet: Conflict[] = [{ handoutLine: 1, noteLines: [1] }];
 
 // Two readings: only when both say the same does the page say it.
 for (const a of S) for (const b of S) same(`${a} and ${b}`, kindOf(match(a, b)), a === "now" && b === "now" ? "fits" : a === "not_now" && b === "not_now" ? "not_now" : "unsure");
@@ -77,7 +78,7 @@ async function main() {
     await refused(`${name}: the visit stays as the record`, 409, () => mayDelete(y));
   }
   // Even when a field changes without an action, the packet does not count as ready.
-  const parts: [string, (y: Visit) => void][] = [["text", (y) => void (y.text += "x")], ["age", (y) => void y.ageMonths++], ["language", (y) => void (y.language = "es")], ["choice", (y) => void (y.items[0].choice!.reason = "x")], ["match", (y) => void (y.items[0].match!.first.lines = [2])], ["note", (y) => void (y.note.text = "x")], ["topics", (y) => void (y.topics = [])], ["unread", (y) => void (y.unread = ["x"])], ["problem", (y) => void (y.problem = "x")], ["stale", (y) => void (y.stale = "x")]];
+  const parts: [string, (y: Visit) => void][] = [["text", (y) => void (y.text += "x")], ["age", (y) => void y.ageMonths++], ["language", (y) => void (y.language = "es")], ["choice", (y) => void (y.items[0].choice!.reason = "x")], ["match", (y) => void (y.items[0].match!.first.lines = [2])], ["note", (y) => void (y.note.text = "x")], ["topics", (y) => void (y.topics = [])], ["found", (y) => void (y.found = [{ lines: [1], handouts: [] }])], ["quiet note", (y) => void y.items[0].match!.second!.conflicts.push(...quiet)], ["unread", (y) => void (y.unread = ["x"])], ["problem", (y) => void (y.problem = "x")], ["stale", (y) => void (y.stale = "x")]];
   for (const [name, change] of parts) {
     const y = copy(x);
     change(y);
@@ -133,7 +134,9 @@ async function main() {
   const again = (m: ReturnType<typeof match>) => { const y = copy(y0); takeReading(y, reading(m)); return y.items.find((i) => i.handout === "ankle")!; };
   check("the same answer keeps the choice", again(match("now", "now", conflict)).choice?.answer === "give");
   check("fewer conflicts keep the choice", again(match("now", "now")).choice?.answer === "give");
-  check("a new conflict opens it again", !again(match("now", "now", [...conflict, { handoutLine: 1, noteLines: [1] }])).choice);
+  check("a new conflict opens it again", !again(match("now", "now", [...conflict, { handoutLine: 1, noteLines: [1], strong: "dose" }])).choice);
+  check("a new quiet note opens it again", !again(match("now", "now", [...conflict, ...quiet])).choice);
+  check("a strong flag that is only a quiet note now keeps the choice", again(match("now", "now", [{ handoutLine: 2, noteLines: [2] }])).choice?.answer === "give");
   check("another answer opens it again", !again(match("now", "not_now", conflict)).choice);
   check("no second reading opens it again", !again(match("now")).choice);
   check("a new version opens it again", !again({ ...match("now", "now", conflict), n: 2 }).choice);
@@ -147,6 +150,60 @@ async function main() {
   check("M1 got no handouts", view(makeVisit({ readWith: [] }), L).notChecked!.startsWith("Not checked, a person must read it"));
   same("handouts without an answer are named, but only for this age and language", view(makeVisit({ unread: ["ankle", "es", "child"] }), L).unread, ["Ankle sprain"]);
   check("one run at a time", (() => { const y = makeVisit(); beginRun(y); try { beginRun(y); return false; } catch { return true; } })());
+
+  // Two levels: a quiet note is on the card, and needs no confirmation.
+  const soft = makeVisit({ items: [item("ankle", match("now", "now", quiet))] });
+  same("a quiet note", [view(soft, L).cards[0].quiet.length, view(soft, L).cards[0].conflicts.length, view(soft, L).cards[0].needsConfirm], [1, 0, false]);
+  give(soft, "ankle");
+  same("given without a tick", view(soft, L).given, 1);
+
+  // The age changed while M1 was reading.
+  const during = makeVisit({ readWith: [] });
+  beginRun(during);
+  setPatient(during, { ageMonths: 300, language: "en", rev: 0 }, nair);
+  during.run = undefined;
+  takeReading(during, reading(match("now", "now")), during.patientRev === 0 ? undefined : during.stale);
+  check("the page still says that the age changed after M1 read the note", Boolean(view(during, L).stale), during.stale);
+
+  // The server was started again while M1 was reading.
+  const going = makeVisit();
+  beginRun(going);
+  check("work of this server goes on", withoutStoppedRun(going) === going);
+  going.run!.server = "another process";
+  const stopped = view(withoutStoppedRun(going), L);
+  check("work of an earlier process has stopped, and the page says so", !stopped.running && stopped.notChecked!.includes("The server was probably restarted. You can ask M1 again."), stopped.notChecked);
+  check("and M1 can be asked again at once", (() => { const y = Object.assign(going, withoutStoppedRun(going)); beginRun(y); return Boolean(y.run); })());
+
+  // Comparing one handout that was added by hand.
+  const one1 = makeVisit();
+  addByHand(one1, L, "ankle", nair);
+  check("by hand: the card says that its text was not compared", view(one1, L).cards[0].notCompared);
+  await refused("only a handout that was added by hand", 404, () => beginCompare(copy(v), L, "ankle", nair));
+  await refused("a handout that is not on the page cannot be compared", 404, () => beginCompare(makeVisit(), L, "__proto__", nair));
+  beginCompare(one1, L, "ankle", nair);
+  check("logged with a name", one1.log.at(-1)!.by === "Dr. Nair" && view(one1, L).cards[0].comparing);
+  await refused("one press, one question", 409, () => beginCompare(one1, L, "ankle", nair));
+  await refused("no decision while M1 compares", 409, () => give(one1, "ankle", { confirmed: true }));
+  await refused("M1 is not asked for the whole visit at the same time", 409, () => askAgain(one1, nair));
+  const cut = copy(one1);
+  cut.items[0].comparing!.server = "another process";
+  const after = view(withoutStoppedRun(cut), L).cards[0];
+  check("a restart while it compares: not compared, and it says why", after.notCompared && !after.comparing && after.problem!.includes("restarted"), after);
+  Object.assign(one1.items[0], { comparing: undefined, match: { ...match("now", "now", conflict), onlyCompared: true } });
+  const compared = view(one1, L).cards[0];
+  same("compared: still by hand, with its flag", [compared.kind, compared.notCompared, compared.compared, compared.conflicts.length], ["by_hand", false, "now", 1]);
+  await refused("compared already", 409, () => beginCompare(one1, L, "ankle", nair));
+  const later = copy(one1);
+  takeReading(later, reading(match("now", "now"), "asthma"));
+  check("M1 reads the note again and does not name it: the comparison still counts", !view(later, L).cards.find((c) => c.handout === "ankle")!.notCompared);
+  setPatient(one1, { ageMonths: 300, language: "en", rev: 0 }, nair);
+  check("another age: it must be compared again", view(one1, L).cards[0].notCompared);
+  const packed = makeVisit();
+  addByHand(packed, L, "ankle", nair);
+  give(packed, "ankle", { confirmed: true });
+  ready(packed);
+  beginCompare(packed, L, "ankle", haddad);
+  check("a ready packet goes back to draft", stateOf(packed, L, w) === "draft" && packed.earlier.length === 1);
 
   // Notes and team.
   const n = makeVisit();

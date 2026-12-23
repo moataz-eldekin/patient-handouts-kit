@@ -11,7 +11,7 @@ export const NOT_FOR = "Not for";
 
 /** Every line of a handout, numbered. The "not for" notes come last. */
 export function handoutLines(c: Pick<HandoutContent, "sections" | "notFor">): HandoutLine[] {
-  const all = [...c.sections.flatMap((s) => bodyLines(s.text).map((text) => ({ heading: s.heading, text }))), ...c.notFor.map((text) => ({ heading: NOT_FOR, text }))];
+  const all = [...c.sections.flatMap((s) => bodyLines(s.text).map((text) => ({ heading: s.heading, text, ...(s.help ? { help: true as const } : {}) }))), ...c.notFor.map((text) => ({ heading: NOT_FOR, text }))];
   return all.map((l, i) => ({ n: i + 1, ...l }));
 }
 export const bodyLines = (text: string): string[] => text.split("\n").map((l) => l.trim()).filter(Boolean);
@@ -93,7 +93,9 @@ export function readingGrade(c: Pick<HandoutContent, "sections" | "language">): 
 
 /** The content without who wrote it and when. */
 export const contentOf = ({ title, language, fromMonths, toYears, topic, notFor, source, reviewBy, sample, sections }: HandoutContent): HandoutContent => ({ title, language, fromMonths, toYears, topic, notFor, source, reviewBy, sample, sections });
-export const sectionsText = (s: Section[]): string => s.map((x) => `${x.heading}\n${x.text}`).join("\n\n");
+/** How a list of changes names the box "says when to call or get care". */
+const HELP_MARK = " (when to call or get care)";
+export const sectionsText = (s: Section[]): string => s.map((x) => `${x.heading}${x.help ? HELP_MARK : ""}\n${x.text}`).join("\n\n");
 type Section = HandoutContent["sections"][number];
 /** The fields of a handout in words, for showing what changed. */
 export const inWords = (c: HandoutContent): Record<string, string> => ({

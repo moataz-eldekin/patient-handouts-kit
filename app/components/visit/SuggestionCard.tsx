@@ -9,17 +9,17 @@ import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { ErrorNotice } from "@/components/ui/ErrorNotice";
 import { Input } from "@/components/ui/Field";
-import { asAppError, sendJson } from "@/lib/client";
+import { asAppError, postJson, sendJson } from "@/lib/client";
 import { useForm } from "@/lib/forms";
 import { SAMPLE_LABEL } from "@/lib/handouts";
-import { CHECKING, CONFLICT, KIND_LABELS, STATUS_TEXT } from "@/lib/labels";
+import { CHECKING, CONFLICT, KIND_LABELS, MATTER_TEXT, NOT_COMPARED, QUIET, STATUS_TEXT } from "@/lib/labels";
 import { useFocusAfter } from "@/lib/live";
-import type { AppError, Card } from "@/lib/types";
+import type { AppError, Card, Shown } from "@/lib/types";
 
 type Value = { reason: string; confirmed: boolean };
 
 /** One handout, the lines that are the reason, and the clinician's decision. Nothing is chosen in advance. */
-export function SuggestionCard({ card: c, visit: v, url, prefix, checked, save, refresh }: VisitPart & { card: Card }) {
+export function SuggestionCard({ card: c, visit: v, url, prefix, checked, save, refresh, demo }: VisitPart & { card: Card; demo: boolean }) {
   const [busy, setBusy] = useState("");
   const [error, setError] = useState<AppError | null>(null);
   const saved: Value = { reason: c.choice?.reason ?? c.keptReason ?? "", confirmed: false };
@@ -42,8 +42,21 @@ export function SuggestionCard({ card: c, visit: v, url, prefix, checked, save, 
       setBusy("");
     }
   }
+  async function compare() {
+    if (v.state !== "draft" && !window.confirm("This takes the packet back to draft. Go on?")) return;
+    setBusy("compare");
+    setError(null);
+    try {
+      await save(() => postJson(`${url}/handouts/${c.handout}/compare`, {}));
+    } catch (err) {
+      setError(asAppError(err));
+      void refresh();
+    } finally {
+      setBusy("");
+    }
+  }
   const give = c.choice?.answer === "give";
-  const off = Boolean(busy) || v.running;
+  const off = Boolean(busy) || v.running || c.comparing;
   return (
     <li id={id} className={`flex min-w-0 scroll-mt-20 flex-col gap-4 rounded-[16px] bg-paper p-5 ${c.conflicts.length && !c.decided ? "outline-2 -outline-offset-2 outline-ink" : ""}`}>
       <div className="flex flex-col gap-2">
@@ -71,7 +84,24 @@ export function SuggestionCard({ card: c, visit: v, url, prefix, checked, save, 
         </p>
       ) : null}
       {c.kind === "not_checked" ? <p className="text-[15px]">M1 did not check the text of this handout against the note. {c.problem}</p> : null}
-      {c.kind === "by_hand" && c.needsConfirm && !c.conflicts.length ? <p className="text-[15px]">M1 did not check this handout against the note.</p> : null}
+      {c.notCompared ? (
+        <div className="flex flex-col items-start gap-2 text-[15px]" aria-live="polite">
+          <p>
+            {c.comparing ? "M1 is comparing this handout with the note." : NOT_COMPARED} {c.comparing ? "" : c.problem}
+          </p>
+          {v.canEdit && !c.comparing ? (
+            <Button size="sm" variant="secondary" disabled={off || c.blocked.length > 0} aria-label={`Compare ${c.title} with the note`} onClick={() => void compare()}>
+              {busy === "compare" ? "Asking" : "Compare it with the note"}
+              {demo ? "" : " (billable)"}
+            </Button>
+          ) : null}
+        </div>
+      ) : null}
+      {c.compared ? (
+        <p className="text-[15px]">
+          M1 compared this handout with the note{c.conflicts.length || c.quiet.length ? "" : " and named no conflict"}. The problem of this handout, in the note: {STATUS_TEXT[c.compared]}.
+        </p>
+      ) : null}
       {c.lines.length ? (
         <div className="flex flex-col gap-2">
           <p className="text-[14px] font-medium">The reason, from the note</p>
@@ -82,20 +112,17 @@ export function SuggestionCard({ card: c, visit: v, url, prefix, checked, save, 
         <div className="flex flex-col gap-3 rounded-[12px] border-2 border-ink p-4">
           <p className="text-[15px] font-medium">{CONFLICT}. Compare the lines.</p>
           {c.conflicts.map((x) => (
-            <div key={x.handout.n} className="grid gap-3 border-t border-fog pt-3 sm:grid-cols-2">
-              <div className="min-w-0">
-                <p className="mb-1 text-[13px] text-graphite">The note</p>
-                <NoteLines lines={x.note} />
-              </div>
-              <div className="min-w-0">
-                <p className="mb-1 text-[13px] text-graphite">The handout, &ldquo;{x.handout.heading}&rdquo;</p>
-                <p lang={c.content.language} className="text-[15px] break-words">
-                  {x.handout.text}
-                </p>
-              </div>
-            </div>
+            <SideBySide key={x.handout.n} pair={x} lang={c.content.language} />
           ))}
           <p className="border-t border-fog pt-3 text-[14px] text-graphite">The handout is printed as it is. If you still give it, say in your note for the patient what is different for them.</p>
+        </div>
+      ) : null}
+      {c.quiet.length ? (
+        <div className="flex flex-col gap-3 rounded-[12px] border border-fog p-4">
+          <p className="text-[14px] text-graphite">{QUIET}. M1 found that they are near each other, but not against each other.</p>
+          {c.quiet.map((x) => (
+            <SideBySide key={x.handout.n} pair={x} lang={c.content.language} />
+          ))}
         </div>
       ) : null}
       <details className="rounded-[12px] border border-fog p-4">
@@ -158,5 +185,32 @@ export function SuggestionCard({ card: c, visit: v, url, prefix, checked, save, 
       )}
       {error ? <ErrorNotice error={error} /> : null}
     </li>
+  );
+}
+
+/** Lines of the note beside one line of the handout. A strong flag also says what it is about, and why it is about this patient. */
+function SideBySide({ pair: x, lang }: { pair: Shown; lang: string }) {
+  return (
+    <div className="flex flex-col gap-3 border-t border-fog pt-3">
+      {x.strong ? <p className="text-[14px] font-medium">{MATTER_TEXT[x.strong]}</p> : null}
+      <div className="grid gap-3 sm:grid-cols-2">
+        <div className="min-w-0">
+          <p className="mb-1 text-[13px] text-graphite">The note</p>
+          <NoteLines lines={x.note} />
+        </div>
+        <div className="min-w-0">
+          <p className="mb-1 text-[13px] text-graphite">The handout, &ldquo;{x.handout.heading}&rdquo;</p>
+          <p lang={lang} className="text-[15px] break-words">
+            {x.handout.text}
+          </p>
+        </div>
+      </div>
+      {x.because ? (
+        <div>
+          <p className="mb-1 text-[13px] text-graphite">Why it is about this patient</p>
+          <NoteLines lines={[x.because]} />
+        </div>
+      ) : null}
+    </div>
   );
 }

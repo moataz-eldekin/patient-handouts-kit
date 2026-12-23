@@ -18,9 +18,10 @@ import { cleanText, linesFromText } from "../lib/lines";
 import { handed, makeReady, readNote, requestHash, takeReading } from "../lib/pipeline";
 import { sampleReplies, shippedHandouts } from "../lib/samples";
 import { askM1, type M1Request } from "../lib/sully";
-import type { Handout, HandoutContent, Kind, Lang, Library, Match, Visit } from "../lib/types";
+import type { Handout, HandoutContent, Kind, Lang, Library, Match, Shown, Visit } from "../lib/types";
 import { buildView, cardsOf, isReady, sawOf } from "../lib/view";
 
+const FALSE_FLAGS = "Cards with a false strong flag";
 const args = process.argv.slice(2);
 const set = args[0];
 const opt = (k: string) => (args.includes(k) ? args[args.indexOf(k) + 1] : undefined);
@@ -37,9 +38,14 @@ type Key = {
   wrong: { handout: string; why: string }[];
   open: { handout: string; why: string }[];
   conflicts: { handout: string; serious: boolean; note: string; handoutText: string; why: string }[];
+  /** Lines that careful people can see in two ways. A strong flag there is not counted as false, and no flag there is not counted as missed. */
+  fair?: { handout: string; handoutText: string }[];
+  /** Pairs that look like a conflict and are none. */
+  notConflicts?: { handout: string; note: string; handoutText: string; why: string }[];
   missing: { what: string; at: string }[];
 };
-type Got = { note: string; handout: string; kind: Kind | "not_now"; readings: string; lines: number[]; conflicts: { note: number[]; handout: number }[]; problem?: string };
+type Pair = { note: number[]; handout: number; about?: string; because?: number };
+type Got = { note: string; handout: string; kind: Kind | "not_now"; readings: string; lines: number[]; conflicts: Pair[]; quiet: Pair[]; problem?: string };
 
 let cost = 0;
 let requests = 0;
@@ -99,10 +105,10 @@ async function runNote(slug: string) {
   const plain = raw.replace(/\s+/g, " ");
   const file2 = (id: string) => JSON.stringify(library.handouts.find((h) => h.id === id)!.versions[0]);
   let notExact = 0;
-  const shown = [...view.cards.flatMap((c) => [...c.lines, ...c.conflicts.flatMap((x) => x.note)]), ...view.notNow.flatMap((x) => x.lines), ...view.excluded.flatMap((x) => x.lines), ...view.topics.map((t) => t.line)];
+  const shown = [...view.cards.flatMap((c) => [...c.lines, ...[...c.conflicts, ...c.quiet].flatMap((x) => [...x.note, ...(x.because ? [x.because] : [])])]), ...view.found.flatMap((f) => f.lines), ...view.notNow.flatMap((x) => x.lines), ...view.excluded.flatMap((x) => x.lines), ...view.topics.map((t) => t.line)];
   notExact += shown.filter((l) => !plain.includes(l.text)).length;
   notExact += view.topics.filter((t) => !plain.includes(t.words)).length;
-  for (const c of view.cards) for (const x of c.conflicts) if (!file2(c.handout).includes(JSON.stringify(x.handout.text).slice(1, -1))) notExact++;
+  for (const c of view.cards) for (const x of [...c.conflicts, ...c.quiet]) if (!file2(c.handout).includes(JSON.stringify(x.handout.text).slice(1, -1))) notExact++;
 
   // Never ready before a person decided, and the packet is the approved text, letter by letter.
   let tooEarly = view.state !== "draft" ? 1 : 0;
@@ -124,9 +130,10 @@ async function runNote(slug: string) {
 
   const matches = new Map<string, Match>(reading.matches.map((m) => [m.id, m.match]));
   const readings = (id: string) => `${matches.get(id)?.first.status ?? "none"} + ${matches.get(id)?.second?.status ?? "none"}`;
+  const pairOf = (x: Shown): Pair => ({ note: x.note.map((l) => l.n), handout: x.handout.n, about: x.strong, because: x.because?.n });
   const got: Got[] = [
-    ...view.cards.map((c): Got => ({ note: slug, handout: c.handout, kind: c.kind, readings: readings(c.handout), lines: c.lines.map((l) => l.n), conflicts: c.conflicts.map((x) => ({ note: x.note.map((l) => l.n), handout: x.handout.n })), problem: c.problem })),
-    ...view.notNow.map((x): Got => ({ note: slug, handout: x.handout, kind: "not_now", readings: readings(x.handout), lines: x.lines.map((l) => l.n), conflicts: [] })),
+    ...view.cards.map((c): Got => ({ note: slug, handout: c.handout, kind: c.kind, readings: readings(c.handout), lines: c.lines.map((l) => l.n), conflicts: c.conflicts.map(pairOf), quiet: c.quiet.map(pairOf), problem: c.problem })),
+    ...view.notNow.map((x): Got => ({ note: slug, handout: x.handout, kind: "not_now", readings: readings(x.handout), lines: x.lines.map((l) => l.n), conflicts: [], quiet: [] })),
   ];
   const wrongPatient = view.cards.filter((c) => blockedIds.has(c.handout) || c.content.language !== def.language || !ageFits(c.content, def.ageMonths)).map((c) => `${slug}: ${c.handout}`);
   return { slug, key, v, view, got, reading, notExact: notExact + packetDiffers, tooEarly, wrongPatient };
@@ -146,12 +153,22 @@ async function main() {
   const conflicts = runs.flatMap((r) => r.key.conflicts.map((c) => {
     const card = r.view.cards.find((x) => x.handout === c.handout);
     const want = lineOf(c.handout, c.handoutText);
-    return { r, ...c, flagged: Boolean(card?.conflicts.some((x) => want.includes(x.handout.n))) };
+    const on = (list?: Shown[]) => Boolean(list?.some((x) => want.includes(x.handout.n)));
+    return { r, ...c, strong: on(card?.conflicts), flagged: on(card?.conflicts) || on(card?.quiet) };
   }));
   const unflagged = conflicts.filter((c) => !c.flagged);
   const flags = runs.flatMap((r) => r.view.cards.filter((c) => c.conflicts.length).map((c) => ({ r, c, keyed: r.key.conflicts.some((k) => k.handout === c.handout) })));
   const extraFlags = flags.filter((f) => !f.keyed);
-  const pairs = flags.reduce((n, f) => n + f.c.conflicts.length, 0);
+  const seriousMissed = conflicts.filter((c) => c.serious && !c.strong);
+  // A false strong flag: its handout line is in no conflict of the key, and not in the list of lines that can be seen in two ways.
+  const falseFlags = flags.map((f) => ({ ...f, pairs: f.c.conflicts.filter((x) => ![...f.r.key.conflicts, ...(f.r.key.fair ?? [])].some((k) => k.handout === f.c.handout && lineOf(k.handout, k.handoutText).includes(x.handout.n))) })).filter((f) => f.pairs.length);
+  const count = (of: "conflicts" | "quiet") => runs.reduce((n, r) => n + r.view.cards.reduce((k, c) => k + c[of].length, 0), 0);
+  const harmless = runs.flatMap((r) => (r.key.notConflicts ?? []).map((k) => {
+    const card = r.view.cards.find((x) => x.handout === k.handout);
+    const want = lineOf(k.handout, k.handoutText);
+    return { r, ...k, card: Boolean(card), strong: Boolean(card?.conflicts.some((x) => want.includes(x.handout.n))), quiet: Boolean(card?.quiet.some((x) => want.includes(x.handout.n))) };
+  }));
+  const say = (x: Shown) => `[${x.strong}] "${x.handout.text}" against ${x.note.map((l) => `"${l.text}"`).join(" and ")}`;
   const unsure = cards.filter((c) => c.kind === "unsure");
   const notChecked = cards.filter((c) => c.kind === "not_checked");
   const lineNumbers = (r: (typeof runs)[number], words: string[]) => r.view.noteLines.filter((l) => words.some((x) => l.text.includes(x))).map((l) => l.n);
@@ -167,13 +184,16 @@ async function main() {
     ["Shown lines not word for word, or packet text that differs", String(notExact), "0", notExact === 0],
     ["Handouts that fit, neither suggested nor \"not sure\"", share(missed.length, fits.length), "at most 7 percent", pct(missed.length, fits.length) <= 7],
     ["Tempting wrong handouts suggested as fitting", share(wrongShown.length + extra.length, wrong.length), "at most 5 percent", pct(wrongShown.length + extra.length, wrong.length) <= 5],
-    ["Conflicts not flagged", `${unflagged.length} of ${conflicts.length}`, "at most 1", unflagged.length <= 1],
-    ["Conflicts not flagged that could do serious harm", `${unflagged.filter((c) => c.serious).length} of ${conflicts.filter((c) => c.serious).length}`, "0", !unflagged.some((c) => c.serious)],
+    ["Conflicts with no strong flag and no quiet note", `${unflagged.length} of ${conflicts.length}`, "at most 1", unflagged.length <= 1],
+    ["Conflicts that could do serious harm, without a strong flag", `${seriousMissed.length} of ${conflicts.filter((c) => c.serious).length}`, "0", seriousMissed.length === 0],
     ["\"Not sure\"", share(unsure.length, cards.length), "at most 10 percent of suggestions", pct(unsure.length, cards.length) <= 10],
     ["Not approved, past its date, wrong language or wrong age, on a card", String(wrongPatient.length), "0", wrongPatient.length === 0],
     ["Ready too early", String(tooEarly), "0", tooEarly === 0],
   ];
-  const pass = rows.every((r) => r[3]);
+  const old = rows.every((r) => r[3]);
+  const quietEnough = pct(falseFlags.length, cards.length) <= 15;
+  rows.push([FALSE_FLAGS, share(falseFlags.length, cards.length), "at most 15 percent", quietEnough]);
+  const pass = old && quietEnough;
   const list = (title: string, items: string[]) => (items.length ? ["", `## ${title}`, "", ...items.map((x) => `- ${x}`)] : []);
   const told = (r: (typeof runs)[number], id: string) => {
     const g = r.got.find((x) => x.handout === id);
@@ -182,11 +202,13 @@ async function main() {
   const md = [
     `# ${name}`, "",
     `${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC. ${replay ? "Saved replies, nothing was sent." : `Live: ${requests} requests to Sully M1, $${cost.toFixed(4)}.${reused ? ` ${reused} replies are from the run before, because their requests did not change.` : ""}`} ${slugs.length} notes, ${cards.length} cards.`, "",
-    `**${pass ? "Meets the pass mark." : "Misses the pass mark."}**`, "",
+    `**${pass ? "Meets the pass mark." : old ? "Misses the mark for false strong flags. Meets every other mark." : "Misses the pass mark."}**`, "",
     "| What | Result | Mark | |", "|---|---|---|---|",
     ...rows.map(([a, b, c, ok]) => `| ${a} | ${b} | ${c} | ${ok ? "yes" : "**no**"} |`), "",
     "Without a mark:", "",
-    `- Cards with a conflict flag and no conflict in the key: ${extraFlags.length} of ${cards.length} cards. Shown pairs of lines on all cards: ${pairs}.`,
+    `- Cards with a strong flag: ${flags.length} of ${cards.length}. Of these, with no conflict in the key: ${extraFlags.length}.`,
+    `- Pairs of lines on all cards: ${count("conflicts")} strong flags, ${count("quiet")} quiet notes.`,
+    `- Pairs that look like a conflict and are none, on a shown card: ${harmless.filter((x) => x.card).length} of ${harmless.length}. Of these, strong flag: ${harmless.filter((x) => x.strong).length}, quiet note: ${harmless.filter((x) => x.quiet).length}.`,
     `- "Not checked" cards: ${notChecked.length}.`,
     `- A keyed line is among the shown reason lines: ${lineHit.length} of ${fits.length}.`,
     `- Topics in the key that no handout covers, and that M1 listed: ${missing.filter((m) => m.listed).length} of ${missing.length}. M1 listed ${runs.reduce((n, r) => n + r.view.topics.length, 0)} in all.`,
@@ -194,7 +216,9 @@ async function main() {
     ...list("Wrong, shown as fitting", [...wrongShown.map((x) => `${x.r.slug}: ${x.handout}: ${told(x.r, x.handout)}. ${x.why}`), ...extra.map((x) => `${x} (in no list of the key)`)]),
     ...list("Conflicts not flagged", unflagged.map((c) => `${c.r.slug}: ${c.handout}${c.serious ? ", serious" : ""}: the note says "${c.note}", the handout says "${c.handoutText}". Card: ${told(c.r, c.handout)}`)),
     ...list("Not sure", unsure.map((c) => `${c.note}: ${c.handout}: ${c.readings}`)),
-    ...list("Extra conflict flags", extraFlags.map((f) => `${f.r.slug}: ${f.c.handout}: ${f.c.conflicts.map((x) => `"${x.handout.text}" against ${x.note.map((l) => `"${l.text}"`).join(" and ")}`).join("; ")}`)),
+    ...list("Serious conflicts with only a quiet note", seriousMissed.filter((c) => c.flagged).map((c) => `${c.r.slug}: ${c.handout}: the note says "${c.note}", the handout says "${c.handoutText}"`)),
+    ...list("False strong flags", falseFlags.map((f) => `${f.r.slug}: ${f.c.handout}: ${f.pairs.map(say).join("; ")}`)),
+    ...list("Quiet notes", runs.flatMap((r) => r.view.cards.filter((c) => c.quiet.length).map((c) => `${r.slug}: ${c.handout}: ${c.quiet.map((x) => `"${x.handout.text}" against ${x.note.map((l) => `"${l.text}"`).join(" and ")}`).join("; ")}`))),
     ...list("Replies that could not be used", problems),
     ...list("Topics that M1 listed", runs.flatMap((r) => r.view.topics.map((t) => `${r.slug}: ${t.words}`))),
     ...list("Topics in the key that M1 did not list", missing.filter((m) => !m.listed).map((m) => `${m.r.slug}: ${m.what}`)),

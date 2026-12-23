@@ -1,5 +1,5 @@
 /** The fixed words of the app. Shared by the server and the browser. */
-import type { Kind, State, Status, VisitView } from "./types";
+import type { Kind, Matter, State, Status, VisitView } from "./types";
 
 export const DRAFT_LABEL = "Draft, not ready to give";
 export const READY_LABEL = "Ready to give";
@@ -13,6 +13,16 @@ export const CHANGED = "This changed since you opened it";
 export const NOT_SENT = "The app sends nothing to the patient.";
 export const NOTHING_IN_LIBRARY = "Nothing in your library for:";
 export const CONFLICT = "Possible conflict with the note";
+export const MATTER_TEXT: Record<Matter, string> = {
+  medicine: "About a medicine",
+  dose: "About a dose",
+  allergy: "About an allergy",
+  not_for: "Your clinic says that this handout is not for these patients",
+  plan: "About the plan for this patient",
+  not_sorted: "M1 gave no usable answer on how serious this is",
+};
+export const QUIET = "Read these lines together";
+export const NOT_COMPARED = "The text of this handout was not compared with the note.";
 
 export const STATE_LABEL: Record<State, string> = { draft: DRAFT_LABEL, ready: READY_LABEL, old: OLD_LABEL };
 /** The one place that decides what a page may say about the packet. An answer that the server has not confirmed is never "ready". */

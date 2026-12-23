@@ -7,7 +7,7 @@ import { createHash } from "node:crypto";
 import { contentOf, findHandout, handoutLines, handoutState, latest, usable, whyNot, wrongPatient, type Where } from "./handouts";
 import { lineText, shownLines } from "./lines";
 import { NOT_CHECKED } from "./labels";
-import type { Card, HandoutVersion, Item, Kind, Library, Match, Small, State, Visit, VisitView } from "./types";
+import type { Card, HandoutVersion, Item, Kind, Library, Match, Shown, Small, State, Visit, VisitView } from "./types";
 
 const short = (x: unknown) => createHash("sha256").update(JSON.stringify(x)).digest("hex").slice(0, 20);
 
@@ -39,7 +39,8 @@ export function cardOf(v: Visit, item: Item, lib: Library, w: Where): Card | und
   const read = m ? kindOf(m) : undefined;
   const kind: Kind = item.byHand || !read || read === "not_now" ? "by_hand" : read;
   const all = handoutLines(content);
-  const conflicts = (m?.second?.conflicts ?? []).map((c) => ({ note: shownLines(v, c.noteLines), handout: all[c.handoutLine - 1] }));
+  const shown = (m?.second?.conflicts ?? []).map((c): Shown => ({ note: shownLines(v, c.noteLines), handout: all[c.handoutLine - 1], strong: c.strong, because: c.because === undefined ? undefined : shownLines(v, [c.because])[0] }));
+  const conflicts = shown.filter((x) => x.strong);
   const blocked = whyNot(findHandout(lib, item.handout), item.n, v, w);
   const needsConfirm = conflicts.length > 0 || !m?.second;
   const c = item.choice;
@@ -49,9 +50,11 @@ export function cardOf(v: Visit, item: Item, lib: Library, w: Where): Card | und
     readings: m?.second && kind === "unsure" ? [m.first.status, m.second.status] : undefined,
     problem: m?.problem,
     lines: shownLines(v, lines),
-    conflicts, blocked, needsConfirm,
+    conflicts, quiet: shown.filter((x) => !x.strong), blocked, needsConfirm,
+    compared: m?.onlyCompared ? m.second?.status : undefined,
+    notCompared: kind === "by_hand" && !m?.second, comparing: Boolean(item.comparing),
     byHand: item.byHand, choice: c, keptReason: item.keptReason,
-    decided: Boolean(c) && (c!.answer === "no" || (!blocked.length && (!needsConfirm || c!.confirmed))),
+    decided: Boolean(c) && !item.comparing && (c!.answer === "no" || (!blocked.length && (!needsConfirm || c!.confirmed))),
     rev: item.rev, content,
   };
 }
@@ -62,13 +65,13 @@ export function cardsOf(v: Visit, lib: Library, w: Where): Card[] {
 }
 
 /** The name of everything in a visit that a clinician reads or decides. It is made from the content itself, so no change can be left out by mistake. */
-export const seal = (v: Visit): string => short([v.text, v.lines, v.ageMonths, v.language, v.patientRev, v.problem, v.unread, v.readWith, v.stale, v.items, v.topics, v.topicsProblem, v.note]);
+export const seal = (v: Visit): string => short([v.text, v.lines, v.ageMonths, v.language, v.patientRev, v.problem, v.unread, v.found, v.readWith, v.stale, v.items, v.topics, v.topicsProblem, v.note]);
 
 /** What "Ready to give" must name: the visit, and the state of every handout on its cards in the library. */
 export const sawOf = (v: Visit, lib: Library, w: Where): string => `${seal(v)}.${short(cardsOf(v, lib, w).map((c) => [c.handout, c.n, contentOf(c.content), c.blocked]))}`;
 
 /** Ready only when a clinician pressed the button for exactly what is here now. */
-export const isReady = (v: Visit): boolean => Boolean(v.ready) && !v.run && v.ready!.handouts.length > 0 && v.ready!.saw === seal(v);
+export const isReady = (v: Visit): boolean => Boolean(v.ready) && !v.run && !v.items.some((i) => i.comparing) && v.ready!.handouts.length > 0 && v.ready!.saw === seal(v);
 
 /** What changed in the library after the packet was made ready. Then it is a record of what was given, and not something to give again. */
 export function changedSince(v: Visit, lib: Library, w: Where): string[] {
@@ -102,6 +105,7 @@ export function buildView(v: Visit, lib: Library, w: Where, options: { canEdit: 
     cards, notNow: small("not_now"), excluded: small("excluded"),
     topics: (v.topics ?? []).map((t) => ({ words: t.words, line: { n: t.line, text: lineText(v, t.line)! } })),
     topicsProblem: v.topicsProblem,
+    found: (v.found ?? []).map((f) => ({ lines: shownLines(v, f.lines), handouts: f.handouts.flatMap((id) => { const h = findHandout(lib, id); return h ? [latest(h).title] : []; }) })),
     unread: v.unread.flatMap((id) => {
       const h = findHandout(lib, id);
       return h && !wrongPatient(latest(h), v).length ? [latest(h).title] : [];
