@@ -73,7 +73,7 @@ A reply that fails, is cut off or contradicts itself is **"Not checked, a person
 - **No flag.** That is not a promise. Read the handout.
 - **"Not sure, read both."** For example a treatment that goes on for a long time, and a handout about starting it.
 - **A handout that is right except for one line.** The app prints it as it is. Say in your note for the patient what is different, or do not give it.
-- **"M1 did not point at any handout."** It can miss one. Read the note.
+- **No suggestion.** The page says if M1 pointed at nothing, named no handout for the problems that it read, or pointed at one that is in another language or for another age. M1 can miss one in each case. Read the note.
 
 ## Two ways to use it
 
@@ -97,7 +97,7 @@ In the last kept-back run one note took about 12 requests and cost about 4 cents
 
 ## How well it works
 
-Every pass mark, note and answer key was written and committed before the app code or the change that it tests. The first kept-back set ran once and met its marks. Then a review with 12 new notes found faults in the app and in the sample texts. We corrected them, wrote 12 more notes that are kept back, added a mark for false flags, and ran those notes once.
+What was committed before what: the first pass mark, the 10 practice notes, the 16 kept-back notes and their keys came before any app code. The 8 extra notes, which we used only for work on the design, were committed together with the app. The second kept-back set (12 notes), its keys and the mark for false flags came before the new design. We changed some keys later, because the handout lines that they quote had changed ([docs/TESTING.md](docs/TESTING.md) says which). The first kept-back set ran once and met its marks. Then a review with 12 new notes found faults in the app and in the sample texts. We corrected them, wrote 12 more notes that are kept back, added a mark for false flags, and ran those notes once.
 
 | | Mark | First kept-back run, 16 notes | Review, 12 notes | **Last kept-back run, 12 notes** |
 |---|---|---|---|---|
@@ -113,7 +113,9 @@ Every pass mark, note and answer key was written and committed before the app co
 
 In the first two columns the app had one level of flags and older sample texts. In the last one, "flagged" means a strong flag or a quiet note, and a serious conflict counts only with a strong flag.
 
-**The missed mark.** We did not run the set again and did not move the mark. The final design missed the same mark on both sets that we used for the work: 4 of 21 cards on the practice notes, 3 of 15 on the extra notes. The six cards are listed in [docs/TESTING.md](docs/TESTING.md), with every other run and every miss on the way.
+**Texts changed after the run.** After the last kept-back run we corrected more safety lines in the sample handouts. The numbers here are from the texts of commit c82da6c. We did not run the kept-back sets again.
+
+**The missed mark.** We did not run the set again and did not move the mark. The final design missed the same mark on both sets that we used for the work: 4 of 21 cards on the practice notes, 3 of 15 on the extra notes. With the corrected texts, the practice notes ran once more, with the same result for this mark: 4 of 21. The six cards are listed in [docs/TESTING.md](docs/TESTING.md), with every other run and every miss on the way.
 
 **The same notes, two times.** With the first design and nothing changed, 3 of 48 named handouts got another answer. We did not repeat this with the new design.
 

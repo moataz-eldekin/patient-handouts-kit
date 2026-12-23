@@ -123,14 +123,13 @@ ok    keyboard: the samples
 ok    keyboard: Add
 ok    keyboard: decision 1, the focus stays on the card
 ok    keyboard: decision 2, the focus stays on the card
-ok    keyboard: decision 3, the focus stays on the card
 ok    keyboard: the read box
 ok    keyboard: Ready to give
 ok    keyboard: ready
 ok    the focus can be seen
 ok    no script error on any page
 
-107 checks passed, 0 failed
+106 checks passed, 0 failed
 
 With a made-up Sully on this computer, sections 12 to 14:
 
@@ -148,6 +147,9 @@ ok    a person asks again: the suggestions are there
 ok    while M1 reads, the page says so and stays usable
 ok    typing works while M1 reads
 ok    then the suggestions are back
+ok    M1 points only at a handout for another age: the page says so, and lists it
+ok    M1 names a handout for an unclear problem and then says no: "Not checked"
+ok    M1 reads a problem and names no handout: the page says so, and lists the problem
 ok    the age is changed during the first reading: the page says so when M1 is done
 ok    the server was started again during a reading: the page says so
 ok    and M1 can be asked again at once
@@ -174,4 +176,4 @@ ok    a new visit whose answer is lost: a message
 ok    adding it again makes no second visit
 ok    no script error on any page
 
-34 checks passed, 0 failed
+37 checks passed, 0 failed

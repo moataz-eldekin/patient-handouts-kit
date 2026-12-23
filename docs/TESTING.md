@@ -4,6 +4,8 @@
 
 **In short.** The last kept-back run (12 notes, run once) met every mark but one: 6 of 23 cards had a false strong flag, and the mark is 15 percent. We did not run the set again and did not move the mark.
 
+**Texts changed after that run.** After the last kept-back run we corrected more safety lines in the sample handouts. The numbers here are from the texts of commit c82da6c. We did not run the kept-back sets again. See [the third text check](#the-third-text-check).
+
 ## The three tests, side by side
 
 | | Mark | First kept-back run | Review | **Second kept-back run** |
@@ -24,18 +26,30 @@
 | Topics without a handout: in the key and listed, and listed in all | none | 8 of 9, 19 | 4 of 8, 36 | **5 of 9, 16** |
 | Requests and cost | | 186, $0.53 | 112, $0.35 | **143, $0.45** |
 
-- **The first two columns are the first design**, with the sample texts and keys of commit `bd446a5` and one level of flags. The last column is the new design, with corrected texts. Each column has other notes, so a difference can come from the notes too.
+- **The first two columns are the first design**, with the sample texts and keys of commit `bd446a5` and one level of flags. The last column is the new design, with the texts of commit `c82da6c`. Each column has other notes, so a difference can come from the notes too.
 - **The review** was done by another AI session with 12 notes of its own. Its files are not in this repo. It is not a clinical review.
 - In the last column, a conflict counts as flagged with a strong flag or a quiet note, and a serious one only with a strong flag.
 
 ### What the review found, and what we changed
 
-- **Sample texts.** Some lines could do harm, for example "Call us" where an official page says emergency care, and the number of days to stop a blood thinner. An AI session then compared every line with an official page and took out what no page supports ([SOURCES.md](SOURCES.md)). This is not a clinical review.
+- **Sample texts.** Some lines could do harm, for example "Call us" where an official page says emergency care, and the number of days to stop a blood thinner. An AI session then compared every line with an official page and took out what no page supports ([SOURCES.md](SOURCES.md)). This is not a clinical review. It did not find everything: see [the third text check](#the-third-text-check).
 - **A missed serious conflict.** The note had a hard limit of 2,000 mg of acetaminophen a day, and the handout said to take it by the label.
 - **A reply that contradicts itself was shown as "nothing found".** M1 lists the problems of the note first, and the code never read that list. Now the list is required, compared with the answers and shown.
 - **Too many flags.** About 12 of the 53 pairs were plainly wrong, 5 of them under "Call us". Now there are two levels, and those lines are never a conflict.
 - **"For a man".** The README said that the first kept-back run flagged "Not for: high blood pressure in pregnancy" for a man. That flag is real, but it is from the practice runs ([practice-final-1](../app/eval/practice-final-1.md), note 04). The README now has an example from the run that it names.
 - **Smaller faults in the app:** no warning when the age changed during a reading, no message after a server restart, an open print page that printed an old state, and a handout added by hand that did not say that nobody compared it.
+
+## The third text check
+
+After the last kept-back run, another AI session compared the sample handouts with the official pages again. It found lines that put an emergency sign too low, or left it out. For example, a new rash with a fever in a child was under "Call us right away", and the page says 911.
+
+- **Texts.** We corrected what it found. Then we went over every handout and asked which emergency signs its pages list that our text lacked or put lower. The answer for each handout is in [SOURCES.md](SOURCES.md#emergency-signs-page-by-page). Six handouts are now longer than 300 words (up to 350), because we did not leave out a sign to keep a text short. This is not a clinical review.
+- **Keys.** One quote had to change: `m06` names the heel pain line about ibuprofen and an ulcer, and that line has new words. All other quotes still name a line that did not change, also in practice notes 03 and 04, and in `k08`. No other part of a key changed, and all counts are the same.
+- **App.** No prompt changed. Three things did:
+  - When M1 named a handout for a problem that is "unclear" and then answered "no" for it, the code let it pass. Now that is a contradiction too, and the handout is "Not checked". We looked for this in the kept replies of the second kept-back run, the last extra run and the new practice run: it is in none of them, so it changes none of those results.
+  - The page said "M1 did not point at any handout" also when M1 did and code took the handout away for its language or age. Now it says so.
+  - The page said the same when M1 read problems but named no handout for them. Now it says that.
+- **A new practice run.** Demo mode finds its saved replies by the whole request, so the practice notes ran once more, live ([practice3-run-1](../app/eval/practice3-run-1.md)). It misses the mark for false strong flags (4 of 21 cards, 19.0 percent) and meets every other one. One tempting handout was shown as fitting: "Starting a blood thinner", in note 05, for a patient who has taken one since 2023. In the run before, the same card was "not sure". One card is "Not checked". We did not run it again.
 
 ## The first pass mark
 
@@ -237,20 +251,21 @@ All of these are with the corrected sample texts and keys. "False" is the number
 | extra2-run-6 | The same | **Misses**: false 4 of 17, "not sure" 2 of 17 | $0.0243 |
 | practice2-run-9 | The list of problems names only a handout for the step where the patient is | **Misses**: false 4 of 21 | $0.0487 |
 | extra2-run-7 | The same | **Misses**: false 3 of 15 (20 percent). All else met | $0.0381 |
-| practice2-final | Nothing changed. The replies of run 9, saved for demo mode | **Misses**: false 4 of 21 (19 percent). All else met | $0 |
+| practice2-final | Nothing changed. The replies of run 9, saved for demo mode at that time | **Misses**: false 4 of 21 (19 percent). All else met | $0 |
 | **held-back-2-run-1** | Frozen design, new notes, run once | **Misses**: false 6 of 23 (26.1 percent). All else met | $0.4545 |
+| practice3-run-1 | The same prompts, with the texts of the third check. Its replies are saved for demo mode | **Misses**: false 4 of 21 (19 percent). All else met | $0.2353 |
 
-All live runs of the new design together: **$1.40** of the $1.50.
+The live runs of the new design up to the kept-back run: **$1.40** of the $1.50. The last practice run had its own budget of $0.40.
 
 - **The design was frozen while it missed the new mark on both sets for the work.** The words of the fourth reading moved the number up and down (2 to 5 of 21), so more changes of words did not help, and the budget was at its end. The result on the kept-back set is no surprise.
 - Runs 3 to 9 on the practice notes and runs 2 to 7 on the extra notes sent only the requests that had changed. The other replies are from the run before.
-- After the kept-back run we changed two short texts on the pages. No request changed.
+- After the kept-back run we changed two short texts on the pages, and later what the third text check found. No prompt changed.
 
 ## The app
 
 - `npm test`: six files of offline tests, no keys, no cost.
 - TypeScript, ESLint and the production build: no errors.
-- **Browser pass** on the production build: 107 checks in demo mode and 34 with a made-up Sully on this computer ([browser-pass.txt](../app/eval/browser-pass.txt)). It covers login, a new handout with approval and a new version, a full review with a conflict, a quiet note, a handout by hand and its comparison with the note, the age changed and the server restarted during a reading, the packet and its printed pages before and after "Ready to give", changes after it, two people, Back, Forward, a second tab, an old print page, roles, 375 px, the keyboard, slow, hanging and failed saves, and a failed M1.
+- **Browser pass** on the production build: 106 checks in demo mode and 37 with a made-up Sully on this computer ([browser-pass.txt](../app/eval/browser-pass.txt)). It covers login, a new handout with approval and a new version, a full review with a conflict, a quiet note, a handout by hand and its comparison with the note, the age changed and the server restarted during a reading, the packet and its printed pages before and after "Ready to give", changes after it, two people, Back, Forward, a second tab, an old print page, roles, 375 px, the keyboard, slow, hanging and failed saves, a failed M1, and the three things that the page says when no card is left.
 - **The first browser pass found a bug that the offline tests did not see.** The buttons "approve", "Ready to give" and "Take it back to draft" did nothing. The code called `after?.(await save())`, and JavaScript does not run the part in brackets when `after` is missing. It is fixed, and an ESLint rule now refuses that pattern.
 
 ### Not tested
@@ -258,4 +273,4 @@ All live runs of the new design together: **$1.40** of the $1.50.
 - Real visit notes, real clinic handouts, and a review by a clinician.
 - Other browsers than Chromium, a real printer, and a screen reader.
 - The four Spanish handouts with a Spanish-speaking clinician.
-- More than 30 handouts with live M1. The app sends at most 40 in one request and splits a longer list, and only an offline test covers that.
+- More than 33 handouts with live M1. The app sends at most 40 in one request and splits a longer list, and only an offline test covers that.
